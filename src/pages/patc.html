@@ -1,0 +1,17 @@
+<h1>PATC: periodic A/T clusters</h1>
+<p>PATCs are A/T-rich stretches with a spacing of about 10 bp that are common in the non-coding regions of germline genes in <em>C. elegans</em> and help transgenes to escape silencing in the germline.
+The app finds PATCs in a pasted or uploaded DNA sequence (original and "balanced" algorithm), shows the A/T spacing and its periodicity, colors the sequence, and shows precomputed PATC values for the genes of the
+<em>C. elegans</em> genome.</p>
+<p><strong>Papers:</strong> Frøkjær-Jensen C <em>et al.</em> (2016) <em>An abundant class of non-coding DNA can prevent stochastic gene silencing in the C. elegans germline.</em> Cell 166:343-357,
+<a href="https://doi.org/10.1016/j.cell.2016.05.072">doi:10.1016/j.cell.2016.05.072</a>. The original algorithm: Fire A, Alcazar R, Tan F (2006) Genetics 173:1259-1273,
+<a href="https://doi.org/10.1534/genetics.106.057364">doi:10.1534/genetics.106.057364</a>. The app was developed by Amhed M. Vargas-Velazquez.</p>
+<p><a class="btn" href="https://apps.wormbuilder.org/patc/">Open the live app</a> <span class="small">until 7 May 2027</span></p>
+
+<h2>Run it on your own computer</h2>
+<pre><code>docker run -d --name patc -p 3838:3838 ghcr.io/christianfj/patc_2_0:latest</code></pre>
+<p>then open <code>http://localhost:3838</code>. Step by step: <a href="https://github.com/christianfj/PATC_2_0/blob/HEAD/docs/QUICKSTART.md">Quick start</a>.</p>
+
+<h2>Archive</h2>
+<p>Code: <a href="https://github.com/christianfj/PATC_2_0">github.com/christianfj/PATC_2_0</a>. Permanent archive with the Docker images:
+<a href="https://doi.org/10.5281/zenodo.24920358">10.5281/zenodo.24920358</a>. The precomputed tables, the documentation and the original programs:
+<a href="https://doi.org/10.5281/zenodo.24769891">10.5281/zenodo.24769891</a>.</p>

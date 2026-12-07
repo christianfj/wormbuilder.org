@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MosSCI legacy: Protocol – Wormbuilder</title><meta name="description" content="Tools for C. elegans genome engineering from the Laboratory of Synthetic Genome Biology at KAUST."><link rel="stylesheet" href="/style.css"></head>
+<body><header class="site"><div class="in"><a class="brand" href="/">Wormbuilder</a><nav><a href="/">Home</a><a href="/transgenebuilder/">Transgene builder</a><a href="/piRNAi/">piRNAi</a><a href="/patc/">PATC</a><a href="/mosti/">MosTI</a><a href="/promoters/">Promoters</a><a href="/old/" aria-current="page">MosSCI legacy</a><a href="/about/">About</a></nav></div></header>
+<div class="banner"><div class="in">The live apps will be switched off on <strong>7 May 2027</strong>. All tools remain available as Docker images with permanent DOIs: see <a href="/about/#tools">About</a>. This website stays online.</div></div>
+<main><div class="oldwrap"><nav class="oldnav" aria-label="MosSCI legacy site"><p><strong><a href="/old/">MosSCI legacy site</a></strong></p><ul><li><a href="/old/52/">About</a><ul><li><a href="/old/260/">About me</a></li><li><a href="/old/834/">Credits</a></li><li><a href="/old/66/">Publications</a></li><li><a href="/old/72/">Funding</a></li><li><a href="/old/553/">Links</a></li></ul></li><li><a href="/old/431/">Feedback</a></li><li><a href="/old/315/">LacO insertions</a></li><li><a href="/old/394/">miniMos</a><ul><li><a href="/old/529/">About miniMos</a></li><li><a href="/old/550/">Comments/FAQ</a></li><li><a href="/old/599/">Plasmids</a></li><li><a href="/old/586/">Protocol</a></li></ul></li><li><a href="/old/20/">MosDEL</a><ul><li><a href="/old/527/">About mosDEL</a></li><li><a href="/old/39/">Protocol</a></li><li><a href="/old/44/">Comments/FAQ</a></li><li><a href="/old/256/">Plasmids</a></li></ul></li><li><a href="/old/15/">MosSCI</a><ul><li><a href="/old/523/">About MosSCI</a></li><li><a href="/old/37/" aria-current="page">Protocol</a></li><li><a href="/old/221/">Bright MosSCI inserts</a></li><li><a href="/old/49/">Comments/FAQ</a></li></ul></li><li><a href="/old/1611/">PATC</a></li><li><a href="/old/23/">Reagents</a><ul><li><a href="/old/531/">About reagents</a></li><li><a href="/old/921/">Antibiotic selection</a></li><li><a href="/old/1236/">Codon-optimized flourophores</a></li><li><a href="/old/36/">Insertion strains</a></li><li><a href="/old/26/">Plasmids</a></li><li><a href="/old/182/">Fluorescent marker strains</a></li></ul></li><li><a href="/old/397/">Universal MosSCI</a><ul><li><a href="/old/525/">About Universal MosSCI</a></li><li><a href="/old/706/">Universal insert verification</a></li><li><a href="/old/401/">Universal MosSCI insertion strains</a></li><li><a href="/old/405/">Comments/FAQ</a></li></ul></li></ul></nav><div><p class="small">Legacy site, kept as a reference for the Mos1-based methods (MosSCI, miniMos, MosDEL). It is not being updated. Newer: <a href="/mosti/">MosTI</a>.</p><h1>Protocol</h1><h3>Quick protocol</h3>
+<span class="su-label su-label-type-info">Step 1</span><strong style="line-height: 1.5em;">Make targeting vector containing your transgene</strong></p>
+<p><em style="line-height: 1.5em;">Each insertion site has a specific vector and an injection strain that is compatible with that targeting vector. See plasmids and injection strains for info.</em></p>
+<span class="su-label su-label-type-info">Step 2</span><strong style="line-height: 1.5em;">Maintain injection strain on HB101 bacteria at 20 degrees</strong></p>
+<p><strong style="line-height: 1.5em;"></strong><em style="line-height: 1.5em;">Healthy worms are much easier to inject and result in higher insertion frequencies. Maintain <em>unc-119</em> strains at 15C or 20C.</em></p>
+<span class="su-label su-label-type-info">Step 3</span><strong style="line-height: 1.5em;">Make injection mix</strong></p>
+<p><strong style="line-height: 1.5em;"></strong><em style="line-height: 1.5em;">Use 10-50 ng/ul of targeting vector and add co-injection markers (pCFJ601 @ 50 ng/ul, pMA122 (optional) @ 10 ng/ul, pGH8 @ 10 ng/ul, pCFJ90 @ 2.5 ng/ul, pCFJ104 @ 5 ng/ul). If necessary, add DNA ladder for a total concentration of 100 ng/ul. High-quality DNA may improve insertion frequency</em></p>
+<span class="su-label su-label-type-info">Step 4</span><strong style="line-height: 1.5em;">Inject animals</strong></p>
+<p><strong style="line-height: 1.5em;"></strong><em style="line-height: 1.5em;">Place one, two or three animals on each seeded plate. Put the injected animals at 25C until they starve out completely (~ 1 week).</em></p>
+<span class="su-label su-label-type-info">Step 5</span><strong style="line-height: 1.5em;">Heat-shock injected animals (optional)</strong><br />
+<em style="line-height: 1.5em;"></em></p>
+<p><em style="line-height: 1.5em;">If you added the negative selection marker pMA122, you can kill (most) array animals by a two hour heat-shock at 34C in an air incubator. Array animals are dead approximately 4 hours after heat-shock.</em></p>
+<span class="su-label su-label-type-info">Step 6</span><strong style="line-height: 1.5em;">Screen for mosSCI insertions</strong></p>
+<p><strong style="line-height: 1.5em;"></strong><em style="line-height: 1.5em;">Screen plates for animals that move like wildtype worms but do not have any of the red co-injection markers. Pick a couple of non-fluorescent, rescued animals to a new plate.</em></p>
+<span class="su-label su-label-type-info">Step 7</span><strong style="line-height: 1.5em;">Single and characterize insertion</strong></p>
+<p><strong style="line-height: 1.5em;"></strong><em style="line-height: 1.5em;">Homozygose the insertion starting from a single, clonal animal. Characterize and verify insert in enough detail for your particular experiment (this ranges from just verifying fluorescence of a reporter strain to more elaborate molecular methods to verify that the full transgene was inserted).</em></p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<h3>Detailed protocol</h3>
+<h5>Background</h5>
+<p>The basic principle of Mos1 mediated Single Copy gene Insertion (MosSCI) is based on the mosTIC technique developed by Roberts &amp; Bessereau (2007).  We’ve added selection markers to facilitate insertions, selected standardized genomic locations for insertions and generated a number of cloning vectors for sub-cloning or Gateway cloning. We mainly selected Mos1 insertion alleles in intergenic regions between the 3’ regions of two genes facing each other. The sites were selected to avoid disrupting predicted genes and promoters; however the gene predictions are continuously updated so make sure we didn&#8217;t pick a site in the middle of your favorite gene. We have not detected any overt phenotypes in strains carrying either the Mos1 insertion or genes inserted by MosSCI. However, please keep in mind that we have not done extensive cellular or behavioral characterization of strains carrying insertions at these loci. Most insertions will be full length single copies. But some will be duplicate insertions, will contain small deletions or insertions or will have secondary Mos1 hops in the background. We suggest treating each insert as you would treat separate alleles.</p>
+<p>Gene insertions are generated at the targeted locus by repair of the double stranded break after Mos1 excision. Mos1 excision is induced by expression of Mos1 transposase. The break can be repaired by homologous recombination between the broken ends and sequences on an extrachromosomal array  (see Figure 1, below). For efficient homologous recombination to occur we used 1.5 kb of homologous sequence to each side of the Mos1 insert.<br />
+We have developed two complementary approaches to generate insertions. 1) Direct insertions 2) Selection based insertions. Both approaches are based on a using <em>cb-unc-119</em> as the positive selection marker to identify inserts. This requires that transgenic lines are made in the unc-119 background. In Erik&#8217;s lab we exclusively use the direct insertion protocol with the negative <em>peel-1</em> selection.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<h5>Direct injection vs Selection-based insertion</h5>
+<h6>Direct insertions</h6>
+<div>
+<p>Mos1 transposase is expressed under the <i>eft-3</i> promoter and the Mos1 transposon is excised in the injected animal. Insertions are identified visually in the F2-F3 progeny of injected animals based on <i>unc-119</i> rescue but the absence of fluorescent co-injection markers. With the <i>peel-1</i> selection this screening can be done without a fluorescent microscope with approximately 10% false positive rate (you may need to optimize the negative selection &#8211; in our lab it only works in the incubator that has an internal fan). This method has the advantage of being quick (approximately a week) but requires more injections than the heat-shock based insertion protocol.</p>
+<h6><b>Selection based insertion</b></h6>
+<p>For this method, we rely on two selection markers to recover integration events: A) Co-integration of a <i>cb-unc-119(+)</i> rescue fragment provides a positive selection marker for identifying extrachromosomal and integrated transgenes. B) A temperature-sensitive <i>twk-18</i> construct provides negative selection against the extrachromosomal array thus distinguishing integrations from extrachromosomal arrays (Kunkel et al., 2000). The negative selection is achieved by expressing a dominant, temperature sensitive K+ channel in the body wall muscles. Worms move normally at 15°C, allowing the extrachromosomal array to be propagated. When shifted to 25°C, the worms carrying the extrachromosomal array are paralyzed, allowing for selection of integration events. This method is slower (approximately a month) and requires more hands-on time as well as reagents. It has the advantage that it can be easily scaled and may therefore be preferable for large or for toxic transgenes. Please note that we do not use the selection based method in the lab anymore.</p>
+</div>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<h4>Direct injection protocol</h4>
+<div>
+<dl id="attachment_357">
+<dt><a href="/old/wp-content/uploads/2013/02/Direct-injection.png"><img loading="lazy" decoding="async" alt="Direct insertion protocol" src="/old/wp-content/uploads/2013/02/Direct-injection.png" width="353" height="178" /></a></dt>
+<dd>Direct insertion protocol</dd>
+</dl>
+</div>
+<div>
+<h5><span class="su-label su-label-type-default"><b>Preparation for experiments</b></span></h5>
+<p>To generate transgenic animals by MosSCI the transgene needs to be inserted into vectors that regions complementary to the genomic target site and the <i>cb-unc-119</i> rescue fragment. See a description of the reagents to find the appropriate vector.<br />
+We have routinely injected miniprep quality DNA. However, <a href="http://www.wormbook.org/wbg/articles/volume-19-number-1/omission-of-rnase-and-addition-of-ethanol-precipitation-improve-transgenesis-using-spin-column-purified-dna/" target="_blank">Morris Maduro</a> has noticed that higher quality DNA results in more transformed F1 animals and it is therefore likely to improve insertion frequency. We recommend using midi-prep quality DNA for the co-injection markers (since you will only make those vectors once) and miniprep DNA for the targeting plasmid, with an additional ethanol precipitation of the miniprep DNA.</p>
+</div>
+<p>Direct insertions rely on insertion of transgenes in the germline of the injected P0 animal. Expression of the Mos1 transposase is achieved in the germline under the <i>eft-3</i> promoter. Insertions can be identified in the F2-F3 progeny based on 1) <i>unc-119</i> rescue, 2) survival of heat-shock with the <i>peel-1</i> toxin, and 3) absence of co-injection markers.</p>
+<p>A week before injection you will need to pick injection strain animals for injection. After injection it takes approximately 7 days before you can screen for inserts. There are few experimental manipulations in this waiting period. In our experience, the frequency of successful insertions will depend on several factors: the purity of the injected DNA, the stage of animals you inject, how many rescued progeny you get from each injection, the structure of your transgene, and if your transgene is toxic. In our hands, we routinely get insertions from &gt; one in every ten injected animals that have rescued F1 progeny. Of these, 60 % contain full, single copy inserts. In initial experiments we suggest you inject approximately 50 animals to ensure a reasonable success rate.</p>
+<div>
+<h5><span class="su-label su-label-type-default"><b>Materials and equipment</b></span></h5>
+<p>• Standard injection setup: inverted microscope, injector and micromanipulator.<br />
+• Negative selection marker: pMA122<br />
+• Fluorescence dissection microscope with mCherry filter set and shutter controlled by foot peddle.<br />
+• OP50 and HB101 seeded NGM plates (small)<br />
+• 20° incubator<br />
+• 25° incubator<br />
+• Co-injection plasmids: pGH8, pCFJ90, pCFJ104<br />
+• Mos1 transposase plasmid: pCFJ601<br />
+• Injection strains</p>
+</div>
+<div>
+<h5><span class="su-label su-label-type-default"><b>A week before injections</b></span></h5>
+<span class="su-label su-label-type-info">Step 1</span>Maintain <em>unc-119</em> animals from the injection strain on HB101 bacteria at 20°C. On HB101 plates, the <em>unc-119</em> animals can move around better than OP50 so we pick a couple of adult worms to a few plates every day. That way the progeny is healthy and unstarved approximately a week later. You can also distribue eggs or L1 animals around a plate for faster propagation but we have better luck with injection animals that have not been starved and are healthy. The injection strains are distributed with an extra-chromosomal rescuing array for easier freezing and distribution but you should inject into <em>unc-119</em> animals.</p>
+</div>
+<div>
+<h5><span class="su-label su-label-type-default"><b>Day 0 &#8211; Injection</b></span></h5>
+<span class="su-label su-label-type-info">Step 2</span>Make up injection mix of:</p>
+<div class="tablewrap"><table border="1" cellspacing="0">
+<tbody>
+<tr>
+<td> <b>Plasmid</b></td>
+<td> <b>Description</b></td>
+<td> <b>Final concentration</b></td>
+</tr>
+<tr>
+<td> pCFJ601</td>
+<td>  P<em>eft-3</em>::transposase</td>
+<td> 50 ng/ul</td>
+</tr>
+<tr>
+<td></td>
+<td> Transgene in targeting vector</td>
+<td>10 &#8211; 50 ng/ul</td>
+</tr>
+<tr>
+<td>pMA122</td>
+<td>P<em>hsp</em>::<em>peel-1</em></td>
+<td>10 ng/ul</td>
+</tr>
+<tr>
+<td> pGH8</td>
+<td> P<em>rab-3</em>::mCherry (Pan-neuronal)</td>
+<td> 10 ng/ul</td>
+</tr>
+<tr>
+<td> pCFJ90</td>
+<td> P<em>myo-2</em>::mCherry (pharynx muscle)</td>
+<td> 2.5 ng/ul</td>
+</tr>
+<tr>
+<td> pCFJ104</td>
+<td> P<em>myo-3</em>::mCherry (body muscle)</td>
+<td> 5 ng/ul</td>
+</tr>
+<tr>
+<td></td>
+<td> DNA ladder</td>
+<td> Add to total concentration 100 ng/ul</td>
+</tr>
+</tbody>
+</table></div>
+<p>Note: We make a 2x stock of everything except the targeting vector and the DNA ladder. That makes it much easier to make several injection mixes.<br />
+Spin all DNA preps at highest speed on table-top centrifuge before making injection mix. Spin injection mix again immediately before injection.</p>
+</div>
+<div>
+<ul>
+<li>In our experience, it is important to use all three co-inection markers or to substitute them with other markers at reasonably high concentrations. If you use only one marker, e.g. pCFJ90 then you will get many false positives that do not have a mosSCI insertion.</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>pCFJ90 can be toxic at concentrations higher than 2-3 ng/ul. If your construct is toxic you may need to decrease concentration. We have inserted transgenes injected at 1-10 ng/ul.[/list]</li>
+</ul>
+</div>
+<div><span class="su-label su-label-type-info">Step 3</span>Inject young adult hermaphrodites with injection mix. Older <i>unc-119</i> animals are difficult to inject and have few transformed progeny because the animals are partially Egl and have low brood sizes.</div>
+<div><span class="su-label su-label-type-info">Step 4</span>Place injected animals at room temperature to recover for approximately one hour.</div>
+<div><span class="su-label su-label-type-info">Step 5</span>After the recovery period, pick injected animal to HB101 or OP50 plates and leave at 25C until the plates are completely starved out. You can place several injected animals on each plate (3 injected worms on each plate works well in our hands). It is important not to pick off F1 rescued animals from the injection plates or to screen the plates too early. It is much easier to screen the plates for inserts when all the adult worms have died off after starvation.</div>
+<div>
+<h5><span class="su-label su-label-type-default"><b>Day 7: heat-shock animals and screen for insertions</b></span></h5>
+</div>
+<div><span class="su-label su-label-type-info">Step 6</span>When plates are fully starved out then place them in a 34°C air incubator for two hours. It&#8217;s a bit of a longer heat-shock than usual but stacks of plates do not equilibrate that fast and we get false positives if we shorten the heat-shock. Animals are ok even if we forget plates for up to four hours, although longer mostly kills the animals. Make sure you only have a few plates on top of each other and take the lid off whatever box the injection plates are stored in to facilitate heating of all the injection plates. The use of the negative selection marker (<i>peel-1</i>) has the advantage that you can find even rare insertion animals on otherwise crowded plates.</div>
+<div><span class="su-label su-label-type-info">Step 7</span>4-6 hours after the heat-shock we screen the plates for mosSCI insertions. It takes a few hours for the <i>peel-1</i> toxin to kill the animals so make sure you don&#8217;t screen the plates too soon.  Insertion animals are typically L1 or dauer animals that move very well and do not have any of the fluorescent co-injection markers (mCherry or GFP, depending on which set you used). You can do the screen on a normal transmitted light microscope. We get about 10% false positive if we do not look for co-injection marker fluorescence. Generally, we screen on a normal dissection microscope and then verify inserts on a fluorescent dissection scope.</div>
+<div><span class="su-label su-label-type-info">Step 8</span>Pick a couple of putative insertion animals off each plate to a new plate. We pick more than one animal because we find that there is a significant fraction of sterility in the injected and heat-shocked animals. Since there may be independent inserts on a single plate (especially if you placed several injected animals on each plate) be sure to pick a single, clonal animal at a later generation to ensure that you are working with only one insertion.</div>
+<div><span class="su-label su-label-type-info">Step 9</span>Homozygose the insertion. You can either do this by picking single animals to individual plates (~10) or you can propagate the strain for a couple of generations and the animals will tend to homozygose on their own. Select only one homozygous plate as an independent insert from each injected worm. If possible, check the strain for the presence of your transgene (by fluorescence for example).</div>
+<div><span class="su-label su-label-type-info">Step 10</span>Validate full length insertion by appropriate method (For example Southern blot, rescue experiment or PCR)</div>
+<div><span class="su-label su-label-type-info">Step 11</span>Outcross transgenic strain.</div>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<h4>Selection-based insertions</h4>
+<dl id="attachment_361">
+<dt><a href="/old/wp-content/uploads/2013/02/Heat-shock-insertion.png"><img loading="lazy" decoding="async" alt="Selection-based insertions" src="/old/wp-content/uploads/2013/02/Heat-shock-insertion.png" width="409" height="544" /></a></dt>
+</dl>
+<p>&nbsp;</p>
+<p><em>Please note that the Mello lab has developed a much more elegant selection-based protocol. See <a href="http://www.ncbi.nlm.nih.gov/pubmed/22738726">Shiriyama et al. (2012</a>) for description.<strong> </strong></em><br />
+The selection based insertion strategy relies on heat-shock induced expression of the Mos1 transposase from animals carrying an extrachromosomal array. Positive selection for transgene insertions is provided by <em>unc-119</em> rescue. Temperature sensitive negative selection against animals with extrachromosomal arrays is provided by a temperature sensitive mutant allele of <em>twk-18(cn110)</em>. At 15°C array animals move normally but at 25°C the animals are paralyzed. Regulating the temperature therefore allows you to select for insertions based on a single, expanded line of array animals.</p>
+<p>In comparison to the direct insertion method, the selection based strategy is slower and involves more experimental hands-on time. It is also more difficult to generate a the initial transgenic line because the negative selection is not completely benign at 15° C. The strategy has the advantage that experiments are easily scaled and repetitive or toxic transgenes can therefore be inserted, which may require a large number of injections by the direct insertion method.</p>
+<h5><span class="su-label su-label-type-default"><b>Planning the experiment</b></span></h5>
+<p>Using the screen based method it will take you approximately 1 month to generate inserts. Although convenient, this method will work without access to a fluorescent dissection microscope. A few days before injection you will need to pick <em>unc-119</em> animals with the appropriate Mos1 insert onto RNAi plates seeded with <em>twk-18</em> RNAi bacteria for injection. After injection you need to select one or several stable extrachromosomal lines and grow up a population of worms for heatshock. In our experience we get insertions on average from one in every 100 heat-shocked animals. Of these, 60 % contain full, single copy inserts. In initial experiments we suggest you heatshock a total of 500 young adult animals from two independent lines to ensure a reasonable success rate.</p>
+<h5><span class="su-label su-label-type-default"><b>Materials and equipment</b></span></h5>
+<p>•    Standard injection setup: inverted microscope, injector and micromanipulator.<br />
+•    Standard dissection microscope.<br />
+•    RNAi plates (containing IPTG) seeded with <em>twk-18</em> RNAi bacteria (Ahringer library clone X-4F11)<br />
+•    OP50 seeded NGM plates (small and large)<br />
+•    15° incubator<br />
+•    25° incubator<br />
+•    Co-injection plasmids: pGH8, pCFJ90, pCFJ104<br />
+•    Mos1 heat-shock transposase plasmid: pJL44<br />
+•    Injection strain worms</p>
+<div>
+<h5><span class="su-label su-label-type-default"><b>3-4 days before injection: Pick worms</b></span></h5>
+</div>
+<div><span class="su-label su-label-type-info">Step 1</span>Distribute L1 stage injection strain worms onto RNAi plates seeded with <em>twk-18</em> RNAi bacteria manually with worm pick. Place at 15°C. Young, well-fed hermaphrodites are optimal for injection. Since <em>unc-119</em> animals move very poorly, good injection animals are easiest to isolate if L1s are distributed individually with enough food nearby to grow to adult without competition from nearby animals. Also, the RNAi bacteria against <em>twk-18</em> makes it much easier to get rescued lines with good negative selection at later steps.</p>
+<h5><span class="su-label su-label-type-default"><b>Day 0: Injection</b></span></h5>
+<span class="su-label su-label-type-info">Step 2</span> Make injection mix:</p>
+<div class="tablewrap"><table border="1" cellspacing="0">
+<tbody>
+<tr>
+<td> Plasmid</td>
+<td> Description</td>
+<td> Final concentration</td>
+</tr>
+<tr>
+<td> pJL44</td>
+<td> P<em>hsp</em>::transposase</td>
+<td> 50 ng/ul</td>
+</tr>
+<tr>
+<td></td>
+<td> Transgene in targeting vector</td>
+<td> 50 ng/ul</td>
+</tr>
+<tr>
+<td> pCFJ70</td>
+<td> P<em>myo-3</em>::<em>twk-18(cn110)</em> negative selection</td>
+<td> 10 ng/ul</td>
+</tr>
+<tr>
+<td> pGH8</td>
+<td> P<em>rab-3</em>::mCherry (Pan-neuronal)</td>
+<td> 10 ng/ul</td>
+</tr>
+<tr>
+<td> pCFJ90</td>
+<td> P<em>myo-2</em>::mCherry (pharynx muscle)</td>
+<td> 2.5 ng/ul</td>
+</tr>
+<tr>
+<td> pCFJ104</td>
+<td> P<em>myo-3</em>::mCherry (body muscle)</td>
+<td> 5 ng/ul</td>
+</tr>
+</tbody>
+</table></div>
+<p>Spin all DNA preps at highest speed on table-top centrifuge before making injection mix. Spin injection mix again immediately before injection.<br />
+Note: pCFJ90 can be toxic at concentrations higher than 2-3 ng/ul. If your construct is toxic you may need to decrease concentration. We have inserted transgenes injected at 1-10 ng/ul.<br />
+<span class="su-label su-label-type-info">Step 3</span>Inject 10 – 15 young adult hermaphrodites with injection mix. Older <em>unc-119</em> animals are difficult to inject and have few transformed progeny because the animals are partially Egl and have low brood sizes.<br />
+<span class="su-label su-label-type-info">Step 4</span>Place injected animals at 15° C to recover for 1-4 hours.<br />
+<span class="su-label su-label-type-info">Step 5</span>Pick animals to individual plates and propagate at 15° or RT for 2-3 days.<br />
+Day 5-7: Identify transformed lines<br />
+<span class="su-label su-label-type-info">Step 6</span>Identify plates with F2 rescued lines. Pick an animal clonally from each plate with transformed lines onto a plate with <em>twk-18</em> RNAi bacteria. Place at room temperature.</p>
+<h5><span class="su-label su-label-type-default">Day 8-11: Pick line with good transmission</span></h5>
+<span class="su-label su-label-type-info">Step 7</span>In order to get a good selection in the next steps of the protocol it is important to have good negative selection when the animals are not on RNAi bacteria. To test this, pick progeny from each plate containing a stable line and transfer to NGM plate seeded with OP50. Place NGM plate at 25°C. After 1 to 2 generations at 25°C monitor the degree of paralysis when a stable line is shifted away from <em>twk-18</em> RNAi bacteria. Stable lines that are appropriate for continuing the protocol will move well on RNAi bacteria at 15°C or RT but will be almost completely paralyzed at 25°C off RNAi bacteria. Lines with high transmission rate also appear to be better for insertions.<br />
+Throughout, continue to also propagate animals from the stable line on <em>twk-18</em> RNAi bacteria at RT to have animals for the next step in protocol.</p>
+</div>
+<div>
+<h5><span class="su-label su-label-type-default">Day 12-18: Pick a good line and heat-shock</span></h5>
+<span class="su-label su-label-type-info">Step 8</span>Pick one or two lines that have good negative selection properties. Make a semi-synchronized population by washing off all the adult animals from one or several plates and leaving the eggs behind.</p>
+</div>
+<div><span class="su-label su-label-type-info">Step 9</span>Heat-shock young adult animals for one hour at 34°C in water bath. Parafilm the plates and submerge completely in warm water. Let animals recover for 1-3 hours at 15°C.</div>
+<div><span class="su-label su-label-type-info">Step 10</span>Pick approx. 20 young adult animals to each large plate. Place plates at RT. With some variation, we obtain transgene insertions from 1 in every 100 heat-shocked animals. We suggest you pick approximately 500 animals total, corresponding to 25 large plates. Propagate for 3-5 days until the progeny of heat-shocked animals have become adult.</div>
+<div>
+<h5><span class="su-label su-label-type-default">Day 21-29: Propagate heat-shocked animals</span></h5>
+<span class="su-label su-label-type-info">Step 11</span>Move plates with heat-shocked animals from RT to 25°C. Allow to starve.</p>
+</div>
+<div><span class="su-label su-label-type-info">Step 12</span>Chunk a quarter of each starved plate onto a new, large OP50 seeded plate. Place at 25°C</div>
+<div>
+<h5><span class="su-label su-label-type-default">Day 31: Screen for inserts</span></h5>
+<span class="su-label su-label-type-info">Step 13</span>Screen plates for insertion strains after two days. Insertion strains which have lost the negative selection array will move like wild type animals and quickly out-compete array animals. Plates with an insert are typically very obvious and can usually be identified without a fluorescent microscope. The negative selection works best on unstarved animals.</p>
+</div>
+<div><span class="su-label su-label-type-info">Step 14</span>Pick 10 animals clonally from each putative insert line to small NGM plates seeded with OP50. Place at 25°C.<br />
+Validation of insert</div>
+<div><span class="su-label su-label-type-info">Step 15</span>Check strains for homozygosity and the presence of your transgene.</div>
+<div></div>
+<div><span class="su-label su-label-type-info">Step 16</span>Validate full length insertion by appropriate method (For example Southern blot, rescue experiment or PCR)</div>
+<div><span class="su-label su-label-type-info">Step 17</span>Outcross transgenic strain.</div>
+<div><div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div></div>
+</div></div></main>
+<footer class="site">Wormbuilder, Laboratory of Synthetic Genome Biology, KAUST. Static archive, no cookies and no tracking.
+ <a href="https://github.com/christianfj/wormbuilder.org">Source</a>. Built 2026-12-07.</footer></body></html>

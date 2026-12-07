@@ -1,0 +1,40 @@
+<h1>About</h1>
+
+<h2 id="lab">The laboratory</h2>
+<p>We can think of cells as tiny computers. To function, cells read and execute instructions written as a DNA sequence. In the
+Laboratory of Synthetic Genome Biology at KAUST we used <em>genetics</em> to understand how much of that code contains information,
+<em>epigenetics</em> to understand how the code is modified by the environment and prior experience, and <em>biological engineering</em>
+(synthetic biology) to write new code in order to change cells and organisms. Our organism was <em>C. elegans</em>, because it is easy to engineer
+and has a small nervous system (302 neurons).</p>
+
+<h2 id="closure">Winding down</h2>
+<p>I am winding down the laboratory for a planned career break that starts in the summer of 2027. Thank you to everyone in the lab, to our collaborators
+and to the <em>C. elegans</em> community, and to KAUST for the support. The live apps on this site will be switched off on <strong>7 May 2027</strong>; the
+website, the code, the data and the Docker images stay available (see below). I will add a short retrospective here before I leave.</p>
+<p>Contact: Christian Frøkjær-Jensen, <a href="mailto:christianfj@gmail.com">christianfj@gmail.com</a>. Assistant and Associate Professor of Bioscience at KAUST, 2017 to 2027.
+Publications: see the list below (a link to Google Scholar will follow).</p>
+
+<h2 id="research">Research in short</h2>
+<ul>
+<li><strong>Genome organization and regulation of gene expression.</strong> How do large-scale DNA characteristics, such as patterns in non-coding sequence (periodic A/T clusters, PATCs),
+gene structure and chromosome organization, influence gene expression, and how do cells tell the "self" genome from "foreign" DNA?</li>
+<li><strong>Genome-editing tools for <em>C. elegans</em>.</strong> Transposon- and CRISPR/Cas9-based methods (MosSCI, miniMos, MosDEL, MosTI) for single-copy and array insertion, and the long-term goal of genome-scale manipulation.</li>
+<li><strong>Sequence adaptations for expression.</strong> Which features of promoters, introns and other gene parts give robust expression from different chromatin domains, and how piRNAs can be reprogrammed to silence genes (piRNAi).</li>
+</ul>
+
+<h2 id="tools">The tools and how they are archived</h2>
+<p>Each tool has a code repository on GitHub, a permanent record on Zenodo with a DOI (the all-versions DOI always points to the latest version) and a Docker image
+that runs on Windows, Mac and Linux without installing R or anything else. Step-by-step instructions for biologists are in each repository's <code>docs/QUICKSTART.md</code>.</p>
+<div class="tablewrap"><table>
+<tr><th>Tool</th><th>Live app (until 7 May 2027)</th><th>Archive (DOI)</th><th>Code</th></tr>
+<tr><td><a href="/transgenebuilder/">Transgene builder</a></td><td><a href="https://apps.wormbuilder.org/transgenebuilder/">open</a></td><td><a href="https://doi.org/10.5281/zenodo.23395184">10.5281/zenodo.23395184</a></td><td><a href="https://github.com/christianfj/WormTransgeneBuilderv2">WormTransgeneBuilderv2</a></td></tr>
+<tr><td><a href="/piRNAi/">piRNAi</a></td><td><a href="https://apps.wormbuilder.org/piRNAi/">open</a></td><td><a href="https://doi.org/10.5281/zenodo.24889902">10.5281/zenodo.24889902</a>; downloads <a href="https://doi.org/10.5281/zenodo.24770210">10.5281/zenodo.24770210</a></td><td><a href="https://github.com/christianfj/piRNAi">piRNAi</a></td></tr>
+<tr><td><a href="/patc/">PATC</a></td><td><a href="https://apps.wormbuilder.org/patc/">open</a></td><td><a href="https://doi.org/10.5281/zenodo.24920358">10.5281/zenodo.24920358</a>; downloads <a href="https://doi.org/10.5281/zenodo.24769891">10.5281/zenodo.24769891</a></td><td><a href="https://github.com/christianfj/PATC_2_0">PATC_2_0</a></td></tr>
+<tr><td>piRNAiBuilder (first version of piRNAi, 2020)</td><td>none</td><td><a href="https://doi.org/10.5281/zenodo.24916145">10.5281/zenodo.24916145</a></td><td><a href="https://github.com/christianfj/piRNAiBuilder">piRNAiBuilder</a></td></tr>
+<tr><td>piRNAi-DB (first target-sequence method, BLAST)</td><td>none</td><td><a href="https://doi.org/10.5281/zenodo.24916170">10.5281/zenodo.24916170</a></td><td><a href="https://github.com/christianfj/piRNAi-DB">piRNAi-DB</a></td></tr>
+<tr><td>CelegansHammingAlignments (exhaustive Hamming-distance search)</td><td>none</td><td><a href="https://doi.org/10.5281/zenodo.24916117">10.5281/zenodo.24916117</a></td><td><a href="https://github.com/christianfj/CelegansHammingAlignments">CelegansHammingAlignments</a></td></tr>
+<tr><td>piRNAi_reprogramming (sequencing analysis of the paper)</td><td>none</td><td><a href="https://doi.org/10.5281/zenodo.5599659">10.5281/zenodo.5599659</a></td><td><a href="https://github.com/christianfj/piRNAi_reprogramming">piRNAi_reprogramming</a></td></tr>
+</table></div>
+
+<h2 id="publications">Publications</h2>
+{{PUBLICATIONS}}

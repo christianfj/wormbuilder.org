@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MosSCI legacy: Fluorescent marker strains – Wormbuilder</title><meta name="description" content="Tools for C. elegans genome engineering from the Laboratory of Synthetic Genome Biology at KAUST."><link rel="stylesheet" href="/style.css"></head>
+<body><header class="site"><div class="in"><a class="brand" href="/">Wormbuilder</a><nav><a href="/">Home</a><a href="/transgenebuilder/">Transgene builder</a><a href="/piRNAi/">piRNAi</a><a href="/patc/">PATC</a><a href="/mosti/">MosTI</a><a href="/promoters/">Promoters</a><a href="/old/" aria-current="page">MosSCI legacy</a><a href="/about/">About</a></nav></div></header>
+<div class="banner"><div class="in">The live apps will be switched off on <strong>7 May 2027</strong>. All tools remain available as Docker images with permanent DOIs: see <a href="/about/#tools">About</a>. This website stays online.</div></div>
+<main><div class="oldwrap"><nav class="oldnav" aria-label="MosSCI legacy site"><p><strong><a href="/old/">MosSCI legacy site</a></strong></p><ul><li><a href="/old/52/">About</a><ul><li><a href="/old/260/">About me</a></li><li><a href="/old/834/">Credits</a></li><li><a href="/old/66/">Publications</a></li><li><a href="/old/72/">Funding</a></li><li><a href="/old/553/">Links</a></li></ul></li><li><a href="/old/431/">Feedback</a></li><li><a href="/old/315/">LacO insertions</a></li><li><a href="/old/394/">miniMos</a><ul><li><a href="/old/529/">About miniMos</a></li><li><a href="/old/550/">Comments/FAQ</a></li><li><a href="/old/599/">Plasmids</a></li><li><a href="/old/586/">Protocol</a></li></ul></li><li><a href="/old/20/">MosDEL</a><ul><li><a href="/old/527/">About mosDEL</a></li><li><a href="/old/39/">Protocol</a></li><li><a href="/old/44/">Comments/FAQ</a></li><li><a href="/old/256/">Plasmids</a></li></ul></li><li><a href="/old/15/">MosSCI</a><ul><li><a href="/old/523/">About MosSCI</a></li><li><a href="/old/37/">Protocol</a></li><li><a href="/old/221/">Bright MosSCI inserts</a></li><li><a href="/old/49/">Comments/FAQ</a></li></ul></li><li><a href="/old/1611/">PATC</a></li><li><a href="/old/23/">Reagents</a><ul><li><a href="/old/531/">About reagents</a></li><li><a href="/old/921/">Antibiotic selection</a></li><li><a href="/old/1236/">Codon-optimized flourophores</a></li><li><a href="/old/36/">Insertion strains</a></li><li><a href="/old/26/">Plasmids</a></li><li><a href="/old/182/" aria-current="page">Fluorescent marker strains</a></li></ul></li><li><a href="/old/397/">Universal MosSCI</a><ul><li><a href="/old/525/">About Universal MosSCI</a></li><li><a href="/old/706/">Universal insert verification</a></li><li><a href="/old/401/">Universal MosSCI insertion strains</a></li><li><a href="/old/405/">Comments/FAQ</a></li></ul></li></ul></nav><div><p class="small">Legacy site, kept as a reference for the Mos1-based methods (MosSCI, miniMos, MosDEL). It is not being updated. Newer: <a href="/mosti/">MosTI</a>.</p><h1>Fluorescent marker strains</h1><p><a href="/old/wp-content/uploads/2013/03/Fluorescent-markers_Feb2014.png"><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-829" src="/old/wp-content/uploads/2013/03/Fluorescent-markers_Feb2014.png" alt="Fluorescent-markers_Feb2014" width="579" height="636" /></a></p>
+<p style="text-align: right;"> Overview of fluorescent marker strains (click <a href="/old/wp-content/uploads/2014/02/Fluorescent-markers_Feb2014.pdf">here</a> for printable pdf)</p>
+<p><em>Use search box to limit strains to chromosomes (LG1, LG2 etc) or fluorophores (GFP, mCherry, tdTomato).</em></p>
+<p>Please request strains from the <a href="http://www.cbs.umn.edu/CGC/" target="_blank">CGC</a>.<br />
+Strain column has link to the strain info at the CGC.</p>
+<p>Please note that there are a couple of columns to the right of &#8220;insertion marker&#8221; in the table. Scroll to the right to see the exact genomic sequence that flanks the insertion site.</p>
+<p>If you find the strains useful please consider citing &#8220;Frøkjær-Jensen C, Davis MW, Sarov M, Taylor J, Flibotte S, LaBella M, Pozniakovski A, Moerman DG and Jorgensen EM. Random and targeted transgene insertion in <em>C. elegans</em> using a modified Mos1 transposon. <em>Nature Methods</em>. (In press)&#8221;</p>
+<h3>Single marker strains</h3>
+
+<div class="tablewrap"><table id="tablepress-10" class="tablepress tablepress-id-10">
+<thead>
+<tr class="row-1">
+	<th class="column-1">Chr.</th><th class="column-2">Genetic pos.</th><th class="column-3">Position (WB230)</th><th class="column-4">Promoter</th><th class="column-5">Fluorophore</th><th class="column-6">Allele</th><th class="column-7">Strain</th><th class="column-8">Insertion marker(s)</th><th class="column-9">Genotype</th><th class="column-10">Flanking sequence</th><th class="column-11">Genomic environment</th><th class="column-12">Comments</th>
+</tr>
+</thead>
+<tbody class="row-striping row-hover">
+<tr class="row-2">
+	<td class="column-1">LG1</td><td class="column-2">I:-0.03</td><td class="column-3">5,383,512</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi995</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25913" target="_blank">EG8934</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi995</em> I</td><td class="column-10">(N)TGTGTCTGGAAAAATGATGTCATATCGCACT</td><td class="column-11">In pqn-44 (one isoform)</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-3">
+	<td class="column-1">LG1</td><td class="column-2">I:-0.73</td><td class="column-3">4,787,105</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi951</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25878" target="_blank">EG8899</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi951</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATCTATCCGTTGCTTCTCCTTCCACCCAATACT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-4">
+	<td class="column-1">LG1</td><td class="column-2">I:-1.28</td><td class="column-3">4,470,840</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi967</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25889" target="_blank">EG8910</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi967</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAAAAACTTTTTTAAACTAAATTTTGTTTAAAAAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-5">
+	<td class="column-1">LG1</td><td class="column-2">I:-1.50</td><td class="column-3">4,339,885</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi902</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25865" target="_blank">EG8856</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi902</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATTTAGTTGAGCTGAAGAAAATCGAAGATATG</td><td class="column-11">In anc-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-6">
+	<td class="column-1">LG1</td><td class="column-2">I:-14.58</td><td class="column-3">1,572,773</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi983</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25902" target="_blank">EG8923</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi983</em> I</td><td class="column-10">NATATATTTTCTCGAAATTTGGAACCGCCATAA</td><td class="column-11">In src-1</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-7">
+	<td class="column-1">LG1</td><td class="column-2">I:-14.67</td><td class="column-3">1,455,659</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi638</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24955" target="_blank">EG7832</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi638</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TACCTGCTAATTTTCAGTCAAGAACAAGAT</td><td class="column-11">In spe-15.</td><td class="column-12"></td>
+</tr>
+<tr class="row-8">
+	<td class="column-1">LG1</td><td class="column-2">I:-16.97</td><td class="column-3">1,070,957</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi648</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24495" target="_blank">EG7831</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi648</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATATTTACGACCAGAACGTCTCATTTCGG</td><td class="column-11">In gsa-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-9">
+	<td class="column-1">LG1</td><td class="column-2">I:-18.09</td><td class="column-3">866,406</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1016</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25931" target="_blank">EG8952</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1016</em> I</td><td class="column-10">TATTATTTGAAATTATCGATTTTTTTTTCAAATTT</td><td class="column-11">Y95B8A.8</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-10">
+	<td class="column-1">LG1</td><td class="column-2">I:-18.63</td><td class="column-3">657,302</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi550</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24439" target="_blank">EG8004</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi550</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAACCATTTCTCATTGTTTTTTTAAAATAC</td><td class="column-11">In Y65B4A.1</td><td class="column-12"></td>
+</tr>
+<tr class="row-11">
+	<td class="column-1">LG1</td><td class="column-2">I:-18.96</td><td class="column-3">525,573</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1009</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25926" target="_blank">EG8947</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1009</em> I</td><td class="column-10">NATACAAGTTGCGCAAAGACCTTTCCAGTAG</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-12">
+	<td class="column-1">LG1</td><td class="column-2">I:-3.79</td><td class="column-3">3,370,080</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi934</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25865" target="_blank">EG8886</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi934</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TNTTATTTGCCCCTTCTAGAATATTATAACTGTA</td><td class="column-11">In W05F2.6</td><td class="column-12"></td>
+</tr>
+<tr class="row-13">
+	<td class="column-1">LG1</td><td class="column-2">I:-4.48</td><td class="column-3">3,116,556</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi559</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24419" target="_blank">EG7833</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi559</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TACTTCCGGATAGTTGGCGGTCGCATGTAG</td><td class="column-11">In C45E1.4</td><td class="column-12"></td>
+</tr>
+<tr class="row-14">
+	<td class="column-1">LG1</td><td class="column-2">I:-7.69</td><td class="column-3">2,698,143</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi928</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25859" target="_blank">EG8880</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi928</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAAAAGTTAGTCTGCAAGAGTTCGCCGTGGC</td><td class="column-11">In F32B5.2</td><td class="column-12"></td>
+</tr>
+<tr class="row-15">
+	<td class="column-1">LG1</td><td class="column-2">I:0.22</td><td class="column-3">5,577,109</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi895</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25829" target="_blank">EG8850</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi895</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATTTAGGTTACATCAGTATAAAAGGTTTGCAT</td><td class="column-11">In klp-15</td><td class="column-12"></td>
+</tr>
+<tr class="row-16">
+	<td class="column-1">LG1</td><td class="column-2">I:1.23</td><td class="column-3">6,585,618</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi556</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24420" target="_blank">EG7835</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi556</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATGCCGTTTTCCGATTGGTATTTCTAAAA</td><td class="column-11">In try-6</td><td class="column-12"></td>
+</tr>
+<tr class="row-17">
+	<td class="column-1">LG1</td><td class="column-2">I:1.28</td><td class="column-3">6,656,763</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi587</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24449" target="_blank">EG7836</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi587</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATGTATGTAATACCCGTTTTCCAAAAATA</td><td class="column-11">In ZC581.2</td><td class="column-12"></td>
+</tr>
+<tr class="row-18">
+	<td class="column-1">LG1</td><td class="column-2">I:1.29</td><td class="column-3">6,692,324</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi712</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24496" target="_blank">EG7837</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi712</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAAGAAAACTTCTATAAATCAATAAGCATA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-19">
+	<td class="column-1">LG1</td><td class="column-2">I:1.58</td><td class="column-3">6,966,807</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>umnTi4</em></td><td class="column-7"></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>umnTi4</em> I; <em>unc-119(ed3)</em> III</td><td class="column-10"></td><td class="column-11"></td><td class="column-12">Generated by the CGC</td>
+</tr>
+<tr class="row-20">
+	<td class="column-1">LG1</td><td class="column-2">I:1.60</td><td class="column-3">6,999,163</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi920</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25851" target="_blank">EG8872</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi920</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATATCTCAATCACTATAACTGAAAAATGCACACT</td><td class="column-11">In C30F12.5</td><td class="column-12"></td>
+</tr>
+<tr class="row-21">
+	<td class="column-1">LG1</td><td class="column-2">I:1.67</td><td class="column-3">7,049,861</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi918</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25849" target="_blank">EG8870</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi918</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAATTATTTCATCATTCTTTAAAACTGCATCAT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-22">
+	<td class="column-1">LG1</td><td class="column-2">I:13.92</td><td class="column-3">12,687,214</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi919</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25850" target="_blank">EG8871</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi919</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATACTCCGAAATACGCGGTTAATTTTCTCAAAA</td><td class="column-11">In sra-25</td><td class="column-12"></td>
+</tr>
+<tr class="row-23">
+	<td class="column-1">LG1</td><td class="column-2">I:14.26</td><td class="column-3">12,930,427</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi398</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24333" target="_blank">EG7843</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi398</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TACTCTTCTCGAACTATGATGAAAAGTTGA</td><td class="column-11">In Y18D10A.21</td><td class="column-12"></td>
+</tr>
+<tr class="row-24">
+	<td class="column-1">LG1</td><td class="column-2">I:17.17</td><td class="column-3">13,063,874</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi413</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24376" target="_blank">EG7844</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi413</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATGTTTCGAGGTCACTAATAAGACTGTTT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-25">
+	<td class="column-1">LG1</td><td class="column-2">I:19.25</td><td class="column-3">13,351,226</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1002</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25920" target="_blank">EG8941</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi1002</em> I</td><td class="column-10">TATATGGCGTAACGGTCTCTCATCGCTCCGTAC</td><td class="column-11">In Y40B1A.3</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-26">
+	<td class="column-1">LG1</td><td class="column-2">I:2.07</td><td class="column-3">7,436,394</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi718</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24497" target="_blank">EG7838</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi718</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATTATAATTGTAAAAAGAAGTAAATTTTT</td><td class="column-11">In unc-13</td><td class="column-12"></td>
+</tr>
+<tr class="row-27">
+	<td class="column-1">LG1</td><td class="column-2">I:2.42</td><td class="column-3">7,958,150</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi977</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25898" target="_blank">EG8919</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi977</em> I</td><td class="column-10">TAGAAAAATCTGAATTCTTTCAGTTCTTCACAAT</td><td class="column-11">In T22C1.8</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-28">
+	<td class="column-1">LG1</td><td class="column-2">I:2.69</td><td class="column-3">8,219,493</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi946</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25875" target="_blank">EG8896</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi946</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAAGTGTATTTTATCGAGAAATTTTTAAAAAACG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-29">
+	<td class="column-1">LG1</td><td class="column-2">I:2.75</td><td class="column-3">8,346,811</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi623</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24464" target="_blank">EG7839</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi623</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATTCGGTGAAGAACAATCATGAGAAAAGA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-30">
+	<td class="column-1">LG1</td><td class="column-2">I:21.62</td><td class="column-3">13,636,871</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi571</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24451" target="_blank">EG7845</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi571</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATAAGGAAGGTTGCGAACTGAAATTTTTT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-31">
+	<td class="column-1">LG1</td><td class="column-2">I:21.64</td><td class="column-3">13,650,194</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1018</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25933" target="_blank">EG8954</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1018</em> I</td><td class="column-10">TAGCTCTTATTATTATCTATATTTTGATAATTTACT</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-32">
+	<td class="column-1">LG1</td><td class="column-2">I:22.30</td><td class="column-3">13,917,472</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi700</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24499" target="_blank">EG7846</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi700</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TACAATCTACACTTTTCACAGTTTCCATAC</td><td class="column-11">In clec-111</td><td class="column-12"></td>
+</tr>
+<tr class="row-33">
+	<td class="column-1">LG1</td><td class="column-2">I:22.34</td><td class="column-3">13,940,945</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1022</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25937" target="_blank">EG8958</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1022</em> I</td><td class="column-10">TAGTTGCATGCTACATTGATGACTTCAAAATTAA</td><td class="column-11">In Y71A12B.8</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-34">
+	<td class="column-1">LG1</td><td class="column-2">I:24.67</td><td class="column-3">14,380,521</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi926</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25857" target="_blank">EG8878</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi926</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TACATATTGTACCACTGAACGTGTTCCTAAACTG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-35">
+	<td class="column-1">LG1</td><td class="column-2">I:24.77</td><td class="column-3">14,387,440</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi981</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25901" target="_blank">EG8922</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi981</em> I</td><td class="column-10">TAAATTCCCGCATTTTTCGAAGATAAAAGCGAA</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-36">
+	<td class="column-1">LG1</td><td class="column-2">I:25.79</td><td class="column-3">14,524,049</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi723</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24500" target="_blank">EG7847</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi723</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAAGTTCTGCAAAACTAGTTTCCCATTGAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-37">
+	<td class="column-1">LG1</td><td class="column-2">I:25.92</td><td class="column-3">14,645,019</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi993</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25911" target="_blank">EG8932</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi993</em> I</td><td class="column-10">TATTTTAGAAGTTTATCTAAATTCAGTTCGTTGA</td><td class="column-11">In Y105E8B.7</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-38">
+	<td class="column-1">LG1</td><td class="column-2">I:29.18</td><td class="column-3">15,003,086</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi626</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24465" target="_blank">EG7848</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi626</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAATTGGTGTGACGTCACATCAGTCAATAG</td><td class="column-11">In mtd-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-39">
+	<td class="column-1">LG1</td><td class="column-2">I:29.97</td><td class="column-3">15,070,626</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi730</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24502" target="_blank">EG7854</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi730</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAGCCGCACGAGATTGAGCGATAACAGGTC</td><td class="column-11">In 18S rRNA. Non-unique. Maps to LG1: 15,063,429 and 15,070,626</td><td class="column-12"></td>
+</tr>
+<tr class="row-40">
+	<td class="column-1">LG1</td><td class="column-2">I:3.35</td><td class="column-3">8,993,439</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi590</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24450" target="_blank">EG7840</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi590</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAAATAATTTCCAGCTGCAGCTAAACTTCG</td><td class="column-11">In F32H2.8</td><td class="column-12"></td>
+</tr>
+<tr class="row-41">
+	<td class="column-1">LG1</td><td class="column-2">I:3.44</td><td class="column-3">9,050,831</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi923</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25854" target="_blank">EG8875</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi923</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TACCAATCAAGAAATCTCCATCAGAATTATACA</td><td class="column-11">In hgo-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-42">
+	<td class="column-1">LG1</td><td class="column-2">I:3.91</td><td class="column-3">9,803,196</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi959</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25883" target="_blank">EG8904</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi959</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAAACCCAACTTTTGCAATGGAATGGCACCGAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-43">
+	<td class="column-1">LG1</td><td class="column-2">I:30.0</td><td class="column-3">15,065,881</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>umnTi3</em></td><td class="column-7"></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>umnTi3</em> I; <em>unc-119(ed3)</em> III</td><td class="column-10"></td><td class="column-11"></td><td class="column-12">Generated by the CGC</td>
+</tr>
+<tr class="row-44">
+	<td class="column-1">LG1</td><td class="column-2">I:4.72</td><td class="column-3">10,166,146</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">mCherry</td><td class="column-6"><em>oxTi302</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24332" target="_blank">EG7841</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi302</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATATCGAGAGCCAACGGGAAACAATTGGG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-45">
+	<td class="column-1">LG1</td><td class="column-2">I:5.06</td><td class="column-3">10,713,324</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi979</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25899" target="_blank">EG8920</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi979</em> I</td><td class="column-10">NAAATTCCCCCGTATAAAAAGAAAGCGGCAACC</td><td class="column-11">In B0205.1</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-46">
+	<td class="column-1">LG1</td><td class="column-2">I:7.93</td><td class="column-3">11,259,211</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi925</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25856" target="_blank">EG8877</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi925</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">NACATCATCTCAAGGGAGATTGCCAAAACAAT</td><td class="column-11">In F36D1.8 (promoter)</td><td class="column-12"></td>
+</tr>
+<tr class="row-47">
+	<td class="column-1">LG1</td><td class="column-2">I:8.72</td><td class="column-3">11,460,740</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi917</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25848" target="_blank">EG8869</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi917</em> I ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATAATTTCCGGCATGGTCGGAATAACGCCG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-48">
+	<td class="column-1">LG1</td><td class="column-2">I:9.28</td><td class="column-3">11,592,512</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B + gaIs283</td><td class="column-6"><em>oxTi331</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24325" target="_blank">EG7213</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi331</em> I ; gaIs283</td><td class="column-10">TACAGTACCCCTGCTTTGCGGCGGGACCTA</td><td class="column-11">In unc-75</td><td class="column-12"></td>
+</tr>
+<tr class="row-49">
+	<td class="column-1">LG1</td><td class="column-2">I:9.62</td><td class="column-3">11,788,128</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi653</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24498" target="_blank">EG7842</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi653</em> I ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAGGCATGGGCTCAGGCTTCGACTTAGGCT</td><td class="column-11">In vab-10</td><td class="column-12"></td>
+</tr>
+<tr class="row-50">
+	<td class="column-1">LG2</td><td class="column-2">II:-0.38</td><td class="column-3">6,311,694</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi564</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24421" target="_blank">EG7866</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi564</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATTTTACATTTACTTTATCTGATGACAAC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-51">
+	<td class="column-1">LG2</td><td class="column-2">II:-0.61</td><td class="column-3">6,035,748</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi891</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25825" target="_blank">EG8846</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi891</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TACATACATGTAAAATAATTAAGCTAGACTTCAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-52">
+	<td class="column-1">LG2</td><td class="column-2">II:-0.92</td><td class="column-3">5,811,246</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi617</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24467" target="_blank">EG7865</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi617</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TACTTCAAGATATCAGTATCAGGTACATCG</td><td class="column-11">In ZK1248.5</td><td class="column-12"></td>
+</tr>
+<tr class="row-53">
+	<td class="column-1">LG2</td><td class="column-2">II:-1.02</td><td class="column-3">5,612,590</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi726</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24509" target="_blank">EG7864</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi726</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TACATACATACCTATAATATATTCAGAACA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-54">
+	<td class="column-1">LG2</td><td class="column-2">II:-1.99</td><td class="column-3">5,151,443</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1011</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25928" target="_blank">EG8949</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1011</em> II</td><td class="column-10">TACACTAAAATTATGGTAGTTTTTCCTCTTCTTT</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-55">
+	<td class="column-1">LG2</td><td class="column-2">II:-11.63</td><td class="column-3">2,770,138</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi974</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25895" target="_blank">EG8916</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi974</em> II</td><td class="column-10">TAACGTGAGAGCTTCTCTAGTATCATCTTTGGA</td><td class="column-11">In fbxb-105</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-56">
+	<td class="column-1">LG2</td><td class="column-2">II:-12.17</td><td class="column-3">2,671,028</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi677</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24506" target="_blank">EG7860</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi677</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATAACATTTTTCGAATGTTAAGTTTCATG</td><td class="column-11">In sri-57</td><td class="column-12"></td>
+</tr>
+<tr class="row-57">
+	<td class="column-1">LG2</td><td class="column-2">II:-12.31</td><td class="column-3">2,609,730</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi402</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24334" target="_blank">EG7859</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi402</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAAATAAAAAAGTTTCAAAAATTTTTTATA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-58">
+	<td class="column-1">LG2</td><td class="column-2">II:-14.32</td><td class="column-3">1,834,746</td><td class="column-4">P<em>myo-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi886</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25820" target="_blank">EG8841</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi886</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAACATTGCAGACTTCACTTGGGT</td><td class="column-11">In T08E11.8</td><td class="column-12"></td>
+</tr>
+<tr class="row-59">
+	<td class="column-1">LG2</td><td class="column-2">II:-14.52</td><td class="column-3">1,725,214</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi729</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24505" target="_blank">EG7858</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi729</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAGATACGATTTGTTTTAGCTTCAGTCTCA</td><td class="column-11">In fbxb-11.</td><td class="column-12"></td>
+</tr>
+<tr class="row-60">
+	<td class="column-1">LG2</td><td class="column-2">II:-15.12</td><td class="column-3">1,639,547</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi984</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25903" target="_blank">EG8924</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi984</em> II</td><td class="column-10">TATATACAGCATGAAGTGAAGAATATAATTTGCAG</td><td class="column-11">In srh-72</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-61">
+	<td class="column-1">LG2</td><td class="column-2">II:-15.44</td><td class="column-3">1,470,341</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi624</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24466" target="_blank">EG7856</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi624</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAGACTAGTACTTACCACTATACGATTTGA</td><td class="column-11">In col-70</td><td class="column-12"></td>
+</tr>
+<tr class="row-62">
+	<td class="column-1">LG2</td><td class="column-2">II:-15.96</td><td class="column-3">136,399</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi992</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25910" target="_blank">EG8931</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi992</em> II</td><td class="column-10">TATTAATCGATGAGCACAATTGGGTAGTAGGA</td><td class="column-11">In K10B4.1</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-63">
+	<td class="column-1">LG2</td><td class="column-2">II:-16.19</td><td class="column-3">93,136</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi724</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24503" target="_blank">EG7855</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi724</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAGACCAATCTGTTCCAGAAGATACCATAA</td><td class="column-11">In C50D2.7</td><td class="column-12"></td>
+</tr>
+<tr class="row-64">
+	<td class="column-1">LG2</td><td class="column-2">II:-17.95</td><td class="column-3">49,663</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi944</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25873" target="_blank">EG8894</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi944</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAGCATCTTCGTCGCTTTCAATTTCAGGTATT</td><td class="column-11">In C23H3.5</td><td class="column-12"></td>
+</tr>
+<tr class="row-65">
+	<td class="column-1">LG2</td><td class="column-2">II:-2.02</td><td class="column-3">5,130,813</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi877</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25813" target="_blank">EG8834</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi877</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATTGTATTCAAAATTTGCAAGCTACATAGCAG</td><td class="column-11">In ggr-3</td><td class="column-12"></td>
+</tr>
+<tr class="row-66">
+	<td class="column-1">LG2</td><td class="column-2">II:-2.60</td><td class="column-3">5,011,388</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi941</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25871" target="_blank">EG8892</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi941</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAAACATTTTTCAGAATATTTTGAACAACAAAAG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-67">
+	<td class="column-1">LG2</td><td class="column-2">II:-4.73</td><td class="column-3">4,382,212</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi717</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24508" target="_blank">EG7863</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi717</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TACATCATCTTTCCCATATCACATTTTCGT</td><td class="column-11">In fkh-6</td><td class="column-12"></td>
+</tr>
+<tr class="row-68">
+	<td class="column-1">LG2</td><td class="column-2">II:-5.62</td><td class="column-3">4,091,582</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi647</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24507" target="_blank">EG7862</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi647</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TACGTGCCTGCCTACCGCCTGCATTTTGGC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-69">
+	<td class="column-1">LG2</td><td class="column-2">II:0.12</td><td class="column-3">6,816,385</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi939</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25869" target="_blank">EG8890</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi939</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAACTTCTAAAACTGATTTTATAAAAAATATTT</td><td class="column-11">Intergenic (snt-1 UTR)</td><td class="column-12"></td>
+</tr>
+<tr class="row-70">
+	<td class="column-1">LG2</td><td class="column-2">II:0.13</td><td class="column-3">6,865,705</td><td class="column-4">P<em>vha-6</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi882</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25817" target="_blank">EG8838</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi882</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAATTCCCGCATAGTGCGCGGCACTCAGCGG</td><td class="column-11">In ncRNA C44B7.21</td><td class="column-12"></td>
+</tr>
+<tr class="row-71">
+	<td class="column-1">LG2</td><td class="column-2">II:0.49</td><td class="column-3">7,110,236</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi394</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24377" target="_blank">EG7867</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi394</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATAACGCTCACCGTTGATGAACATCCATT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-72">
+	<td class="column-1">LG2</td><td class="column-2">II:0.50</td><td class="column-3">7,247,795</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi629</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24510" target="_blank">EG7868</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi629</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATTAACACTGGTTCAAATGCGCGATGCAG</td><td class="column-11">In F32A5.2</td><td class="column-12"></td>
+</tr>
+<tr class="row-73">
+	<td class="column-1">LG2</td><td class="column-2">II:0.50</td><td class="column-3">7,169,878</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi904</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25837" target="_blank">EG8858</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi904</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATATCAATTGTTATTAGTCATTAAAAAAAACT</td><td class="column-11">In dyf-13</td><td class="column-12"></td>
+</tr>
+<tr class="row-74">
+	<td class="column-1">LG2</td><td class="column-2">II:0.56</td><td class="column-3">7,767,187</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi940</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25870" target="_blank">EG8891</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi940</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TACATCCTAATATTAAAAAAAACCACTCTGAAA</td><td class="column-11">In C06A8.8</td><td class="column-12"></td>
+</tr>
+<tr class="row-75">
+	<td class="column-1">LG2</td><td class="column-2">II:0.61</td><td class="column-3">7,918,066</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi582</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24452" target="_blank">EG7869</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi582</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAGAATTCAGAAATAACTAGCAGACATGAA</td><td class="column-11">In tag-341</td><td class="column-12"></td>
+</tr>
+<tr class="row-76">
+	<td class="column-1">LG2</td><td class="column-2">II:0.83</td><td class="column-3">8,641,549</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi540</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24422" target="_blank">EG7870</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi540</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATAAGTAGTTTTTAGTAGTTACTGTCTCA</td><td class="column-11">In D2085.7</td><td class="column-12"></td>
+</tr>
+<tr class="row-77">
+	<td class="column-1">LG2</td><td class="column-2">II:0.84</td><td class="column-3">8,679,134</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi976</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25897" target="_blank">EG8918</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi976</em> II</td><td class="column-10">NACTTGATATTAACAGAAGCTGTTAAACAAT</td><td class="column-11">In D2085.5</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-78">
+	<td class="column-1">LG2</td><td class="column-2">II:0.87</td><td class="column-3">8,739,383</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi548</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24423" target="_blank">EG7871</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi548</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATTTCAAAGACATTCCTGTTCGCGTTCCC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-79">
+	<td class="column-1">LG2</td><td class="column-2">II:0.87</td><td class="column-3">8,723,252</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi990</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25908" target="_blank">EG8929</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi990</em> II</td><td class="column-10">TACTTCCCATCAGCTTAGTAACGTCTTGGAC</td><td class="column-11">In trcs-2</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-80">
+	<td class="column-1">LG2</td><td class="column-2">II:1.48</td><td class="column-3">9,513,818</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi573</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24453" target="_blank">EG7872</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi573</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATATTCATTTGCTATAATAGCATCAGAGA</td><td class="column-11">In gcy-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-81">
+	<td class="column-1">LG2</td><td class="column-2">II:1.73</td><td class="column-3">9,839,241</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi609</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24468" target="_blank">EG7873</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi609</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATTAGTGAATCAAGTTCGAAAAATCTATT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-82">
+	<td class="column-1">LG2</td><td class="column-2">II:10.05</td><td class="column-3">12,462,544</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi930</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25861" target="_blank">EG8882</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi930</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATTTCTGAAGTACTGAATCACCTTAAAAA</td><td class="column-11">In F15A4.2</td><td class="column-12"></td>
+</tr>
+<tr class="row-83">
+	<td class="column-1">LG2</td><td class="column-2">II:10.79</td><td class="column-3">12,708,603</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1010</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25927" target="_blank">EG8948</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1010</em> II</td><td class="column-10">TAATATGTACACTAGAAAATTGTTGGAAGA</td><td class="column-11">In tbc-17</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-84">
+	<td class="column-1">LG2</td><td class="column-2">II:12.65</td><td class="column-3">12,954,556</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi296</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24335" target="_blank">EG7879</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi296</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAATACGGGGGGAGATTTTCAGCATTTCAG</td><td class="column-11">In Y38F1A</td><td class="column-12"></td>
+</tr>
+<tr class="row-85">
+	<td class="column-1">LG2</td><td class="column-2">II:16.25</td><td class="column-3">13,245,885</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi589</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24456" target="_blank">EG7880</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi589</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATTTTCACAGGAAATTCCTTTCGTGGGTA</td><td class="column-11">In F15D4.5</td><td class="column-12"></td>
+</tr>
+<tr class="row-86">
+	<td class="column-1">LG2</td><td class="column-2">II:18.17</td><td class="column-3">13,576,058</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi969</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25891" target="_blank">EG8912</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi969</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATTGCCGGAAATTCGACTGAAAACCGGCAAT</td><td class="column-11">In lin-38</td><td class="column-12"></td>
+</tr>
+<tr class="row-87">
+	<td class="column-1">LG2</td><td class="column-2">II:18.64</td><td class="column-3">13,601,638</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi409</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24378" target="_blank">EG7881</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi409</em> II ; <em>unc-119(ed3)</em> III ; <em>him-5(e1490)</em> V</td><td class="column-10">TATTAAGATTATTTCGGCGAGTTTCACATA</td><td class="column-11">In csp-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-88">
+	<td class="column-1">LG2</td><td class="column-2">II:2.43</td><td class="column-3">10,335,848</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi310</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24331" target="_blank">EG7828</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi310</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAAGTGTATTTTTGCTATTTTTTTAATCATAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-89">
+	<td class="column-1">LG2</td><td class="column-2">II:2.45</td><td class="column-3">10,347,029</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi714</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24511" target="_blank">EG7874</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi714</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAAAATAACTTTTATCGTAAGTTTAAACAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-90">
+	<td class="column-1">LG2</td><td class="column-2">II:2.59</td><td class="column-3">10,460,500</td><td class="column-4">P<em>myo-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi887</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25821" target="_blank">EG8842</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi887</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAAGTGNTTCCGGTAAAGTGTTGAAAAAGT</td><td class="column-11">In ZK673.11</td><td class="column-12"></td>
+</tr>
+<tr class="row-91">
+	<td class="column-1">LG2</td><td class="column-2">II:20.30</td><td class="column-3">13,818,654</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi943</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25872" target="_blank">EG8893</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi943</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TACTTGGTAACGGCCTTGGTTCCCTCAGACA</td><td class="column-11">in histone (not unique)</td><td class="column-12"></td>
+</tr>
+<tr class="row-92">
+	<td class="column-1">LG2</td><td class="column-2">II:20.47</td><td class="column-3">13,851,592</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi657</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24514" target="_blank">EG7882</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi657</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAAAATTTAACATATTTAAAAAAAAATTTT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-93">
+	<td class="column-1">LG2</td><td class="column-2">II:22.40</td><td class="column-3">14,074,299</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi607</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24469" target="_blank">EG7884</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi607</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATGCCCCCCAAGATACACCCCAGTTTGTC</td><td class="column-11">In xrn-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-94">
+	<td class="column-1">LG2</td><td class="column-2">II:22.90</td><td class="column-3">14,310,914</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi721</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24515" target="_blank">EG7885</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi721</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAAAATCGATTAATTTTTTTTCCCGGAAAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-95">
+	<td class="column-1">LG2</td><td class="column-2">II:22.90</td><td class="column-3">14,289,311</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi924</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25855" target="_blank">EG8876</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi924</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">(N)ACTACTTCCCCTACGCCCAGTAAAGT</td><td class="column-11">In srh-42</td><td class="column-12"></td>
+</tr>
+<tr class="row-96">
+	<td class="column-1">LG2</td><td class="column-2">II:24.67</td><td class="column-3">15,249,353</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">[tdTomato:H2B</td><td class="column-6"><em>oxTi399</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24379" target="_blank">EG7886</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi399</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATTATAATTAATTAGAAATTTCTAGAAAT</td><td class="column-11">In tig-3</td><td class="column-12"></td>
+</tr>
+<tr class="row-97">
+	<td class="column-1">LG2</td><td class="column-2">II:3.08</td><td class="column-3">10,546,809</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi957</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25882" target="_blank">EG8903</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi957</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TACTGTGTAGTAGTAAATCAATCAAATGTCT</td><td class="column-11">in mnk-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-98">
+	<td class="column-1">LG2</td><td class="column-2">II:3.13</td><td class="column-3">10,754,369</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi574</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24454" target="_blank">EG7875</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi574</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAAGTTTTTTTGAACATTTTATTGGTAGCT</td><td class="column-11">In mpz-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-99">
+	<td class="column-1">LG2</td><td class="column-2">II:3.13</td><td class="column-3">10,966,694</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi722</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24512" target="_blank">EG7876</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi722</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TATGTGCAAATTTTGAATTTTTGACTGAAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-100">
+	<td class="column-1">LG2</td><td class="column-2">II:3.15</td><td class="column-3">11,029,447</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi903</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25836" target="_blank">EG8857</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi903</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATCTTGAAGGGTAATATGAACATTTACGAGCTT</td><td class="column-11">In nlp-18</td><td class="column-12"></td>
+</tr>
+<tr class="row-101">
+	<td class="column-1">LG2</td><td class="column-2">II:3.16</td><td class="column-3">11,056,681</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi929</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25860" target="_blank">EG8881</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi929</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TAAGTACTTTTGTTGTCATTTTGTTTTGGACG</td><td class="column-11">In F33A8.6</td><td class="column-12"></td>
+</tr>
+<tr class="row-102">
+	<td class="column-1">LG2</td><td class="column-2">II:3.34</td><td class="column-3">11,168,622</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi583</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24455" target="_blank">EG7877</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi583</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAATATTTCAAGGAAGGGCCGGCCTGCTAG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-103">
+	<td class="column-1">LG2</td><td class="column-2">II:3.49</td><td class="column-3">11,469,692</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi931</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25862" target="_blank">EG8883</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi931</em> II ;  <em>unc-119(ed3)</em> III</td><td class="column-10">TATTTTACAATTAGAATTTTTCGCTCATTTTCCGC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-104">
+	<td class="column-1">LG2</td><td class="column-2">II:3.79</td><td class="column-3">11,601,311</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi720</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24513" target="_blank">EG7878</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi720</em> II ; <em>unc-119(ed3)</em> III</td><td class="column-10">TAGTATGCCAATTAAAAATCAATTAGTTTT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-105">
+	<td class="column-1">LG3</td><td class="column-2">II:-7.66</td><td class="column-3">3,207,601</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi706</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24518" target="_blank">EG7890</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3) oxTi706</em> III</td><td class="column-10">TATTAGGTGACGATC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-106">
+	<td class="column-1">LG3</td><td class="column-2">III:-0.26</td><td class="column-3">8,440,662</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi719</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24520" target="_blank">EG7897</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi719 unc-119(ed3)</em> III</td><td class="column-10">TAAGTTTCAATAAGCAATAGCAATAAGTTT</td><td class="column-11">In ZK1236.7</td><td class="column-12"></td>
+</tr>
+<tr class="row-107">
+	<td class="column-1">LG3</td><td class="column-2">III:-0.35</td><td class="column-3">8,258,097</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi962</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25885" target="_blank">EG8906</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi962</em>  <em>unc-119(ed3)</em> III</td><td class="column-10">TAACTACTTTTACGAACTGTACATTATAGCAGAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-108">
+	<td class="column-1">LG3</td><td class="column-2">III:-0.36</td><td class="column-3">8,212,287</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi897</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25830" target="_blank">EG8851</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi897</em> <em>unc-119(ed3)</em> III</td><td class="column-10">TAATATCGTGTAAGTACTGTGACAACAAAGAAG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-109">
+	<td class="column-1">LG3</td><td class="column-2">III:-0.45</td><td class="column-3">8,004,972</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1001</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25919" target="_blank">EG8940</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi1001</em></td><td class="column-10">TACTCCTTCTTCATNACTTAACAATCAACCCATN</td><td class="column-11">In C06G4.6</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-110">
+	<td class="column-1">LG3</td><td class="column-2">III:-0.93</td><td class="column-3">6,852,302</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi892</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25826" target="_blank">EG8847</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi892</em> <em>unc-119(ed3)</em> III</td><td class="column-10">TATATTTTATGTTCTTGATC</td><td class="column-11">In srv-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-111">
+	<td class="column-1">LG3</td><td class="column-2">III:-1.01</td><td class="column-3">6,689,580</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi627</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24519" target="_blank">EG7896</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi627 unc-119(ed3)</em> III</td><td class="column-10">TATTACTTGATTGCTCATCTCAAAGCTTAA</td><td class="column-11">In rbf-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-112">
+	<td class="column-1">LG3</td><td class="column-2">III:-1.41</td><td class="column-3">6,196,016</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi872</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25808" target="_blank">EG8829</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> <em>oxTi872</em> III</td><td class="column-10">TATAAACTTTGAAAAAAAAACCGGCAAACTTTT</td><td class="column-11">In C23G10.7 3'UTR</td><td class="column-12"></td>
+</tr>
+<tr class="row-113">
+	<td class="column-1">LG3</td><td class="column-2">III:-1.42</td><td class="column-3">6,076,840</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi411</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24380" target="_blank">EG7895</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi411 unc-119(ed3)</em> III</td><td class="column-10">TAAATGTAATTTTTTTTTTTAACTAAACCG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-114">
+	<td class="column-1">LG3</td><td class="column-2">III:-1.42</td><td class="column-3">6,058,432</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi603</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24472" target="_blank">EG7894</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi603 unc-119(ed3)</em> III</td><td class="column-10">TACACCTCATTTTCCTGTTCAAAATCTAGA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-115">
+	<td class="column-1">LG3</td><td class="column-2">III:-1.43</td><td class="column-3">5,935,821</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>umnTi6</em></td><td class="column-7"></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>umnTi6 unc-119(ed3)</em> III</td><td class="column-10"></td><td class="column-11"></td><td class="column-12">Generated by the CGC</td>
+</tr>
+<tr class="row-116">
+	<td class="column-1">LG3</td><td class="column-2">III:-14.69</td><td class="column-3">2,365,382</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1005</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25922" target="_blank">EG8943</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi1005</em></td><td class="column-10">TAAAATGAAAAAGTAACGCTTTTAAACGATTTCG</td><td class="column-11">In srd-69</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-117">
+	<td class="column-1">LG3</td><td class="column-2">III:-15.41</td><td class="column-3">2,077,990</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi945</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25874" target="_blank">EG8895</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi945</em>  <em>unc-119(ed3)</em> III</td><td class="column-10">TACCTGTTGAATTGGAATTCAAGACAAAAACC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-118">
+	<td class="column-1">LG3</td><td class="column-2">III:-22.58</td><td class="column-3">1,247,913</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B + gaIs283</td><td class="column-6"><em>oxTi330</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24324" target="_blank">EG7212</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi330</em> III ; gaIs283</td><td class="column-10">TAAAACCACGGAATATGGAAAAAGTTCCCG</td><td class="column-11">In fbxa-76</td><td class="column-12"></td>
+</tr>
+<tr class="row-119">
+	<td class="column-1">LG3</td><td class="column-2">III:-26.23</td><td class="column-3">763,007</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi641</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24517" target="_blank">EG7888</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi641 unc-119(ed3)</em> III</td><td class="column-10">TATGTGAATTTAGGTTTTATGTAAGACCAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-120">
+	<td class="column-1">LG3</td><td class="column-2">III:-27.22</td><td class="column-3">15,501</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi731</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24516" target="_blank">EG7887</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi731 unc-119(ed3)</em> III</td><td class="column-10">TAGAAACGTGTAGCCTTATCAATGTATCAC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-121">
+	<td class="column-1">LG3</td><td class="column-2">III:-3.17</td><td class="column-3">4,454,757</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi935</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25866" target="_blank">EG8887</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi935</em> <em>unc-119(ed3)</em> III</td><td class="column-10">NAGAAGATATGTATAATGCTAAAATTCTTTTTTT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-122">
+	<td class="column-1">LG3</td><td class="column-2">III:-3.47</td><td class="column-3">4,238,204</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi615</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24471" target="_blank">EG7893</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi615 unc-119(ed3)</em> III</td><td class="column-10">TAAACAATTTTTTTAGTGGGCGCTCAATAG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-123">
+	<td class="column-1">LG3</td><td class="column-2">III:-3.80</td><td class="column-3">4,102,940</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1024</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25939" target="_blank">EG8960</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1024</em></td><td class="column-10">TAGGTAAAAATTCCATCAGTTTGAATTGTGTCT</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-124">
+	<td class="column-1">LG3</td><td class="column-2">III:-3.94</td><td class="column-3">4,060,854</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi975</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25896" target="_blank">EG8917</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi975</em></td><td class="column-10">TACATGGTTGAACCATTAACTGAGTNGGTTAA</td><td class="column-11">Intergenic/pseudogene</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-125">
+	<td class="column-1">LG3</td><td class="column-2">III:-4.08</td><td class="column-3">3,974,175</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi612</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24470" target="_blank">EG7892</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi612 unc-119(ed3)</em> III</td><td class="column-10">TATGTCAGTGAACACATAACCAAACTGGTA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-126">
+	<td class="column-1">LG3</td><td class="column-2">III:-4.25</td><td class="column-3">3,771,500</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>umnTi1</em></td><td class="column-7"></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>umnTi1 unc-119(ed3)</em> III</td><td class="column-10"></td><td class="column-11"></td><td class="column-12">Generated by the CGC</td>
+</tr>
+<tr class="row-127">
+	<td class="column-1">LG3</td><td class="column-2">III:-5.98</td><td class="column-3">3,524,591</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi544</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24424" target="_blank">EG7891</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi544 unc-119(ed3)</em> III</td><td class="column-10">TAACATCATTTTGCAGGGCTATTATTAATG</td><td class="column-11">In pitp-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-128">
+	<td class="column-1">LG3</td><td class="column-2">III:0.03</td><td class="column-3">8,915,141</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi956</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25881" target="_blank">EG8902</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi956</em> III  <em>unc-119(ed3)</em> III</td><td class="column-10">TACACCATTACAGGAAGCTCTATCAAATTCATC</td><td class="column-11">In trxr-2</td><td class="column-12"></td>
+</tr>
+<tr class="row-129">
+	<td class="column-1">LG3</td><td class="column-2">III:1.23</td><td class="column-3">9,927,302</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi619</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24473" target="_blank">EG7898</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi619 unc-119(ed3)</em> III</td><td class="column-10">TAAAATCAACGGCAGTCTAGACTGGAGA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-130">
+	<td class="column-1">LG3</td><td class="column-2">III:11.80</td><td class="column-3">11,696,626</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi546</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24425" target="_blank">EG7900</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3) oxTi546</em> III</td><td class="column-10">TATTCACGTGGTGCCAGGCTGTCCCATTAC</td><td class="column-11">In Y41C4A.6</td><td class="column-12"></td>
+</tr>
+<tr class="row-131">
+	<td class="column-1">LG3</td><td class="column-2">III:13.25</td><td class="column-3">11,816,400</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>umnTi2</em></td><td class="column-7"></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>umnTi2 unc-119(ed3)</em> III</td><td class="column-10"></td><td class="column-11"></td><td class="column-12">Generated by the CGC</td>
+</tr>
+<tr class="row-132">
+	<td class="column-1">LG3</td><td class="column-2">III:14.97</td><td class="column-3">12,113,652</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi539</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24426" target="_blank">EG7901</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3) oxTi539</em> III</td><td class="column-10">TATATATTACTGATTTAGAATGCTCTTGCTC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-133">
+	<td class="column-1">LG3</td><td class="column-2">III:19.10</td><td class="column-3">12,863,287</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi989</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25907" target="_blank">EG8928</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi989</em></td><td class="column-10">TATTTCTTCCCCTTTTTATTTGCTTTTTTGCATCA</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-134">
+	<td class="column-1">LG3</td><td class="column-2">III:21.39</td><td class="column-3">13,706,630</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi713</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24522" target="_blank">EG7902</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3) oxTi713</em> III</td><td class="column-10">TAGATAGAGTGAAGTAGGTTAAAAAAGAGC</td><td class="column-11">In lit-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-135">
+	<td class="column-1">LG3</td><td class="column-2">III:22.01</td><td class="column-3">13,780,498</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi715</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24523" target="_blank">EG7903</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3) oxTi715</em> III</td><td class="column-10">TAGAAGATGAATTAAAAGTGTTACATTTAG</td><td class="column-11">In pot-3</td><td class="column-12"></td>
+</tr>
+<tr class="row-136">
+	<td class="column-1">LG4</td><td class="column-2">IV:-1.41</td><td class="column-3">3,951,234</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">mCherry</td><td class="column-6"><em>oxTi420</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24381" target="_blank">EG7910</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi420 </em> IV</td><td class="column-10">TATGATCTTTCGTCACGAACAAATGGACTA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-137">
+	<td class="column-1">LG4</td><td class="column-2">IV:-16.25</td><td class="column-3">1,691,577</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi927</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25858" target="_blank">EG8879</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ;<em>oxTi927</em> IV</td><td class="column-10">TAATTGATTGCGTCTAACTTAATTCAATATAGCT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-138">
+	<td class="column-1">LG4</td><td class="column-2">IV:-19.29</td><td class="column-3">1,425,441</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi670</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24526" target="_blank">EG7909</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi670 </em> IV</td><td class="column-10">TATACATCAGATTAGAGCAAAATCAATCAT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-139">
+	<td class="column-1">LG4</td><td class="column-2">IV:-22.29</td><td class="column-3">1,064,173</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi636</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24525" target="_blank">EG7908</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi636 </em> IV</td><td class="column-10">TAAATTTCTAAGTATCAAATCATAGCCAAG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-140">
+	<td class="column-1">LG4</td><td class="column-2">IV:-25.76</td><td class="column-3">563,308</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi914</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25846" target="_blank">EG8867</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi914</em> IV</td><td class="column-10">TATGCCAGCAGACGTTCTGTGTTAATACAAACA</td><td class="column-11">F56A11.7</td><td class="column-12"></td>
+</tr>
+<tr class="row-141">
+	<td class="column-1">LG4</td><td class="column-2">IV:-26.58</td><td class="column-3">278,064</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi408</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24337" target="_blank">EG7907</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi408 </em> IV ; <em>him-5(e1490)</em> V</td><td class="column-10">TACACTTGTCATGCAACTAATGTTGCCGGG</td><td class="column-11">In sma-10</td><td class="column-12"></td>
+</tr>
+<tr class="row-142">
+	<td class="column-1">LG4</td><td class="column-2">IV:-26.79</td><td class="column-3">239,554</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi608</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24474" target="_blank">EG7906</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi608 </em> IV</td><td class="column-10">TAGATGTTTCTCCACTAAAAACGCTAATCG</td><td class="column-11">In fnta-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-143">
+	<td class="column-1">LG4</td><td class="column-2">IV:-26.93</td><td class="column-3">132,649</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi390</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24336" target="_blank">EG7905</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi390 </em> IV</td><td class="column-10">TACATAAATTTTTAGTTATAATCACAAATT</td><td class="column-11">In daf-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-144">
+	<td class="column-1">LG4</td><td class="column-2">IV:-27.28</td><td class="column-3">7,631</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi716</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24524" target="_blank">EG7904</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi716</em> IV</td><td class="column-10">TAGAGTACCCTAATGTATCCTTAAATTACC</td><td class="column-11">In frm-5.2 or frm-5.1.</td><td class="column-12">Non-unique. 7,631 or 40,248 Chr. IV. </td>
+</tr>
+<tr class="row-145">
+	<td class="column-1">LG4</td><td class="column-2">IV:-5.63</td><td class="column-3">3,208,490</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi915</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25847" target="_blank">EG8868</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi915</em> IV</td><td class="column-10">TAAACTCTTCAGCCTCACTCAAATTCTTCAACC</td><td class="column-11">In puf-4 (pseudogene)</td><td class="column-12"></td>
+</tr>
+<tr class="row-146">
+	<td class="column-1">LG4</td><td class="column-2">IV:0.09</td><td class="column-3">4,281,636</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi705</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24527" target="_blank">EG7911</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi705 </em> IV</td><td class="column-10">TATAGTACGACTGTATTAAAAGCAATCCAA</td><td class="column-11">In F15E6.6</td><td class="column-12"></td>
+</tr>
+<tr class="row-147">
+	<td class="column-1">LG4</td><td class="column-2">IV:1.39</td><td class="column-3">4,886,853</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi397</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24382" target="_blank">EG7912</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi397 </em> IV</td><td class="column-10">TATACAGTTTCTGAATCTCTTTTGATTGTC</td><td class="column-11">In str-166</td><td class="column-12"></td>
+</tr>
+<tr class="row-148">
+	<td class="column-1">LG4</td><td class="column-2">IV:1.39</td><td class="column-3">4,909,581</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi563</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24427" target="_blank">EG7913</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi563 </em> IV</td><td class="column-10">TATGTGTATACGTTTGAAGCTAGTAGTGTA</td><td class="column-11">In str-159</td><td class="column-12"></td>
+</tr>
+<tr class="row-149">
+	<td class="column-1">LG4</td><td class="column-2">IV:1.39</td><td class="column-3">4,922,692</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi622</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24475" target="_blank">EG7914</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi622 </em> IV</td><td class="column-10">TAGTACTGTAGAGGTACTGTAGGAGTACTG</td><td class="column-11">In Y9C9A.8</td><td class="column-12">Non-unique. 4,922,692 or 4,924,961 or 4,927,245 Chr. IV. </td>
+</tr>
+<tr class="row-150">
+	<td class="column-1">LG4</td><td class="column-2">IV:1.58</td><td class="column-3">5,230,794</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">mCherry</td><td class="column-6"><em>oxTi419</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24338" target="_blank">EG7915</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi419 </em> IV</td><td class="column-10">TATACTGTTCCGCTGGTAATGAAAACAATG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-151">
+	<td class="column-1">LG4</td><td class="column-2">IV:1.82</td><td class="column-3">5,538,889</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi880</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25816" target="_blank">EG8837</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi880</em> IV</td><td class="column-10">TAACTGGAGTGAATAAAGGAATCTCTCTTCTTC</td><td class="column-11">In drp-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-152">
+	<td class="column-1">LG4</td><td class="column-2">IV:11.69</td><td class="column-3">14,278,434</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi971</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25893" target="_blank">EG8914</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi971</em> IV</td><td class="column-10">NAAGTTTAATATAGAGTAGGAATATTGAATTGAA</td><td class="column-11">In Y64G10A.6</td><td class="column-12"></td>
+</tr>
+<tr class="row-153">
+	<td class="column-1">LG4</td><td class="column-2">IV:12.29</td><td class="column-3">14,665,718</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi391</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24386" target="_blank">EG7933</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi391 </em> IV</td><td class="column-10">TATTGTTGAGTTCCAAAAGTTATTGAGACG</td><td class="column-11">In anoh-2</td><td class="column-12"></td>
+</tr>
+<tr class="row-154">
+	<td class="column-1">LG4</td><td class="column-2">IV:14.22</td><td class="column-3">15,587,320</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi912</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25845" target="_blank">EG8866</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi912</em> IV</td><td class="column-10">TACTGATAAAGAGGAAGCTACTAATTCGTCCTTCAT</td><td class="column-11">Intergenic (piRNA cluster)</td><td class="column-12"></td>
+</tr>
+<tr class="row-155">
+	<td class="column-1">LG4</td><td class="column-2">IV:14.35</td><td class="column-3">15,997,713</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>umnTi7</em></td><td class="column-7"></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III; <em>umnTi7</em> IV</td><td class="column-10"></td><td class="column-11"></td><td class="column-12">Generated by the CGC</td>
+</tr>
+<tr class="row-156">
+	<td class="column-1">LG4</td><td class="column-2">IV:15.09</td><td class="column-3">16,494,495</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi554</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24432" target="_blank">EG7934</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi554 </em> IV</td><td class="column-10">TAGATAGATATAGATGAGATGAAGAGCGTT</td><td class="column-11">In Y51H4A.2</td><td class="column-12"></td>
+</tr>
+<tr class="row-157">
+	<td class="column-1">LG4</td><td class="column-2">IV:15.17</td><td class="column-3">16,635,091</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1000</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25918" target="_blank">EG8939</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi1000</em> IV</td><td class="column-10">TATGTGCATGTGCAAAATCAACAAAAACTCCAGTAAA</td><td class="column-11">Intergenic (piRNA cluster)</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-158">
+	<td class="column-1">LG4</td><td class="column-2">IV:16.64</td><td class="column-3">17,387,639</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi581</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24460" target="_blank">EG7935</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi581 </em> IV</td><td class="column-10">TAAACAATTTATCTTTGAATTTATATCTAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-159">
+	<td class="column-1">LG4</td><td class="column-2">IV:2.45</td><td class="column-3">5,876,776</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi208</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24339" target="_blank">EG7916</a></td><td class="column-8"><em>cbr-unc-119(+)</em> and NeoR and P<em>hsp</em>:<em>peel-1</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi208 </em> IV</td><td class="column-10">TAGTTTTTGATTGATGCAATGTAACCGTGT</td><td class="column-11">In srv-21</td><td class="column-12"></td>
+</tr>
+<tr class="row-160">
+	<td class="column-1">LG4</td><td class="column-2">IV:2.45</td><td class="column-3">5,881,662</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi994</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25912" target="_blank">EG8933</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi994</em> IV</td><td class="column-10">TATCTCTGAATAGTCATTAGTAGGCAATTCCATTACA</td><td class="column-11">Intergenic (pseudogene)</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-161">
+	<td class="column-1">LG4</td><td class="column-2">IV:2.79</td><td class="column-3">5,956,742</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi938</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25868" target="_blank">EG8889</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi938</em> IV</td><td class="column-10">TATTAACAAGCTTTCACTGATTCCATATCCATCTGC</td><td class="column-11">Intergenic (piRNA cluster)</td><td class="column-12"></td>
+</tr>
+<tr class="row-162">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.20</td><td class="column-3">6,403,618</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1017</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25932" target="_blank">EG8953</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1017</em> IV</td><td class="column-10">TAATTGCAAATCACCTGCTCAAATTCTTCAAATTT</td><td class="column-11">Intergenic (piRNA cluster)</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-163">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.22</td><td class="column-3">6,707,019</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi616</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24476" target="_blank">EG7917</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi616 </em> IV</td><td class="column-10">TATATTGTAGAGAAAACTTTATTAAAACTG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-164">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.22</td><td class="column-3">6,673,721</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi949</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25877" target="_blank">EG8898</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi949</em> IV</td><td class="column-10">TAGAACACGATGGCTCGTTTTTCAAGCTATTGAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-165">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.23</td><td class="column-3">6,785,258</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi988</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25906" target="_blank">EG8927</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi988</em> IV</td><td class="column-10">TACTCTTTTTACAGCTCTCTCTAACTA</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-166">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.24</td><td class="column-3">6,810,857</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi727</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24528" target="_blank">EG7918</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi727 </em> IV</td><td class="column-10">TAAACTATCAAAAAAAAACTAAATTAAAAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-167">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.29</td><td class="column-3">7,175,624</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi584</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24457" target="_blank">EG7919</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi584 </em> IV</td><td class="column-10">TAAATTACAGATGACGTCTCTGTCTGAGAT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-168">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.71</td><td class="column-3">8,352,355</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi551</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24428" target="_blank">EG7920</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi551 </em> IV</td><td class="column-10">TACAGAATGAAGTGGAAAAAATTCGAACCA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-169">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.75</td><td class="column-3">8,385,741</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1008</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25925" target="_blank">EG8946</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1008</em> IV</td><td class="column-10">TACTTTATGGTTACGACTNAAAACTTTAACATATTT</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-170">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.84</td><td class="column-3">8,476,790</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">mCherry</td><td class="column-6"><em>oxTi414</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24383" target="_blank">EG7921</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi414 </em> IV</td><td class="column-10">TAAAATAGTCAGACAACTGCTCTCATGCTA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-171">
+	<td class="column-1">LG4</td><td class="column-2">IV:3.90</td><td class="column-3">8,576,890</td><td class="column-4">P<em>vha-6</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi884</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25818" target="_blank">EG8839</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi884</em> IV</td><td class="column-10">TATATCGTATCGTAAACAGCTATATCGTACCGTTTA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-172">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.02</td><td class="column-3">9,056,986</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi909</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25842" target="_blank">EG8863</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi909</em> IV</td><td class="column-10">TACGTAAGTGGCACATTTACTTCGACGTCTAATTT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-173">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.05</td><td class="column-3">9,112,907</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1023</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25938" target="_blank">EG8959</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1023</em> IV</td><td class="column-10">TATGGTAGCTCACCACTTACAGTGTCAGTGCCAAT</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-174">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.29</td><td class="column-3">9,507,419</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi537</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24429" target="_blank">EG7922</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi537 </em> IV</td><td class="column-10">TATGTCCTGGAGTCTCTCTCACTTCTAATT</td><td class="column-11">In ethe-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-175">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.32</td><td class="column-3">9,571,070</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi552</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24430" target="_blank">EG7923</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi552 </em> IV</td><td class="column-10">TATAACGTGCTCAAAAGCTGGAGTATCGGC</td><td class="column-11">In npr-2</td><td class="column-12"></td>
+</tr>
+<tr class="row-176">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.34</td><td class="column-3">9,617,514</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi599</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24477" target="_blank">EG7924</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi599 </em> IV</td><td class="column-10">TATTAGAGTCGGCGGTAGGTATCCCTCTCT</td><td class="column-11">In elt-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-177">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.38</td><td class="column-3">9,711,782</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi611</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24478" target="_blank">EG7925</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi611 </em> IV</td><td class="column-10">TATTTGGCAGAAACAGTCTATCTAGTTGGA</td><td class="column-11">In nhr-38</td><td class="column-12"></td>
+</tr>
+<tr class="row-178">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.40</td><td class="column-3">9,744,069</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">mCherry</td><td class="column-6"><em>oxTi418</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24384" target="_blank">EG7926</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi418 </em> IV</td><td class="column-10">TATAGTGGAGTCAATACACATTCACCAGAT</td><td class="column-11"> In C28D4.4, 5 or 7</td><td class="column-12">Non unique. 9,744,069 or 9,745,893 or 9,747,508 on ChrIV.</td>
+</tr>
+<tr class="row-179">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.47</td><td class="column-3">10,023,104</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi404</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24385" target="_blank">EG7927</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi404 </em> IV</td><td class="column-10">TAGACATGTGGTAAATACAATTATGAACTA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-180">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.53</td><td class="column-3">10,137,408</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi876</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25812" target="_blank">EG8833</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi876</em> IV</td><td class="column-10">TAAGACAGACATAAAAGCGGTCTTGGTTCTATTT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-181">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.62</td><td class="column-3">10,509,881</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1014</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25929" target="_blank">EG8950</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1014</em> IV</td><td class="column-10">TATTAATAGGTCTTGAAATGGTATTCTATATGAAA</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-182">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.64</td><td class="column-3">10,627,258</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi407</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24340" target="_blank">EG7928</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi407 </em> IV ; <em>him-5(e1490)</em> V</td><td class="column-10">TATTTGAATGTTTTAAATATAAATTTTATT</td><td class="column-11">In F09H10.5</td><td class="column-12"></td>
+</tr>
+<tr class="row-183">
+	<td class="column-1">LG4</td><td class="column-2">IV:4.92</td><td class="column-3">11,188,673</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi970</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25892" target="_blank">EG8913</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi970</em> IV</td><td class="column-10">ATTTGGGTTTAATCCCGGACTTCCTAATGAGAC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-184">
+	<td class="column-1">LG4</td><td class="column-2">IV:5.02</td><td class="column-3">11,589,911</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi602</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24479" target="_blank">EG7929</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi602 </em> IV</td><td class="column-10">TATTCCAAAAAAACCAACCACAACTTCACT</td><td class="column-11">In F40F11.4</td><td class="column-12"></td>
+</tr>
+<tr class="row-185">
+	<td class="column-1">LG4</td><td class="column-2">IV:5.45</td><td class="column-3">11,958,382</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi538</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24431" target="_blank">EG7930</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi538 </em> IV</td><td class="column-10">TAAATCATTACAGTTTTGCAAATAAACGGA</td><td class="column-11">In tgt-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-186">
+	<td class="column-1">LG4</td><td class="column-2">IV:5.46</td><td class="column-3">11,983,669</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi577</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24458" target="_blank">EG7931</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi577 </em> IV</td><td class="column-10">TACATTGAACTGGAAGCCTCCAACTGATAA</td><td class="column-11">In unc-22</td><td class="column-12"></td>
+</tr>
+<tr class="row-187">
+	<td class="column-1">LG4</td><td class="column-2">IV:6.44</td><td class="column-3">12,874,977</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi873</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25809" target="_blank">EG8830</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi873</em> IV</td><td class="column-10">TANNTTGAGTATAACTATACATAAAATCTTCTAA</td><td class="column-11">In ZK896.1</td><td class="column-12"></td>
+</tr>
+<tr class="row-188">
+	<td class="column-1">LG4</td><td class="column-2">IV:6.87</td><td class="column-3">13,023,274</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi996</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25914" target="_blank">EG8935</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi996</em> IV</td><td class="column-10">TATATCATTTCAATTATTCACTCGTTTCTTCCCA</td><td class="column-11">In mbk-2</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-189">
+	<td class="column-1">LG4</td><td class="column-2">IV:8.43</td><td class="column-3">13,177,428</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi592</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24459" target="_blank">EG7932</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi592 </em> IV</td><td class="column-10">TACTTATTGAAAAGAACAATATCTGGAAGC</td><td class="column-11">In lev-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-190">
+	<td class="column-1">LG4</td><td class="column-2">IV:8.48</td><td class="column-3">13,215,045</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>umnTi5</em></td><td class="column-7"></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III; <em>umnTi5</em> IV</td><td class="column-10"></td><td class="column-11"></td><td class="column-12">Generated by the CGC</td>
+</tr>
+<tr class="row-191">
+	<td class="column-1">LG4</td><td class="column-2">IV:8.85</td><td class="column-3">13,383,508</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi921</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25852" target="_blank">EG8873</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi921</em> IV</td><td class="column-10">TACTTGCAAGCAATCATTTGGAAGTCTTCAGAGAT</td><td class="column-11">In rab-19</td><td class="column-12"></td>
+</tr>
+<tr class="row-192">
+	<td class="column-1">LG5</td><td class="column-2">V:-0.18</td><td class="column-3">6,417,733</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi703</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24533" target="_blank">EG7943</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi703 </em> V</td><td class="column-10">TAACTCCCTAGTTAATCCATTTTCGCTTTT</td><td class="column-11">In T05H4.10</td><td class="column-12"></td>
+</tr>
+<tr class="row-193">
+	<td class="column-1">LG5</td><td class="column-2">V:-1.51</td><td class="column-3">5,573,238</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi392</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24375" target="_blank">EG7565</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi392 </em> V</td><td class="column-10">TATGTACTTGGTTTTATCGTGAGAACGTGC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-194">
+	<td class="column-1">LG5</td><td class="column-2">V:-12.80</td><td class="column-3">2,968,566</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi654</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24531" target="_blank">EG7939</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi654 </em> V</td><td class="column-10">TATTTCCTTAGTTACCTTTCATTATAAGTT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-195">
+	<td class="column-1">LG5</td><td class="column-2">V:-12.80</td><td class="column-3">2,969,544</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi708</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24532" target="_blank">EG7940</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi708 </em> V</td><td class="column-10">TATTTAAATTTTTAAAAAATCAATCTAAAC</td><td class="column-11">In pseudogene C44C3.4</td><td class="column-12"></td>
+</tr>
+<tr class="row-196">
+	<td class="column-1">LG5</td><td class="column-2">V:-13.00</td><td class="column-3">2,820,016</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi874</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25810" target="_blank">EG8831</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi874</em> V</td><td class="column-10">TATCTGCGAAATAGCGTTTTGGGTTTTATCGAAA</td><td class="column-11">In srh-36</td><td class="column-12"></td>
+</tr>
+<tr class="row-197">
+	<td class="column-1">LG5</td><td class="column-2">V:-18.05</td><td class="column-3">1,614,903</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi980</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25900" target="_blank">EG8921</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi980</em> V</td><td class="column-10">TAATGAGACAAGCTCTCACGCCTGGTGCGTAA</td><td class="column-11">Intergenic (srbc-41 promoter)</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-198">
+	<td class="column-1">LG5</td><td class="column-2">V:-19.78</td><td class="column-3">1,312,715</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi640</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24530" target="_blank">EG7938</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi640 </em> V</td><td class="column-10">TAATTGTATTTTCGAATCTGTTTTTCTCGC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-199">
+	<td class="column-1">LG5</td><td class="column-2">V:-19.85</td><td class="column-3">1,247,232</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi973</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25894" target="_blank">EG8915</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi973</em> V</td><td class="column-10">TAGAAGAACTTGAGAAAATGAGAAAAATATATA</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-200">
+	<td class="column-1">LG5</td><td class="column-2">V:-19.95</td><td class="column-3">875,029</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1006</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25923" target="_blank">EG8944</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi1006</em> V</td><td class="column-10">TATACCCTTANAGAGCAGAATTTCCACTAAAA</td><td class="column-11">Intergenic (str-53 pseudogen)</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-201">
+	<td class="column-1">LG5</td><td class="column-2">V:-2.39</td><td class="column-3">5,192,031</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi211</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24329" target="_blank">EG7566</a></td><td class="column-8"><em>cbr-unc-119(+)</em> and NeoR and P<em>hsp</em>:<em>peel-1</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi211 </em> V</td><td class="column-10">TATTTTAGGATGTTGTGATTGTTCGAGTCA</td><td class="column-11">In C03A7.13</td><td class="column-12"></td>
+</tr>
+<tr class="row-202">
+	<td class="column-1">LG5</td><td class="column-2">V:-2.52</td><td class="column-3">5,099,279</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi965</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25887" target="_blank">EG8908</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi965</em> V</td><td class="column-10">NAATATTCGTGAAACTGCAATTTTCAACTG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-203">
+	<td class="column-1">LG5</td><td class="column-2">V:-2.60</td><td class="column-3">5,095,760</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1020</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25935" target="_blank">EG8956</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1020</em> V</td><td class="column-10">TAATTGGTAATTTTTAATCTGAAATATAAA</td><td class="column-11">In C04F5.2</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-204">
+	<td class="column-1">LG5</td><td class="column-2">V:-20.00</td><td class="column-3">307,492</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi664</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24529" target="_blank">EG7936</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi664 </em> V</td><td class="column-10">TAAAACAGATTTTAGAACAATGGAAAATTT</td><td class="column-11">In phf-10</td><td class="column-12"></td>
+</tr>
+<tr class="row-205">
+	<td class="column-1">LG5</td><td class="column-2">V:-20.00</td><td class="column-3">380,392</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi947</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25876" target="_blank">EG8897</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi947</em> V</td><td class="column-10">TNTGTGTAAGTAACTAATTTGGGTCATTTGAG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-206">
+	<td class="column-1">LG5</td><td class="column-2">V:-4.37</td><td class="column-3">4,748,464</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi393</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24388" target="_blank">EG7942</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi393 </em> V</td><td class="column-10">TAAAATGTATACATTCACTGGTTCAGTTTG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-207">
+	<td class="column-1">LG5</td><td class="column-2">V:-6.19</td><td class="column-3">4,266,819</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi396</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24387" target="_blank">EG7941</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi396 </em> V</td><td class="column-10">TAGTTGTAAGTGTTTTGCGTATAAAAAATT</td><td class="column-11">In srt-36 or srt-37.</td><td class="column-12">Non-unique. 4,266,819 or 4,280,292 on Chr. V.</td>
+</tr>
+<tr class="row-208">
+	<td class="column-1">LG5</td><td class="column-2">V:0.29</td><td class="column-3">6,809,691</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi553</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24433" target="_blank">EG7944</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi553 </em> V</td><td class="column-10">TACTTTTTCTTTTAATCTACTAAACATATA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-209">
+	<td class="column-1">LG5</td><td class="column-2">V:0.65</td><td class="column-3">7,315,737</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi543</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24434" target="_blank">EG7945</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi543 </em> V</td><td class="column-10">TATTCGCATTTGTTGCGATGTATGAGGATG</td><td class="column-11">In F07G11.9</td><td class="column-12"></td>
+</tr>
+<tr class="row-210">
+	<td class="column-1">LG5</td><td class="column-2">V:1.44</td><td class="column-3">8,545,431</td><td class="column-4">P<em>myo-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi889</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25823" target="_blank">EG8844</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi889</em> V</td><td class="column-10">TACATCAATTCCAGCTGCTACTTCAGTGCG</td><td class="column-11">In F25G6.7</td><td class="column-12"></td>
+</tr>
+<tr class="row-211">
+	<td class="column-1">LG5</td><td class="column-2">V:1.58</td><td class="column-3">8,748,594</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi878</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25814" target="_blank">EG8835</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi878</em> V</td><td class="column-10">TATTAAACGTCACAGTTTGCACTCCGAATACGT</td><td class="column-11">In B0507.6</td><td class="column-12"></td>
+</tr>
+<tr class="row-212">
+	<td class="column-1">LG5</td><td class="column-2">V:1.91</td><td class="column-3">9,046,227</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi580</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24461" target="_blank">EG7946</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi580 </em> V</td><td class="column-10">TATTCTGCCACAAAGATTTGAAAATGCGGG</td><td class="column-11">In nhr-30</td><td class="column-12"></td>
+</tr>
+<tr class="row-213">
+	<td class="column-1">LG5</td><td class="column-2">V:11.54</td><td class="column-3">17,005,831</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi894</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25828" target="_blank">EG8849</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi894</em> V</td><td class="column-10">TATAGTTGGAATGTCGATTCTCGGATTCTTTGAG</td><td class="column-11">In srh-131</td><td class="column-12"></td>
+</tr>
+<tr class="row-214">
+	<td class="column-1">LG5</td><td class="column-2">V:11.98</td><td class="column-3">17,031,532</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi907</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25840" target="_blank">EG8861</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi907</em> V</td><td class="column-10">TAAACTTAATTCAGGTTCCAAAATTTCTCGGATC</td><td class="column-11">in srz-92 (pseudogen)</td><td class="column-12"></td>
+</tr>
+<tr class="row-215">
+	<td class="column-1">LG5</td><td class="column-2">V:12.85</td><td class="column-3">17,303,245</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi908</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25841" target="_blank">EG8862</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi908</em> V</td><td class="column-10">TACAACCTGAAATTGTATAAAACTTATACGTATC</td><td class="column-11">In sri-70</td><td class="column-12"></td>
+</tr>
+<tr class="row-216">
+	<td class="column-1">LG5</td><td class="column-2">V:12.90</td><td class="column-3">17,431,647</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi963</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25886" target="_blank">EG8907</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi963</em> V</td><td class="column-10">NATGCAGACGTCCGAAATGAACGCGACTAAGA</td><td class="column-11">In srbc-27</td><td class="column-12"></td>
+</tr>
+<tr class="row-217">
+	<td class="column-1">LG5</td><td class="column-2">V:13.04</td><td class="column-3">17,706,897</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi961</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25884" target="_blank">EG8905</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi961</em> V</td><td class="column-10">TATGTATTGTGAAATATAAAGCACTTTATTTCAT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-218">
+	<td class="column-1">LG5</td><td class="column-2">V:18.45</td><td class="column-3">18,862,976</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi966</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25888" target="_blank">EG8909</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi966</em> V</td><td class="column-10">TAGATATTAACATCAAGTTTCTAACGGCTAAC</td><td class="column-11">In emb-4</td><td class="column-12"></td>
+</tr>
+<tr class="row-219">
+	<td class="column-1">LG5</td><td class="column-2">V:19.80</td><td class="column-3">19,092,734</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi901</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25834" target="_blank">EG8855</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi901</em> V</td><td class="column-10">TAATAAAAGTTTATATTGATTGTTCAGAAATTTTT</td><td class="column-11">Integenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-220">
+	<td class="column-1">LG5</td><td class="column-2">V:2.02</td><td class="column-3">9,435,016</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi606</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24480" target="_blank">EG7947</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi606 </em> V</td><td class="column-10">TAAATGGTCGTTTTCATTTAATAATAAAAT</td><td class="column-11">Intergenic.</td><td class="column-12">Non-Unique. 9,428,595 or 9,428,809 or 9,429,451 or 9,429,879 or 9,430,093 or 9,431,591 or 9,435,016 on Chr. V. </td>
+</tr>
+<tr class="row-221">
+	<td class="column-1">LG5</td><td class="column-2">V:2.02</td><td class="column-3">9,446,802</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi879</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25815" target="_blank">EG8836</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi879</em> V</td><td class="column-10">TATTTGTCTCCAGTTAATGCATTAACTATTTCATT</td><td class="column-11">In H24G06.1</td><td class="column-12"></td>
+</tr>
+<tr class="row-222">
+	<td class="column-1">LG5</td><td class="column-2">V:2.06</td><td class="column-3">9,654,025</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi997</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25915" target="_blank">EG8936</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi997</em> V</td><td class="column-10">TATATGTATATGGTAGGTCGTGAAAATCTAAATC</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-223">
+	<td class="column-1">LG5</td><td class="column-2">V:2.90</td><td class="column-3">11,033,342</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">mCherry</td><td class="column-6"><em>oxTi417</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24355" target="_blank">EG7309</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi417 </em> V</td><td class="column-10">TAAATGACACATACCAACCTTAACGGTTGC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-224">
+	<td class="column-1">LG5</td><td class="column-2">V:2.92</td><td class="column-3">11,050,601</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi620</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24481" target="_blank">EG7948</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi620 </em> V</td><td class="column-10">TATACCTGTTGTTTATCGGAATCATAATTT</td><td class="column-11">In pseudogene C45B11.7</td><td class="column-12"></td>
+</tr>
+<tr class="row-225">
+	<td class="column-1">LG5</td><td class="column-2">V:20.19</td><td class="column-3">19,102,373</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi875</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25811" target="_blank">EG8832</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi875</em> V</td><td class="column-10">TAAAAATTGGGAAAAAATGCAAATTTTCTG</td><td class="column-11">pro-3 3'UTR</td><td class="column-12"></td>
+</tr>
+<tr class="row-226">
+	<td class="column-1">LG5</td><td class="column-2">V:20.20</td><td class="column-3">19,130,943</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi987</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25905" target="_blank">EG8926</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi987</em> V</td><td class="column-10">TAGAAAACCAAACTTCGAAAAAAAAATCAAT</td><td class="column-11">In dyf-17</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-227">
+	<td class="column-1">LG5</td><td class="column-2">V:24.52</td><td class="column-3">20,056,389</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi906</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25839" target="_blank">EG8860</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi906</em> V</td><td class="column-10">TAAATTCATGCAAAATTTTGCGTAGATTTC</td><td class="column-11">In ttx-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-228">
+	<td class="column-1">LG5</td><td class="column-2">V:24.99</td><td class="column-3">20,445,995</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi633</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24539" target="_blank">EG7968</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi633 </em> V</td><td class="column-10">TATAAATGTTTCCAGGAACTTCCGCCAATC</td><td class="column-11">In pseudogene F48F5.2</td><td class="column-12"></td>
+</tr>
+<tr class="row-229">
+	<td class="column-1">LG5</td><td class="column-2">V:3.19</td><td class="column-3">11,535,674</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi635</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24534" target="_blank">EG7949</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi635 </em> V</td><td class="column-10">TAGAAGCAAATGTTGCCATTTCGATTGCTG</td><td class="column-11">In ccch-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-230">
+	<td class="column-1">LG5</td><td class="column-2">V:3.38</td><td class="column-3">11,775,848</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi711</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24535" target="_blank">EG7950</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi711 </em> V</td><td class="column-10">TAGTTGTTCTTTAATCGTCCATCGACTAAA</td><td class="column-11">In bus-18</td><td class="column-12"></td>
+</tr>
+<tr class="row-231">
+	<td class="column-1">LG5</td><td class="column-2">V:3.38</td><td class="column-3">11,808,281</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi933</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25864" target="_blank">EG8885</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi933</em> V</td><td class="column-10">TAAATGTGTATTATTGGGAATAGGCCCATTC</td><td class="column-11">In D2023.3</td><td class="column-12"></td>
+</tr>
+<tr class="row-232">
+	<td class="column-1">LG5</td><td class="column-2">V:3.42</td><td class="column-3">11,832,160</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi630</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24536" target="_blank">EG7951</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi630 </em> V</td><td class="column-10">TAGTTTGAACGGATTTTTTACCTTATTCTG</td><td class="column-11">In nphp-4</td><td class="column-12"></td>
+</tr>
+<tr class="row-233">
+	<td class="column-1">LG5</td><td class="column-2">V:3.88</td><td class="column-3">12,236,230</td><td class="column-4">P<em>myo-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi888</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25822" target="_blank">EG8843</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi888</em> V</td><td class="column-10">TAGTTCATCACATAATCCTGAAAACACTGA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-234">
+	<td class="column-1">LG5</td><td class="column-2">V:3.96</td><td class="column-3">12,262,015</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP</td><td class="column-6"><em>oxTi207</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24341" target="_blank">EG7952</a></td><td class="column-8"><em>cbr-unc-119(+)</em> and NeoR and P<em>hsp</em>:<em>peel-1</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi207 </em> V</td><td class="column-10">TATGTTCCTCGTGCGATTTTGGTAGATCTT</td><td class="column-11">In tbb-6</td><td class="column-12"></td>
+</tr>
+<tr class="row-235">
+	<td class="column-1">LG5</td><td class="column-2">V:4.26</td><td class="column-3">12,456,908</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi542</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24435" target="_blank">EG7953</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi542 </em> V</td><td class="column-10">TAATGTAATACTCACCGCTGCTTCATCAAA</td><td class="column-11">In egl-10</td><td class="column-12"></td>
+</tr>
+<tr class="row-236">
+	<td class="column-1">LG5</td><td class="column-2">V:4.72</td><td class="column-3">12,879,465</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi575</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24462" target="_blank">EG7954</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi575 </em> V</td><td class="column-10">TATAAACAAACGAAAAACAACTCACCAATA</td><td class="column-11">In bus-19</td><td class="column-12"></td>
+</tr>
+<tr class="row-237">
+	<td class="column-1">LG5</td><td class="column-2">V:4.95</td><td class="column-3">13,139,970</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi911</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25844" target="_blank">EG8865</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi911</em> V</td><td class="column-10">TAATAATCAATTTCGCTCTATCATCCAAATC</td><td class="column-11">In dhc-3</td><td class="column-12"></td>
+</tr>
+<tr class="row-238">
+	<td class="column-1">LG5</td><td class="column-2">V:5.35</td><td class="column-3">13,474,918</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi725</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24537" target="_blank">EG7955</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi725 </em> V</td><td class="column-10">TACTTATTATCTTCAGCCCTGGCATTGAAC</td><td class="column-11">In T10G3.8</td><td class="column-12"></td>
+</tr>
+<tr class="row-239">
+	<td class="column-1">LG5</td><td class="column-2">V:5.53</td><td class="column-3">13,618,427</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1007</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25924" target="_blank">EG8945</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1007</em> V</td><td class="column-10">TATGTTCTAGGTTCCTAGGATC</td><td class="column-11">In srd-11</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-240">
+	<td class="column-1">LG5</td><td class="column-2">V:5.54</td><td class="column-3">13,628,082</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi547</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24436" target="_blank">EG7956</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi547 </em> V</td><td class="column-10">TAAGACATTGGAGTTCATCCGAACTAATTT</td><td class="column-11">In F53F4.14</td><td class="column-12"></td>
+</tr>
+<tr class="row-241">
+	<td class="column-1">LG5</td><td class="column-2">V:5.59</td><td class="column-3">13,720,514</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi991</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25909" target="_blank">EG8930</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi991</em> V</td><td class="column-10">TAAATTATTCAAAAAAACATATTTAATTTTTC</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-242">
+	<td class="column-1">LG5</td><td class="column-2">V:5.99</td><td class="column-3">14,015,391</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi389</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24389" target="_blank">EG7957</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi389 </em> V</td><td class="column-10">TAAGTTTGAATTATTTTGAATGTTCTATTT</td><td class="column-11">In end-3</td><td class="column-12"></td>
+</tr>
+<tr class="row-243">
+	<td class="column-1">LG5</td><td class="column-2">V:6.23</td><td class="column-3">14,310,043</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi998</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25916" target="_blank">EG8937</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi998</em> V</td><td class="column-10">TACAAAATAATGTAAACATACCAGTTGGGTATT</td><td class="column-11">In F14D7.14</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-244">
+	<td class="column-1">LG5</td><td class="column-2">V:6.31</td><td class="column-3">14,432,584</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi710</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24538" target="_blank">EG7958</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi710 </em> V</td><td class="column-10">TATACAGTTTCGCAATAACCTCCCCCGTGC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-245">
+	<td class="column-1">LG5</td><td class="column-2">V:6.72</td><td class="column-3">14,721,283</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi999</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25917" target="_blank">EG8938</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi999</em> V</td><td class="column-10">TANATGGTGCCACATGAAGTTTGTAGGCAACT</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-246">
+	<td class="column-1">LG5</td><td class="column-2">V:6.85</td><td class="column-3">14,778,098</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1021</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25936" target="_blank">EG8957</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1021</em> V</td><td class="column-10">TAATCCNTGNAGACTCACCATTTTACATTCAA</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-247">
+	<td class="column-1">LG5</td><td class="column-2">V:8.58</td><td class="column-3">15,663,652</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi922</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25853" target="_blank">EG8874</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi922</em> V</td><td class="column-10">TATCTAACATTAAATAAATCAATTTTCATTCTA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-248">
+	<td class="column-1">LG5</td><td class="column-2">V:8.97</td><td class="column-3">15,838,575</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B></td><td class="column-6"><em>oxTi405</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24390" target="_blank">EG7959</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi405 </em> V <em>him-5(e1490)</em> </em> V</td><td class="column-10">TACTGTGGGATGGAGTAGCGTCAGTGGAGA</td><td class="column-11">In pseudogene F54B8.13</td><td class="column-12"></td>
+</tr>
+<tr class="row-249">
+	<td class="column-1">LG5</td><td class="column-2">V:9.11</td><td class="column-3">15,894,022</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi401</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24342" target="_blank">EG7960</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi401 </em> V</td><td class="column-10">TATCCTGCATTTGAACCTTTAA</td><td class="column-11">In T06C12.11</td><td class="column-12"></td>
+</tr>
+<tr class="row-250">
+	<td class="column-1">LGX</td><td class="column-2">X:-0.43</td><td class="column-3">8,160,889</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi890</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25824" target="_blank">EG8845</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi890</em> X</td><td class="column-10">TAAGTGAGGAGTAGTATTTTTGCAAAATTATT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-251">
+	<td class="column-1">LGX</td><td class="column-2">X:-1.86</td><td class="column-3">7,108,094</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi704</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24547" target="_blank">EG7988</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi704</em> X</td><td class="column-10">TAGTTATTACAAATTTAAAAAAGACTGCAA</td><td class="column-11">In C36B7.2</td><td class="column-12"></td>
+</tr>
+<tr class="row-252">
+	<td class="column-1">LGX</td><td class="column-2">X:-13.81</td><td class="column-3">2,702,823</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi936</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25867" target="_blank">EG8888</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi936</em> X</td><td class="column-10">TACTGTGTACAGTTCTTTTTTAATAACCACCT</td><td class="column-11">In igcm-3</td><td class="column-12"></td>
+</tr>
+<tr class="row-253">
+	<td class="column-1">LGX</td><td class="column-2">X:-14.14</td><td class="column-3">2,629,820</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi675</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24543" target="_blank">EG7978</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi675</em> X</td><td class="column-10">TATACATAGTAAGAATGACGACAAAAACTG</td><td class="column-11">In F54G2.1</td><td class="column-12"></td>
+</tr>
+<tr class="row-254">
+	<td class="column-1">LGX</td><td class="column-2">X:-14.39</td><td class="column-3">2,563,224</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi410</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24392" target="_blank">EG7977</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi410</em> X</td><td class="column-10">TAGGCTTAGGCTTTGGCTTTGGCGTAGGCT</td><td class="column-11">In F52H2.6</td><td class="column-12"></td>
+</tr>
+<tr class="row-255">
+	<td class="column-1">LGX</td><td class="column-2">X:-16.90</td><td class="column-3">2,188,310</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi702</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24542" target="_blank">EG7976</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi702</em> X</td><td class="column-10">TACATATAAATATATTTATATGTCAATGGG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-256">
+	<td class="column-1">LGX</td><td class="column-2">X:-17.06</td><td class="column-3">2,080,345</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi651</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24541" target="_blank">EG7975</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi651</em> X</td><td class="column-10">TAGACATGGTTGCAGACGAATCTTCTGACG</td><td class="column-11">In F49H12.4</td><td class="column-12"></td>
+</tr>
+<tr class="row-257">
+	<td class="column-1">LGX</td><td class="column-2">X:-18.91</td><td class="column-3">949,571</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi673</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24540" target="_blank">EG7972</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi673</em> X</td><td class="column-10">TATGTCACAATTGTGTCGTCTCTCATTCTC</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-258">
+	<td class="column-1">LGX</td><td class="column-2">X:-19.89</td><td class="column-3">436,809</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi406</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24391" target="_blank">EG7971</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>him-5(e1490)</em> V ; <em>oxTi406</em> X</td><td class="column-10">TACACTGTTATGGACAGATATGAAAGCAGG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-259">
+	<td class="column-1">LGX</td><td class="column-2">X:-2.45</td><td class="column-3">6,760,762</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi953</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25879" target="_blank">EG8900</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi953</em> X</td><td class="column-10">TAAGTAGGGTGTAATAATTTTCCACTGGGCCGT</td><td class="column-11">In abts-4</td><td class="column-12"></td>
+</tr>
+<tr class="row-260">
+	<td class="column-1">LGX</td><td class="column-2">X:-2.56</td><td class="column-3">6,685,324</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">mCherry</td><td class="column-6"><em>oxTi416</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24394" target="_blank">EG7987</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi416</em> X</td><td class="column-10">TAAACAATGTGAAATTCAGACTAGATCCAT</td><td class="column-11">In F38B6.6</td><td class="column-12"></td>
+</tr>
+<tr class="row-261">
+	<td class="column-1">LGX</td><td class="column-2">X:-20.11</td><td class="column-3">366,632</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi597</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24483" target="_blank">EG7970</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi597</em> X</td><td class="column-10">TAAAGGGATTTTAACAACTTTTTATAAATG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-262">
+	<td class="column-1">LGX</td><td class="column-2">X:-20.17</td><td class="column-3">333,709</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi621</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24482" target="_blank">EG7969</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi621</em> X</td><td class="column-10">TATGTAAGTTGAAAGATTTTTAAAAAAAGT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-263">
+	<td class="column-1">LGX</td><td class="column-2">X:-20.67</td><td class="column-3">170,242</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi986</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25904" target="_blank">EG8925</a></td><td class="column-8">HygroR</td><td class="column-9"><em>oxTi986</em> X</td><td class="column-10">TAGGTATATAGTTATATAGGTCTATAGGTTAT</td><td class="column-11">In T08D2.2</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-264">
+	<td class="column-1">LGX</td><td class="column-2">X:-3.51</td><td class="column-3">6,180,402</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">mCherry</td><td class="column-6"><em>oxTi421</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24393" target="_blank">EG7986</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi421</em> X</td><td class="column-10">TAAAGTTTCTGTGGATATGGAAAAAAATCA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-265">
+	<td class="column-1">LGX</td><td class="column-2">X:-3.89</td><td class="column-3">6,010,872</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi968</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25890" target="_blank">EG8911</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi968</em> X</td><td class="column-10">TAGAGTGGTCAGTGCTGTTGACCGTTTCGA</td><td class="column-11">In C09B8.3</td><td class="column-12"></td>
+</tr>
+<tr class="row-266">
+	<td class="column-1">LGX</td><td class="column-2">X:-4.88</td><td class="column-3">5,545,540</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi566</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24463" target="_blank">EG7985</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi566</em> X</td><td class="column-10">TATAGGGAGCACAGATTGAAAACTCTCAAA</td><td class="column-11">In C54G7.1</td><td class="column-12"></td>
+</tr>
+<tr class="row-267">
+	<td class="column-1">LGX</td><td class="column-2">X:-7.13</td><td class="column-3">4,628,593</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi954</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25880" target="_blank">EG8901</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi954</em> X</td><td class="column-10">TATAGGTCCCTAGAGGTTTAATGTTTCGTAGA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-268">
+	<td class="column-1">LGX</td><td class="column-2">X:-7.36</td><td class="column-3">4,522,755</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1019</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25934" target="_blank">EG8955</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1019</em> X</td><td class="column-10">TATNTNTTTTTTTTCATATTGAAAAAGAAGT</td><td class="column-11">Intergenic</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-269">
+	<td class="column-1">LGX</td><td class="column-2">X:-7.77</td><td class="column-3">4,348,071</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B + gaIs283</td><td class="column-6"><em>oxTi334</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24327" target="_blank">EG7215</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi334</em> X  ; gaIs283</td><td class="column-10">TAAAAAGGGGTATTTTGGCACTTTCAAAAT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-270">
+	<td class="column-1">LGX</td><td class="column-2">X:-7.88</td><td class="column-3">4,245,209</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B + gaIs283</td><td class="column-6"><em>oxTi335</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24328" target="_blank">EG7216</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>oxTi335</em> X  ; gaIs283</td><td class="column-10">TATGTGTCTAAAATTAGTTAGATAGTATCA</td><td class="column-11">In ncRNA F48D6.5</td><td class="column-12"></td>
+</tr>
+<tr class="row-271">
+	<td class="column-1">LGX</td><td class="column-2">X:-8.62</td><td class="column-3">4,031,634</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi728</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24545" target="_blank">EG7982</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi728</em> X</td><td class="column-10">TAGCTACTTACGATACGATATAGCTACTTA</td><td class="column-11">Intergenic</td><td class="column-12">Non unique. 4,031,634 or 4,037,579 or 4,048,874 Chr. X. </td>
+</tr>
+<tr class="row-272">
+	<td class="column-1">LGX</td><td class="column-2">X:-9.13</td><td class="column-3">3,913,671</td><td class="column-4">P<em>vha-6</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi885</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25819" target="_blank">EG8840</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi885</em> X</td><td class="column-10">TACATATGATTTTTCCTATCTAGCCGCTTTGT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-273">
+	<td class="column-1">LGX</td><td class="column-2">X:-9.30</td><td class="column-3">3,841,631</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi639</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24544" target="_blank">EG7981</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi639</em> X</td><td class="column-10">TAATGGTGAAAAATAGCGAGTGTGAAAACG</td><td class="column-11">In ttr-48</td><td class="column-12"></td>
+</tr>
+<tr class="row-274">
+	<td class="column-1">LGX</td><td class="column-2">X:-9.39</td><td class="column-3">3,796,520</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi900</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25833" target="_blank">EG8854</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi900</em> X</td><td class="column-10">TAATTAACATCAAGGTATTAGTATTTATTGTGAAT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-275">
+	<td class="column-1">LGX</td><td class="column-2">X:-9.44</td><td class="column-3">3,769,088</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi557</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24437" target="_blank">EG7980</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi557</em> X</td><td class="column-10">TATATTAGATTTTTTTCCCATATCTCTTGG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-276">
+	<td class="column-1">LGX</td><td class="column-2">X:0.19</td><td class="column-3">8,670,153</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi668</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24548" target="_blank">EG7989</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi668</em> X</td><td class="column-10">TAAAGGCGAGCATTCGTCAACGTCGGCCTC</td><td class="column-11">In rig-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-277">
+	<td class="column-1">LGX</td><td class="column-2">X:0.57</td><td class="column-3">9,028,966</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi893</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25827" target="_blank">EG8848</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi893</em> X</td><td class="column-10">TAGTACAGTTGATGGTTGTGAGAAATTTGNTT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-278">
+	<td class="column-1">LGX</td><td class="column-2">X:1.32</td><td class="column-3">9,504,204</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B + gaIs283</td><td class="column-6"><em>oxTi333</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24326" target="_blank">EG7214</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9">gaIs283  ;<em> oxTi333</em> X</td><td class="column-10">TATAGCCTTCATTCTTTCCTTCTTTCTATC</td><td class="column-11">In gap-2</td><td class="column-12"></td>
+</tr>
+<tr class="row-279">
+	<td class="column-1">LGX</td><td class="column-2">X:1.43</td><td class="column-3">9,672,363</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi400</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24395" target="_blank">EG7990</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi400</em> X</td><td class="column-10">TACATAGTACATCAACAATCTGAAACCATT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-280">
+	<td class="column-1">LGX</td><td class="column-2">X:1.46</td><td class="column-3">9,728,302</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi594</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24485" target="_blank">EG7991</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi594</em> X</td><td class="column-10">TAAATCCTTAAAAACGTTTTTATGGTGCTA</td><td class="column-11">In him-4</td><td class="column-12"></td>
+</tr>
+<tr class="row-281">
+	<td class="column-1">LGX</td><td class="column-2">X:1.87</td><td class="column-3">10,169,225</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi545</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24438" target="_blank">EG7992</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi545</em> X</td><td class="column-10">TAATAAATTTTATGACAAAATATTGAGCAA</td><td class="column-11">In tiar-3</td><td class="column-12"></td>
+</tr>
+<tr class="row-282">
+	<td class="column-1">LGX</td><td class="column-2">X:12.63</td><td class="column-3">13,482,789</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi395</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24343" target="_blank">EG7994</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi395</em> X</td><td class="column-10">TATTTTGAATATCTTCTCAACATATTCGGG</td><td class="column-11">In srd-51</td><td class="column-12"></td>
+</tr>
+<tr class="row-283">
+	<td class="column-1">LGX</td><td class="column-2">X:12.63</td><td class="column-3">13,479,833</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1015</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25930" target="_blank">EG8951</a></td><td class="column-8">NeoR</td><td class="column-9"><em>oxTi1015</em> X</td><td class="column-10">TAAGCGGATTCAAATTAGGAACTAGCGAGAGT</td><td class="column-11">In srd-50</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-284">
+	<td class="column-1">LGX</td><td class="column-2">X:16.41</td><td class="column-3">14,085,719</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi596</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24486" target="_blank">EG7995</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi596</em> X</td><td class="column-10">TAAAGAGAAACGGTTTTGTTGGGATGTGGA</td><td class="column-11">In F16B12.1</td><td class="column-12"></td>
+</tr>
+<tr class="row-285">
+	<td class="column-1">LGX</td><td class="column-2">X:16.67</td><td class="column-3">14,212,066</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi403</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24397" target="_blank">EG7996</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi403</em> X</td><td class="column-10">TAGAATGGCGACAAAAGGCTCAATTTCACA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-286">
+	<td class="column-1">LGX</td><td class="column-2">X:2.22</td><td class="column-3">10,481,189</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi308</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24330" target="_blank">EG7826</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi308</em> X</td><td class="column-10">TATTATCCATTCTATAATCTATTTTCTAGT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-287">
+	<td class="column-1">LGX</td><td class="column-2">X:2.86</td><td class="column-3">11,048,647</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi412</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24396" target="_blank">EG7993</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi412</em> X</td><td class="column-10">TATATCATCCATCCACTCACCCTCTTTGCA</td><td class="column-11">In clc-1</td><td class="column-12"></td>
+</tr>
+<tr class="row-288">
+	<td class="column-1">LGX</td><td class="column-2">X:22.87</td><td class="column-3">15,582,062</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi709</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24549" target="_blank">EG7998</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi709</em> X</td><td class="column-10">TACATAAATACGTTAAAAAAAGTTACCCTG</td><td class="column-11">In K09A9.6</td><td class="column-12"></td>
+</tr>
+<tr class="row-289">
+	<td class="column-1">LGX</td><td class="column-2">X:23.69</td><td class="column-3">16,055,776</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi649</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24550" target="_blank">EG7999</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi649</em> X</td><td class="column-10">TATTATGATATTCGGTCATGTTGGGACCAT</td><td class="column-11">In T27A8.7</td><td class="column-12"></td>
+</tr>
+<tr class="row-290">
+	<td class="column-1">LGX</td><td class="column-2">X:23.77</td><td class="column-3">16,320,254</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi659</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24551" target="_blank">EG8000</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi659</em> X</td><td class="column-10">TAAATCAGGTTCAATGTGCACACCGCGACT</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-291">
+	<td class="column-1">LGX</td><td class="column-2">X:23.96</td><td class="column-3">16,427,094</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi701</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24552" target="_blank">EG8001</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi701</em> X</td><td class="column-10">TAGAGTTGTTTTCAAAAGTGCTCAAAAGTG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-292">
+	<td class="column-1">LGX</td><td class="column-2">X:24.08</td><td class="column-3">17,154,612</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi905</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25838" target="_blank">EG8859</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi905</em> X</td><td class="column-10">TAGGGTCAAAAATATCTTTAATAGTCAAACTGG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-293">
+	<td class="column-1">LGX</td><td class="column-2">X:24.09</td><td class="column-3">17,288,880</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi932</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25863" target="_blank">EG8884</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi932</em> X</td><td class="column-10">NAACCTTAAACCAATATCACTTCAAAAGAGGA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-294">
+	<td class="column-1">LGX</td><td class="column-2">X:24.09</td><td class="column-3">17,233,242</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi1003</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25921" target="_blank">EG8942</a></td><td class="column-8">PuroR</td><td class="column-9"><em>oxTi1003</em> X</td><td class="column-10">TATTTCGTACTTATTCATTTTACTTATACAAAAAA</td><td class="column-11">In dhs-30 and T24G12.3</td><td class="column-12">Correction Feb 8, 2017: Genotype corrected to indicate insertion into N2 and NOT unc-119(ed3)</td>
+</tr>
+<tr class="row-295">
+	<td class="column-1">LGX</td><td class="column-2">X:24.10</td><td class="column-3">17,432,529</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">tdTomato:H2B</td><td class="column-6"><em>oxTi707</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=24553" target="_blank">EG8003</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi707</em> X</td><td class="column-10">TATTACATCCCCTTATTTTGATGAATGTGT</td><td class="column-11">In pbo-6</td><td class="column-12"></td>
+</tr>
+<tr class="row-296">
+	<td class="column-1">LGX</td><td class="column-2">X:24.44</td><td class="column-3">17,596,837</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi898</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25831" target="_blank">EG8852</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi898</em> X</td><td class="column-10">TATTTCGAATTTTTCTCGAAAAACGGTTTTAAAA</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-297">
+	<td class="column-1">LGX</td><td class="column-2">X:24.62</td><td class="column-3">17,692,310</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi910</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25843" target="_blank">EG8864</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi910</em> X</td><td class="column-10">TAGTTCGAAGCACCCTCCTTCCCAAAATCGTAG</td><td class="column-11">Intergenic</td><td class="column-12"></td>
+</tr>
+<tr class="row-298">
+	<td class="column-1">LGX</td><td class="column-2">X:24.63</td><td class="column-3">17,717,793</td><td class="column-4">P<em>eft-3</em></td><td class="column-5">GFP(NLS)</td><td class="column-6"><em>oxTi899</em></td><td class="column-7"><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25832" target="_blank">EG8853</a></td><td class="column-8"><em>cbr-unc-119(+)</em></td><td class="column-9"><em>unc-119(ed3)</em> III ; <em>oxTi899</em> X</td><td class="column-10">TACTGGAAAAATGTGGCAAAGCTTGGGTTTTTCG</td><td class="column-11">In cTel55X.1</td><td class="column-12"></td>
+</tr>
+</tbody>
+</table></div>
+<!-- #tablepress-10 from cache -->
+<p>Note: Scroll right in table for genotype and flanking sequences.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<h3>Mapping strains</h3>
+
+<div class="tablewrap"><table id="tablepress-22" class="tablepress tablepress-id-22 tbody-has-connected-cells">
+<thead>
+<tr class="row-1">
+	<th class="column-1">Strain</th><th class="column-2">Chr.</th><th class="column-3">Genetic. pos.</th><th class="column-4">Position (WS230)</th><th class="column-5">Fluorophore</th><th class="column-6">Allele</th><th class="column-7">Insertion Marker</th>
+</tr>
+</thead>
+<tbody class="row-striping row-hover">
+<tr class="row-2">
+	<td class="column-1"><strong><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25234" target="_blank">EG8040</a></strong></td><td colspan="6" class="column-2"></td>
+</tr>
+<tr class="row-3">
+	<td class="column-1"></td><td class="column-2">LG1</td><td class="column-3">I:4.7</td><td class="column-4">10,166,145</td><td class="column-5">P<em>eft-3</em>:mCherry</td><td class="column-6"><em>oxTi302</em></td><td class="column-7"><em>cb-unc-119(+)</em></td>
+</tr>
+<tr class="row-4">
+	<td class="column-1"></td><td class="column-2">LG2</td><td class="column-3">II:-1.5</td><td class="column-4">5,448,544</td><td class="column-5">P<em>eft-3</em>:GFP:H2B</td><td class="column-6"><em>oxTi75</em></td><td class="column-7"><em>unc-18(+)</em></td>
+</tr>
+<tr class="row-5">
+	<td class="column-1"></td><td class="column-2">LG3</td><td class="column-3">III:-1.4</td><td class="column-4">6,076,837</td><td class="column-5">P<em>eft-3</em>:TdTomato:H2B</td><td class="column-6"><em>oxTi411</em></td><td class="column-7"><em>cb-unc-119(+)</em></td>
+</tr>
+<tr class="row-6">
+	<td class="column-1"><em>him-8</em><br />
+</td><td colspan="6" class="column-2">LG4</td>
+</tr>
+<tr class="row-7">
+	<td class="column-1"></td><td colspan="6" class="column-2"></td>
+</tr>
+<tr class="row-8">
+	<td class="column-1"><strong><a href="http://www.cgc.cbs.umn.edu/strain.php?id=25235" target="_blank">EG8041</a></strong></td><td colspan="6" class="column-2"></td>
+</tr>
+<tr class="row-9">
+	<td class="column-1"></td><td class="column-2">LG4</td><td class="column-3">IV:5.4</td><td class="column-4">11,899,008</td><td class="column-5">P<em>eft-3</em>:GFP:H2B</td><td class="column-6"><em>oxTi76</em></td><td class="column-7"><em>unc-18(+)</em></td>
+</tr>
+<tr class="row-10">
+	<td class="column-1"></td><td class="column-2">LG5</td><td class="column-3">V:9.0</td><td class="column-4">15,838,568</td><td class="column-5">P<em>eft-3</em>:TdTomato:H2B</td><td class="column-6"><em>oxTi405</em></td><td class="column-7"><em>cb-unc-119(+)</em></td>
+</tr>
+<tr class="row-11">
+	<td class="column-1"></td><td class="column-2">LG6</td><td class="column-3">X:-3.5</td><td class="column-4">6,180,397</td><td class="column-5">P<em>eft-3</em>:mCherry</td><td class="column-6"><em> oxTi421</em></td><td class="column-7"><em>cb-unc-119(+)</em></td>
+</tr>
+<tr class="row-12">
+	<td class="column-1"><em>him-5</em></td><td colspan="6" class="column-2">LG5</td>
+</tr>
+</tbody>
+</table></div>
+<!-- #tablepress-22 from cache -->
+<p>Please note that strains containing the P<em>eft-3</em>:tdTomato:H2B are generally sick at high temperature (25°C).</p>
+</div></div></main>
+<footer class="site">Wormbuilder, Laboratory of Synthetic Genome Biology, KAUST. Static archive, no cookies and no tracking.
+ <a href="https://github.com/christianfj/wormbuilder.org">Source</a>. Built 2026-12-07.</footer></body></html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MosSCI legacy: Antibiotic selection – Wormbuilder</title><meta name="description" content="Tools for C. elegans genome engineering from the Laboratory of Synthetic Genome Biology at KAUST."><link rel="stylesheet" href="/style.css"></head>
+<body><header class="site"><div class="in"><a class="brand" href="/">Wormbuilder</a><nav><a href="/">Home</a><a href="/transgenebuilder/">Transgene builder</a><a href="/piRNAi/">piRNAi</a><a href="/patc/">PATC</a><a href="/mosti/">MosTI</a><a href="/promoters/">Promoters</a><a href="/old/" aria-current="page">MosSCI legacy</a><a href="/about/">About</a></nav></div></header>
+<div class="banner"><div class="in">The live apps will be switched off on <strong>7 May 2027</strong>. All tools remain available as Docker images with permanent DOIs: see <a href="/about/#tools">About</a>. This website stays online.</div></div>
+<main><div class="oldwrap"><nav class="oldnav" aria-label="MosSCI legacy site"><p><strong><a href="/old/">MosSCI legacy site</a></strong></p><ul><li><a href="/old/52/">About</a><ul><li><a href="/old/260/">About me</a></li><li><a href="/old/834/">Credits</a></li><li><a href="/old/66/">Publications</a></li><li><a href="/old/72/">Funding</a></li><li><a href="/old/553/">Links</a></li></ul></li><li><a href="/old/431/">Feedback</a></li><li><a href="/old/315/">LacO insertions</a></li><li><a href="/old/394/">miniMos</a><ul><li><a href="/old/529/">About miniMos</a></li><li><a href="/old/550/">Comments/FAQ</a></li><li><a href="/old/599/">Plasmids</a></li><li><a href="/old/586/">Protocol</a></li></ul></li><li><a href="/old/20/">MosDEL</a><ul><li><a href="/old/527/">About mosDEL</a></li><li><a href="/old/39/">Protocol</a></li><li><a href="/old/44/">Comments/FAQ</a></li><li><a href="/old/256/">Plasmids</a></li></ul></li><li><a href="/old/15/">MosSCI</a><ul><li><a href="/old/523/">About MosSCI</a></li><li><a href="/old/37/">Protocol</a></li><li><a href="/old/221/">Bright MosSCI inserts</a></li><li><a href="/old/49/">Comments/FAQ</a></li></ul></li><li><a href="/old/1611/">PATC</a></li><li><a href="/old/23/">Reagents</a><ul><li><a href="/old/531/">About reagents</a></li><li><a href="/old/921/" aria-current="page">Antibiotic selection</a></li><li><a href="/old/1236/">Codon-optimized flourophores</a></li><li><a href="/old/36/">Insertion strains</a></li><li><a href="/old/26/">Plasmids</a></li><li><a href="/old/182/">Fluorescent marker strains</a></li></ul></li><li><a href="/old/397/">Universal MosSCI</a><ul><li><a href="/old/525/">About Universal MosSCI</a></li><li><a href="/old/706/">Universal insert verification</a></li><li><a href="/old/401/">Universal MosSCI insertion strains</a></li><li><a href="/old/405/">Comments/FAQ</a></li></ul></li></ul></nav><div><p class="small">Legacy site, kept as a reference for the Mos1-based methods (MosSCI, miniMos, MosDEL). It is not being updated. Newer: <a href="/mosti/">MosTI</a>.</p><h1>Antibiotic selection</h1><p>Several labs have developed antibiotic selection markers that are very useful for transgenesis (see below). We&#8217;ve modified the selection protocols for efficient selection for miniMos insertions. The large advantage of the antibiotic selection markers is that: 1) they can be used in any genetic background and 2) insertions can be followed in subsequent crosses by adding antibiotics to plates. A disadvantage of the antibiotic selection markers is that it is harder to identify homozygous insertions in the absence of relatively bright fluorescence because non-resistant worms are hard to identify on plates with antibiotics.</p>
+<p>We find that adding 500 ul of an antibiotic stock solution to NGM plates already seeded with bacteria is easier than pouring NGM plates with antibiotics and this protocol takes a lot of the planning out of experiments. In our hands the selection is still very efficient and equivalent to <em>unc-119</em> selection. The selection works best on growing populations of worms and not very well on starved populations. Adult worms without the resistance transgene generally survive several days so injected worms can be placed directly onto plates with the antibiotic selection or the antibiotic can be added 1-2 days after injection. In our hands, Neomycin (G418) and hygromycin selection works faster and is slightly more efficient compared to puromycin selection.</p>
+
+<div class="tablewrap"><table id="tablepress-23" class="tablepress tablepress-id-23">
+<thead>
+<tr class="row-1">
+	<th class="column-1">Selection</th><th class="column-2">Drug name</th><th class="column-3">Stock concentration</th><th class="column-4">Approx. cost per plate</th>
+</tr>
+</thead>
+<tbody class="row-striping row-hover">
+<tr class="row-2">
+	<td class="column-1">NeoR</td><td class="column-2">G418</td><td class="column-3">25 mg/ml</td><td class="column-4">$ 0.15</td>
+</tr>
+<tr class="row-3">
+	<td class="column-1">PuroR</td><td class="column-2">Puromycin</td><td class="column-3">10 mg/ml + 0.1% Triton100</td><td class="column-4">$ 1.75</td>
+</tr>
+<tr class="row-4">
+	<td class="column-1">HygroR</td><td class="column-2">Hygromycin B</td><td class="column-3">4 mg/ml</td><td class="column-4">$ 0.12</td>
+</tr>
+<tr class="row-5">
+	<td class="column-1">BSD</td><td class="column-2">Blasticidin S</td><td class="column-3">?</td><td class="column-4">?</td>
+</tr>
+</tbody>
+</table></div>
+<!-- #tablepress-23 from cache -->
+<p>We buy antibiotics from <a href="https://www.goldbio.com/index.php" target="_blank">GoldBio Technology</a> and the price estimate is based on their list prices.</p>
+<h3>Protocol</h3>
+<p><strong>1) Make stock solution of antibiotic selection from powder. </strong></p>
+<p><em>Filter sterilize stock to avoid contamination. Store stock in refrigerator for daily use and in -20ºC freezer for long term storage. </em></p>
+<p><strong> 2) Add 500 ul of stock solution to seeded NGM plates and let plates air dry. </strong></p>
+<p><em>Store plates at room temperature if used within a week. Store in cold room if used within a month. Our small NGM plates (5 cm plates) contain 8 ml of NGM. Adjust volume of antibiotic if your plates are much heavier or lighter.</em></p>
+<p>&nbsp;</p>
+<h3>References</h3>
+<p><span style="text-decoration: underline;">Neomycin selection</span>: Giordano-Santini et al. (<a href="http://www.iecb.u-bordeaux.fr/teams/DUPUY/DupuylabSite/Welcome.html" target="_blank">Dupuy lab</a>). An antiobiotic selection marker for nematode transgenesis. Nature Methods (2010). <a href="http://www.ncbi.nlm.nih.gov/pubmed/20729841" target="_blank">Pubmed</a>.</p>
+<p><span style="text-decoration: underline;">Puromycin selection</span>: Semple et al. (<a href="http://www.crg.es/ben_lehner" target="_blank">Lehner lab</a>). Rapid selection of transgenic <em>C. elegans</em> using antibiotic resistance. <a href="http://www.ncbi.nlm.nih.gov/pubmed/20729840" target="_blank">Pubmed</a>.</p>
+<p><span style="text-decoration: underline;">Hygromycin selection</span>: Radman et al. (<a href="http://www2.mrc-lmb.cam.ac.uk/ccsb/?page_id=20" target="_blank">Chin lab</a>). Efficient and rapid <em>C. elegans</em> transgenesis by bombardment and hygromycin B selection. <a href="http://www.ncbi.nlm.nih.gov/pubmed/24130756" target="_blank">Pubmed</a>.</p>
+<p><span style="text-decoration: underline;">Blasticidin selection</span>: Kim et al. (<a href="http://profiles.umassmed.edu/Profiles/display/129741" target="_blank">Mello lab</a>). A Co-CRISPR Strategy for Efficient Genome Editing in <em>C. elegans</em>. <a href="http://www.ncbi.nlm.nih.gov/pubmed/24879462" target="_blank">Pubmed</a>.</p>
+</div></div></main>
+<footer class="site">Wormbuilder, Laboratory of Synthetic Genome Biology, KAUST. Static archive, no cookies and no tracking.
+ <a href="https://github.com/christianfj/wormbuilder.org">Source</a>. Built 2026-12-07.</footer></body></html>

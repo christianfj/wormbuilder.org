@@ -1,0 +1,16 @@
+<h1>piRNAi</h1>
+<p>A design tool for <strong>piRNA interference</strong>, which silences germline genes in <em>C. elegans</em> with synthetic guide piRNAs. You type a gene, the app chooses six 20-base
+sg-piRNAs that are specific to it, and gives you the sequence of the transgene to order as an annotated GenBank file.</p>
+<p><strong>Paper:</strong> Priyadarshini M, Ni JZ, Vargas-Velazquez AM, Gu SG, Frøkjær-Jensen C. <em>Reprogramming the piRNA pathway for multiplexed and transgenerational gene silencing in
+<em>C. elegans</em>.</em> Nature Methods 19:187-194 (2022). <a href="https://doi.org/10.1038/s41592-021-01369-z">doi:10.1038/s41592-021-01369-z</a></p>
+<p><a class="btn" href="https://apps.wormbuilder.org/piRNAi/">Open the live app</a> <span class="small">until 7 May 2027</span></p>
+
+<h2>Run it on your own computer</h2>
+<pre><code>docker run -d --name pirnai -p 3838:3838 ghcr.io/christianfj/pirnai:latest</code></pre>
+<p>then open <code>http://localhost:3838</code>. Step by step: <a href="https://github.com/christianfj/piRNAi/blob/HEAD/docs/QUICKSTART.md">Quick start</a>.
+The image contains the whole database of target sequences and repeats 375 reference cases (<code>docker exec pirnai pirnai-check</code>).</p>
+
+<h2>Archive</h2>
+<p>Code: <a href="https://github.com/christianfj/piRNAi">github.com/christianfj/piRNAi</a>. Permanent archive with the Docker images:
+<a href="https://doi.org/10.5281/zenodo.24889902">10.5281/zenodo.24889902</a>. Guide-piRNA tracks and fluorophore sequences (downloads of the app):
+<a href="https://doi.org/10.5281/zenodo.24770210">10.5281/zenodo.24770210</a>. The earlier versions and the pipeline that made the database are archived as well; see <a href="/about/#tools">About</a>.</p>

@@ -1,0 +1,17 @@
+<h1>Transgene builder</h1>
+<p>An app for comprehensive <em>C. elegans</em> transgene design. Paste a coding sequence and it recodes it for <em>C. elegans</em> (ubiquitous, high-expression or germline-optimized codon usage),
+removes piRNA-homologous sites and the restriction sites you choose, inserts native or synthetic introns, adds tags, promoters and UTRs, checks the result for synthesis at Twist Bioscience and
+writes an annotated GenBank file.</p>
+<p>The manuscript describing the tool is in preparation. Please check a design before you order synthesis.</p>
+<p><a class="btn" href="https://apps.wormbuilder.org/transgenebuilder/">Open the live app</a> <span class="small">until 7 May 2027</span></p>
+
+<h2>Run it on your own computer</h2>
+<p>With <a href="https://www.docker.com/products/docker-desktop/">Docker Desktop</a> installed, one command starts the app (Windows, Mac and Linux; Intel and Apple Silicon):</p>
+<pre><code>docker run -d --name wormtransgenebuilder -p 3838:3838 ghcr.io/christianfj/wormtransgenebuilderv2:latest</code></pre>
+<p>then open <code>http://localhost:3838</code>. Step by step, for biologists:
+<a href="https://github.com/christianfj/WormTransgeneBuilderv2/blob/HEAD/docs/QUICKSTART.md">Quick start</a>.</p>
+
+<h2>Archive and citation</h2>
+<p>Code: <a href="https://github.com/christianfj/WormTransgeneBuilderv2">github.com/christianfj/WormTransgeneBuilderv2</a>. Permanent archive with the Docker images:
+<a href="https://doi.org/10.5281/zenodo.23395184">10.5281/zenodo.23395184</a> (all versions; the page lists the DOI of each version).</p>
+<p>The cell-specific promoters offered in the app are documented on the <a href="/promoters/">promoters pages</a>.</p>

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About – Wormbuilder</title><meta name="description" content="Tools for C. elegans genome engineering from the Laboratory of Synthetic Genome Biology at KAUST."><link rel="stylesheet" href="/style.css"></head>
+<body><header class="site"><div class="in"><a class="brand" href="/">Wormbuilder</a><nav><a href="/">Home</a><a href="/transgenebuilder/">Transgene builder</a><a href="/piRNAi/">piRNAi</a><a href="/patc/">PATC</a><a href="/mosti/">MosTI</a><a href="/promoters/">Promoters</a><a href="/old/">MosSCI legacy</a><a href="/about/" aria-current="page">About</a></nav></div></header>
+<div class="banner"><div class="in">The live apps will be switched off on <strong>7 May 2027</strong>. All tools remain available as Docker images with permanent DOIs: see <a href="/about/#tools">About</a>. This website stays online.</div></div>
+<main><h1>About</h1>
+
+<h2 id="lab">The laboratory</h2>
+<p>We can think of cells as tiny computers. To function, cells read and execute instructions written as a DNA sequence. In the
+Laboratory of Synthetic Genome Biology at KAUST we used <em>genetics</em> to understand how much of that code contains information,
+<em>epigenetics</em> to understand how the code is modified by the environment and prior experience, and <em>biological engineering</em>
+(synthetic biology) to write new code in order to change cells and organisms. Our organism was <em>C. elegans</em>, because it is easy to engineer
+and has a small nervous system (302 neurons).</p>
+
+<h2 id="closure">Winding down</h2>
+<p>I am winding down the laboratory for a planned career break that starts in the summer of 2027. Thank you to everyone in the lab, to our collaborators
+and to the <em>C. elegans</em> community, and to KAUST for the support. The live apps on this site will be switched off on <strong>7 May 2027</strong>; the
+website, the code, the data and the Docker images stay available (see below). I will add a short retrospective here before I leave.</p>
+<p>Contact: Christian Frøkjær-Jensen, <a href="mailto:christianfj@gmail.com">christianfj@gmail.com</a>. Assistant and Associate Professor of Bioscience at KAUST, 2017 to 2027.
+Publications: see the list below (a link to Google Scholar will follow).</p>
+
+<h2 id="research">Research in short</h2>
+<ul>
+<li><strong>Genome organization and regulation of gene expression.</strong> How do large-scale DNA characteristics, such as patterns in non-coding sequence (periodic A/T clusters, PATCs),
+gene structure and chromosome organization, influence gene expression, and how do cells tell the "self" genome from "foreign" DNA?</li>
+<li><strong>Genome-editing tools for <em>C. elegans</em>.</strong> Transposon- and CRISPR/Cas9-based methods (MosSCI, miniMos, MosDEL, MosTI) for single-copy and array insertion, and the long-term goal of genome-scale manipulation.</li>
+<li><strong>Sequence adaptations for expression.</strong> Which features of promoters, introns and other gene parts give robust expression from different chromatin domains, and how piRNAs can be reprogrammed to silence genes (piRNAi).</li>
+</ul>
+
+<h2 id="tools">The tools and how they are archived</h2>
+<p>Each tool has a code repository on GitHub, a permanent record on Zenodo with a DOI (the all-versions DOI always points to the latest version) and a Docker image
+that runs on Windows, Mac and Linux without installing R or anything else. Step-by-step instructions for biologists are in each repository's <code>docs/QUICKSTART.md</code>.</p>
+<div class="tablewrap"><table>
+<tr><th>Tool</th><th>Live app (until 7 May 2027)</th><th>Archive (DOI)</th><th>Code</th></tr>
+<tr><td><a href="/transgenebuilder/">Transgene builder</a></td><td><a href="https://apps.wormbuilder.org/transgenebuilder/">open</a></td><td><a href="https://doi.org/10.5281/zenodo.23395184">10.5281/zenodo.23395184</a></td><td><a href="https://github.com/christianfj/WormTransgeneBuilderv2">WormTransgeneBuilderv2</a></td></tr>
+<tr><td><a href="/piRNAi/">piRNAi</a></td><td><a href="https://apps.wormbuilder.org/piRNAi/">open</a></td><td><a href="https://doi.org/10.5281/zenodo.24889902">10.5281/zenodo.24889902</a>; downloads <a href="https://doi.org/10.5281/zenodo.24770210">10.5281/zenodo.24770210</a></td><td><a href="https://github.com/christianfj/piRNAi">piRNAi</a></td></tr>
+<tr><td><a href="/patc/">PATC</a></td><td><a href="https://apps.wormbuilder.org/patc/">open</a></td><td><a href="https://doi.org/10.5281/zenodo.24920358">10.5281/zenodo.24920358</a>; downloads <a href="https://doi.org/10.5281/zenodo.24769891">10.5281/zenodo.24769891</a></td><td><a href="https://github.com/christianfj/PATC_2_0">PATC_2_0</a></td></tr>
+<tr><td>piRNAiBuilder (first version of piRNAi, 2020)</td><td>none</td><td><a href="https://doi.org/10.5281/zenodo.24916145">10.5281/zenodo.24916145</a></td><td><a href="https://github.com/christianfj/piRNAiBuilder">piRNAiBuilder</a></td></tr>
+<tr><td>piRNAi-DB (first target-sequence method, BLAST)</td><td>none</td><td><a href="https://doi.org/10.5281/zenodo.24916170">10.5281/zenodo.24916170</a></td><td><a href="https://github.com/christianfj/piRNAi-DB">piRNAi-DB</a></td></tr>
+<tr><td>CelegansHammingAlignments (exhaustive Hamming-distance search)</td><td>none</td><td><a href="https://doi.org/10.5281/zenodo.24916117">10.5281/zenodo.24916117</a></td><td><a href="https://github.com/christianfj/CelegansHammingAlignments">CelegansHammingAlignments</a></td></tr>
+<tr><td>piRNAi_reprogramming (sequencing analysis of the paper)</td><td>none</td><td><a href="https://doi.org/10.5281/zenodo.5599659">10.5281/zenodo.5599659</a></td><td><a href="https://github.com/christianfj/piRNAi_reprogramming">piRNAi_reprogramming</a></td></tr>
+</table></div>
+
+<h2 id="publications">Publications</h2>
+
+
+
+
+
+
+
+
+
+<h3 class="wp-block-heading">2022</h3>
+
+
+
+<p class="wp-block-paragraph">Reprogramming the piRNA pathway for multiplexed and transgenerational gene silencing in <em>C. elegans</em>. Priyadarshini M, Ni JZ, Vargas-Velazquez AM, Gu SG, Frøkjær-Jensen C. <strong><em>Nature Methods</em></strong>. (2022) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/35115715/" target="_blank">Pubmed</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Modular safe-harbor transgene insertion (MosTI) for targeted single-copy and extrachromosomal array integration in <em>C. elegans</em>. El Mouridi S, Alkhaldi F, Frøkjær-Jensen C. <strong><em>G3 (Bethesda)</em></strong>. (2022) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/35900171/" target="_blank">Pubmed</a>. </p>
+
+
+
+<p class="wp-block-paragraph">Target-dependent suppression of siRNA production modulates the levels of endogenous siRNAs in <em>C. elegans</em> germline. Gajic Z, Kaur D, Ni J, Zhu Z, Zhebrun A, Gajic M, Kim M, Hong J, Priyadarshini M, Frøkjær-Jensen C, Gu S. <strong><em>Development</em></strong>. (2022) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/35876680/" target="_blank">Pubmed</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Targeted and Random Transposon-Assisted Single-Copy Transgene Insertion in <em>C. elegans</em>. El Mouridi S, Frøkjær-Jensen C. <strong><em>Methods Mol Biol</em></strong>. (2022) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/35320568/" target="_blank">Pubmed</a>.</p>
+
+
+
+<h3 class="wp-block-heading">2021</h3>
+
+
+
+<p class="wp-block-paragraph">A histamine-gated channel is an efficient negative selection marker for <em>C. elegans</em> transgenesis. El Mouridi S, AlHarbi S, Frøkjær-Jensen C. <strong><em>MicroPublication Biology</em></strong>. (2021) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/33437931/" target="_blank">Pubmed</a>.</p>
+
+
+
+<p class="wp-block-paragraph">A single-nucleotide change underlies the genetic assimilation of a plastic trait. Vigne P, Gimond C, Ferrari C, Vielle A, Hallin J, Pino-Querido A, El Mouridi S, Mignerot L, Frøkjær-Jensen C, Boulin T, Teotónio H, Braendle C. <strong><em>Science Advances</em></strong>. (2021) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/33536214/" target="_blank">Pubmed</a>. </p>
+
+
+
+<h3 class="wp-block-heading">2020</h3>
+
+
+
+<p class="wp-block-paragraph">Engineering rules that minimize germline silencing of transgenes in simple extrachromosomal arrays in <em>C. elegans</em>. Aljohani MD, El Mouridi S, Priyadarshini M, Vargas-Velazquez AM, Frøkjær-Jensen C. <strong><em>Nature Communications</em></strong>. (2020) <a href="https://pubmed.ncbi.nlm.nih.gov/33298957/" target="_blank" rel="noreferrer noopener">Pubmed</a>.</p>
+
+
+
+<p class="wp-block-paragraph">SapTrap Assembly of <em>Caenorhabditis elegans</em> MosSCI Transgene Vectors. Fan X, De Henau S, Feinstein J, Miller SI, Han B, Frøkjær-Jensen C, Griffin EE. <strong><em>G3 (Bethesda)</em></strong>. (2020) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/31848219/" target="_blank">Pubmed</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Characterizing a strong pan-muscular promoter (P<em>mlc-1</em>) as a fluorescent co-injection marker to select for single-copy insertions. El Mouridi S, Peng Y, Frøkjær-Jensen C. <strong><em>MicroPublication Biology</em></strong>. (2020) <a href="https://pubmed.ncbi.nlm.nih.gov/32908967/" target="_blank" rel="noreferrer noopener">Pubmed</a>.</p>
+
+
+
+<h3 class="wp-block-heading">2019</h3>
+
+
+
+<p class="wp-block-paragraph">Assessment and Maintenance of Unigametic Germline Inheritance for <em>C. elegans</em>. Artiles KL, Fire AZ, Frøkjær-Jensen C. <strong><em>Developmental Cell</em></strong>. (2019) <a href="https://pubmed.ncbi.nlm.nih.gov/30799227/" target="_blank" rel="noreferrer noopener">Pubmed</a>.</p>
+
+
+
+<p class="wp-block-paragraph">The <em>Caenorhabditis elegans</em> Transgenic Toolbox. Nance J, Frøkjær-Jensen C. <strong><em>Genetics</em></strong>. (2019) <a href="https://pubmed.ncbi.nlm.nih.gov/31405997/" target="_blank" rel="noreferrer noopener">Pubmed</a>.</p>
+
+
+
+<p class="wp-block-paragraph">A balance between silencing foreign DNA and protecting self in <em>Caenorhabditis elegans</em>. Frøkjær-Jensen C. <strong><em>Current Opinion in Systems Biology</em></strong>. (2019) <a rel="noreferrer noopener" href="https://www.sciencedirect.com/science/article/pii/S2452310018300854" target="_blank">Link</a>.</p>
+
+
+
+<h3 class="wp-block-heading">2016</h3>
+
+
+
+<p class="wp-block-paragraph">An Abundant Class of Non-coding DNA Can Prevent Stochastic Gene Silencing in the <em>C. elegans</em> Germline. Frøkjær-Jensen C, Jain N, Hansen L, Davis MW, Li Y, Zhao D, Rebora K, Millet JRM, Liu X, Kim SK, Dupuy D, Jorgensen EM, Fire AZ. <strong><em>Cell</em></strong>. (2016) <a href="https://pubmed.ncbi.nlm.nih.gov/27374334/" target="_blank" rel="noreferrer noopener">Pubmed</a>. </p>
+
+
+
+<h3 class="wp-block-heading">2015</h3>
+
+
+
+<p class="wp-block-paragraph">Transposon-Assisted Genetic Engineering with Mos1-Mediated Single-Copy Insertion (MosSCI). Frøkjær-Jensen C. <strong><em>Methods Mol Biol</em></strong>. (2015) <a href="https://pubmed.ncbi.nlm.nih.gov/26423967/" target="_blank" rel="noreferrer noopener">Pubmed</a>.</p>
+
+
+
+<h3 class="wp-block-heading">2014</h3>
+
+
+
+<p class="wp-block-paragraph">Random and targeted transgene insertion in <em>Caenorhabditis elegans</em> using a modified Mos1 transposon. Frøkjær-Jensen C, Davis MW, Sarov M, Taylor J, Flibotte S, LaBella M, Pozniakovsky A, Moerman DG, Jorgensen EM. <strong><em>Nature Methods</em></strong>. (2014) <a href="https://pubmed.ncbi.nlm.nih.gov/24820376/" target="_blank" rel="noreferrer noopener">Pubmed</a>.</p>
+
+
+
+<h3 class="wp-block-heading">2013</h3>
+
+
+
+<p class="wp-block-paragraph">Exciting prospects for precise engineering of <em>Caenorhabditis elegans</em> genomes with CRISPR/Cas9. Frøkjær-Jensen C. <strong><em>Genetics</em></strong>. (2013) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/24190921/" target="_blank">Pubmed</a>. </p>
+
+
+
+<h3 class="wp-block-heading">2012</h3>
+
+
+
+<p class="wp-block-paragraph">Improved Mos1-mediated transgenesis in <em>C. elegans</em>. Frøkjær-Jensen C, Davis MW, Ailion M, Jorgensen EM. <strong><em>Nature Methods</em></strong>. (2012) <a href="https://pubmed.ncbi.nlm.nih.gov/22290181/" target="_blank" rel="noreferrer noopener">Pubmed</a>.</p>
+
+
+
+<h3 class="wp-block-heading">2011</h3>
+
+
+
+<p class="wp-block-paragraph">The alpha1 subunit EGL-19, the alpha2/delta subunit UNC-36, and the beta subunit CCB-1 underlie voltage-dependent calcium currents in <em>Caenorhabditis elegans</em> striated muscle. Lainé V, Frøkjær-Jensen C, Couchoux H, Jospin M. <strong><em>J Biological Chemistry</em></strong>. (2011) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/21878625/" target="_blank">Pubmed</a>.</p>
+
+
+
+<p class="wp-block-paragraph">MosSCI and gateway compatible plasmid toolkit for constitutive and inducible expression of transgenes in the <em>C. elegans</em> germline. Zeiser E, Frøkjær-Jensen C, Jorgensen E, Ahringer J. <strong><em>PLoS One</em></strong>. (2011) <a href="https://pubmed.ncbi.nlm.nih.gov/21637852/" target="_blank" rel="noreferrer noopener">Pubmed</a>.</p>
+
+
+
+<h3 class="wp-block-heading">2010</h3>
+
+
+
+<p class="wp-block-paragraph">Targeted gene deletions in <em>C. elegans</em> using transposon excision. Frøkjær-Jensen C, Davis MW, Hollopeter G, Taylor J, Harris TW, Nix P, Lofgren R, Prestgard-Duke M, Bastiani M, Moerman DG, Jorgensen EM. <strong><em>Nature Methods</em></strong>. (2010). <a href="https://pubmed.ncbi.nlm.nih.gov/20418868/" target="_blank" rel="noreferrer noopener">Pubmed</a>. </p>
+
+
+
+<h3 class="wp-block-heading">2009</h3>
+
+
+
+<p class="wp-block-paragraph">Calcium: an insignificant thing. Frøkjær-Jensen C, Jorgensen EM. <strong><em>Nature Neuroscience</em></strong>. (2009) <a href="https://pubmed.ncbi.nlm.nih.gov/19783977/" target="_blank" rel="noreferrer noopener">Pubmed</a>. </p>
+
+
+
+<h3 class="wp-block-heading">2008</h3>
+
+
+
+<p class="wp-block-paragraph">Single-copy insertion of transgenes in <em>Caenorhabditis elegans</em>. Frøkjær-Jensen C, Davis MW, Hopkins CE, Newman BJ, Thummel JM, Olesen SP, Grunnet M, Jorgensen EM. <strong><em>Nature Genetics</em></strong>. (2008). <a href="https://pubmed.ncbi.nlm.nih.gov/18953339/" target="_blank" rel="noreferrer noopener">Pubmed</a>. </p>
+
+
+
+<p class="wp-block-paragraph">Ammonium-acetate is sensed by gustatory and olfactory neurons in Caenorhabditis elegans. Frøkjær-Jensen C, Ailion M, Lockery SR. <strong><em>PLoS One</em></strong>. (2008) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/18560547/" target="_blank">Pubmed</a>.</p>
+
+
+
+<h3 class="wp-block-heading">2007</h3>
+
+
+
+<p class="wp-block-paragraph">Requirement of subunit co-assembly and ankyrin-G for M-channel localization at the axon initial segment. Rasmussen HB, Frøkjær-Jensen C, Jensen CS, Jensen HS, Jørgensen NK, Misonou H, Trimmer JS, Olesen SP, Schmitt N. <strong><em>Journal of Cell Science</em></strong>. (2007) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/17311847/" target="_blank">Pubmed</a>. </p>
+
+
+
+<h3 class="wp-block-heading">2006</h3>
+
+
+
+<p class="wp-block-paragraph">Effects of voltage-gated calcium channel subunit genes on calcium influx in cultured <em>C. elegans</em> mechanosensory neurons. Frøkjær-Jensen C, Kindt KS, Kerr RA, Suzuki H, Melnik-Martinez K, Gerstbreih B, Driscol M, Schafer WR.<em><strong> J Neurobiology</strong></em>. (2006) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/16838374/" target="_blank">Pubmed</a>. </p>
+
+
+
+<p class="wp-block-paragraph">Searching for neuronal left/right asymmetry: genomewide analysis of nematode receptor-type guanylyl cyclases. Ortiz CO, Etchberger JF, Posy SL, Frøkjær-Jensen C, Lockery S, Honig B, Hobert O. <strong><em>Genetics</em></strong>. (2006). <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/16547101/" target="_blank">Pubmed</a>. </p>
+
+
+
+<h3 class="wp-block-heading">2004</h3>
+
+
+
+<p class="wp-block-paragraph">MicroRNAs act sequentially and asymmetrically to control chemosensory laterality in the nematode. Chang S, Johnston RJ Jr, Frøkjær-Jensen C, Lockery S, Hobert O. <strong><em>Nature</em></strong>. (2004) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/15306811/" target="_blank">Pubmed</a>. </p>
+
+
+
+<p class="wp-block-paragraph">The neurotoxic MEC-4(d) DEG/ENaC sodium channel conducts calcium: implications for necrosis initiation. Bianchi L, Gerstbrein B, Frøkjær-Jensen C, Royal DC, Mukherjee G, Royal MA, Xue J, Schafer WR, Driscoll M. <strong><em>Nature Neuroscience</em></strong>. (2004). <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/15543143/" target="_blank">Pubmed</a>.</p>
+
+
+
+<h3 class="wp-block-heading">2003</h3>
+
+
+
+<p class="wp-block-paragraph"><em>In vivo</em> imaging of <em>C. elegans</em> mechanosensory neurons demonstrates a specific role for the MEC-4 channel in the process of gentle touch sensation. Suzuki H, Kerr R, Bianchi L, Frøkjær-Jensen C, Slone D, Xue J, Gerstbrein B, Driscoll M, Schafer WR. <strong><em>Neuron</em></strong>. (2003) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/12971899/" target="_blank">Pubmed</a>. </p>
+
+
+
+<h3 class="wp-block-heading">2001</h3>
+
+
+
+<p class="wp-block-paragraph">Pharmacological modulation of SK3 channels. Grunnet M, Jespersen T, Angelo K, Frøkjær-Jensen C, Klaerke DA, Olesen SP, Jensen BS. <strong><em>Neuropharmacology</em></strong>. (2001) <a rel="noreferrer noopener" href="https://pubmed.ncbi.nlm.nih.gov/11378158/" target="_blank">Pubmed</a>.</p>
+
+</main>
+<footer class="site">Wormbuilder, Laboratory of Synthetic Genome Biology, KAUST. Static archive, no cookies and no tracking.
+ <a href="https://github.com/christianfj/wormbuilder.org">Source</a>. Built 2026-12-07.</footer></body></html>

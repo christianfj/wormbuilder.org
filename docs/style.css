@@ -1,0 +1,30 @@
+/* wormbuilder.org: plain static site. No scripts, no fonts or images from other servers. */
+:root{--fg:#1f2933;--muted:#5b6770;--link:#0b5d8f;--bg:#fff;--line:#d9dee3;--soft:#f3f6f8;--warn:#fff4d6;--warnline:#e6c15a}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--fg);background:var(--bg)}
+a{color:var(--link)} a:hover{text-decoration:none}
+header.site{border-bottom:1px solid var(--line);background:var(--soft)}
+header.site .in{max-width:1040px;margin:0 auto;padding:.8rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;align-items:baseline}
+header.site .brand{font-weight:700;font-size:1.15rem;color:var(--fg);text-decoration:none;margin-right:.6rem}
+header.site nav a{margin-right:1rem;text-decoration:none;color:var(--fg);white-space:nowrap} header.site nav a:hover,header.site nav a[aria-current]{color:var(--link);text-decoration:underline}
+.banner{background:var(--warn);border-bottom:1px solid var(--warnline)}
+.banner .in{max-width:1040px;margin:0 auto;padding:.55rem 1rem;font-size:.95rem}
+main{max-width:1040px;margin:0 auto;padding:1.2rem 1rem 3rem}
+main.narrow{max-width:760px}
+h1{font-size:1.9rem;line-height:1.2;margin:.6rem 0 1rem} h2{font-size:1.4rem;margin:2rem 0 .6rem} h3{font-size:1.15rem;margin:1.4rem 0 .4rem}
+img{max-width:100%;height:auto} figure{margin:1rem 0}
+pre,code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem} pre{background:var(--soft);border:1px solid var(--line);padding:.7rem .9rem;overflow-x:auto;white-space:pre-wrap;word-break:break-all;border-radius:4px}
+code{background:var(--soft);padding:.05rem .25rem;border-radius:3px} pre code{background:none;padding:0}
+table{border-collapse:collapse;max-width:100%} td,th{border:1px solid var(--line);padding:.35rem .55rem;vertical-align:top;text-align:left} th{background:var(--soft)}
+.tablewrap{overflow-x:auto;max-width:100%;margin:1rem 0}
+.note{background:var(--soft);border-left:4px solid var(--link);padding:.7rem 1rem;margin:1.2rem 0;border-radius:0 4px 4px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;background:#fff}
+.card h3{margin:.1rem 0 .3rem;font-size:1.1rem} .card p{margin:.2rem 0;color:var(--muted);font-size:.95rem}
+.btn{display:inline-block;background:var(--link);color:#fff!important;padding:.45rem .9rem;border-radius:4px;text-decoration:none;margin:.2rem .4rem .2rem 0} .btn.alt{background:#fff;color:var(--link)!important;border:1px solid var(--link)}
+.small{font-size:.9rem;color:var(--muted)}
+ul.cols{columns:3 170px;list-style:none;padding:0} ul.cols li{margin:.15rem 0}
+.oldwrap{display:grid;grid-template-columns:230px 1fr;gap:1.5rem} .oldnav{font-size:.93rem;border-right:1px solid var(--line);padding-right:1rem} .oldnav ul{list-style:none;margin:0;padding-left:.9rem} .oldnav>ul{padding-left:0} .oldnav li{margin:.2rem 0} .oldnav a[aria-current]{font-weight:700}
+@media(max-width:760px){.oldwrap{display:block}.oldnav{border-right:0;border-bottom:1px solid var(--line);padding:0 0 .8rem;margin-bottom:1rem}}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:1.2rem 1rem;text-align:center}
+.alignleft{float:left;margin:0 1rem .5rem 0}.alignright{float:right;margin:0 0 .5rem 1rem}.aligncenter{display:block;margin:1rem auto}

@@ -1,0 +1,170 @@
+LOCUS       pCFJ601___Peft_3        4526 bp ds-DNA     circular     03-MAR-2013
+DEFINITION  .
+SOURCE      .
+  ORGANISM  .
+COMMENT     For description, see Frøkjær-Jensen et al. (2012), Nature Methods,
+            9:117-8
+COMMENT     ApEinfo:methylated:1
+FEATURES             Location/Qualifiers
+     promoter        1..609
+                     /label=Peft-3
+                     /ApEinfo_fwdcolor=#ffff00
+                     /ApEinfo_revcolor=#cccccc
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     primer_bind     complement(2110..2127)
+                     /label=M13-fwd
+                     /ApEinfo_fwdcolor=cyan
+                     /ApEinfo_revcolor=green
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     3'UTR           1750..2081
+                     /label=tbb-2 3' utr
+                     /ApEinfo_fwdcolor=#cccccc
+                     /ApEinfo_revcolor=#00ffff
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     CDS             636..1724
+                     /label=mosase_w_intron
+                     /ApEinfo_fwdcolor=#0080ff
+                     /ApEinfo_revcolor=#0080ff
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     rep_origin      3660..4342
+                     /label=ColE1 origin
+                     /ApEinfo_fwdcolor=gray50
+                     /ApEinfo_revcolor=gray50
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     intron          899..949
+                     /label=mosase intron
+                     /ApEinfo_fwdcolor=#00ff80
+                     /ApEinfo_revcolor=#00ff80
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     CDS             2198..2266
+                     /label=LacZ alpha
+                     /ApEinfo_fwdcolor=cornflower blue
+                     /ApEinfo_revcolor=cornflower blue
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     CDS             2903..3562
+                     /label=AmpR
+                     /ApEinfo_fwdcolor=yellow
+                     /ApEinfo_revcolor=yellow
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     misc_feature    1752..1754
+                     /label=Stop
+                     /ApEinfo_fwdcolor=cyan
+                     /ApEinfo_revcolor=green
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     misc_recomb     complement(2082..2102)
+                     /label=attB3
+                     /ApEinfo_fwdcolor=#dda0dd
+                     /ApEinfo_revcolor=#dda0dd
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     misc_recomb     complement(1729..1749)
+                     /label=attB2
+                     /ApEinfo_fwdcolor=#dda0dd
+                     /ApEinfo_revcolor=#dda0dd
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     misc_recomb     610..630
+                     /label=attB1
+                     /ApEinfo_fwdcolor=#dda0dd
+                     /ApEinfo_revcolor=#dda0dd
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     primer_bind     4470..4490
+                     /label=M13-rev
+                     /ApEinfo_fwdcolor=cyan
+                     /ApEinfo_revcolor=green
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+     misc_recomb     4506..4526
+                     /label=attB4
+                     /ApEinfo_fwdcolor=#dda0dd
+                     /ApEinfo_revcolor=#dda0dd
+                     /ApEinfo_graphicformat=arrow_data {{0 1 2 0 0 -1} {} 0}
+                     width 5 offset 0
+ORIGIN
+        1 GCACCTTTGG TCTTTTATTG TCAACTTCCA TTGGTTCTTC CATTGTTTCT GTTAAATTAA
+       61 TGAATTTTTC ATAAAATAAA GACATTATAC AATATAAAAA TGAAGAATTT ATTGAAAATA
+      121 AACTGCCAGA GAGAAAAAGT ATGCAACACT CCCGCCGAGA GTGTTTGAAA TGGTGTACGG
+      181 TACATTTTCG TGCTAGGAGT TAGATGTGCA GGCAGCAACG AGAGGGGGAG AGATTTTTTT
+      241 GGGCCTTGTG AAATTAACGT GAGTTTTCTG GTCATCTGAC TAATCATGTT GGTTTTTTGT
+      301 TGGTTTATTT TGTTTTTATC TTTGTTTTTA TCCAGATTAG GAAATTTAAA TTTTATGAAT
+      361 TTATAATGAG GTCAAACATT CAGTCCCAGC GTTTTTCCTG TTCTCACTGT TTAGTCGAAT
+      421 TTTTATTTTA GGCTTTCAAC AAATGTTCTA ACTGTCTTAT TTGTGACCTC ACTTTTTATA
+      481 TTTTTTTAAT TTTTAAAAAT ATTAGAAGTT TCTAGGATAA TTTTTTCGAC TTTTATTCTC
+      541 TCTACCGTCC GCACTCTTCT TACTTTTAAA TTAAATTGTT TTTTTTTCAG TTGGGAAACA
+      601 CTTTGCTCAc aagtttgtac aaaaaagcag gcttaatgtc gagtttcgtg ccgaataaag
+      661 agcaaacgcg gacagtatta attttctgtt ttcatttgaa gaaaacagct gcggaatcgc
+      721 accgaatgct tgttgaagcc tttggcgaac aagtaccaac tgtgaaaacg tgtgaacggt
+      781 ggtttcaacg cttcaaaagt ggtgattttg acgtcgacga caaagagcac ggaaaaccgc
+      841 caaaaaggta cgaagacgcc gaactgcaag cattattgga tgaagacgat gctcaaacgt
+      901 aagtttaaac atatatacta actaacccat ggattattta aattttcagg caaaaacaac
+      961 tcgcagagca gttggaagta agtcaacaag cagtttccaa tcgcttgcga gagatgggaa
+     1021 agattcagaa ggtcggtaga tgggtgccac atgagttgaa cgagaggcag atggagaggc
+     1081 gcaaaaacac atgcgaaatt ttgctttcac gatacaaaag gaagtcgttt ttgcatcgta
+     1141 tcgttactgg agatgaaaaa tggatctttt ttgttaatcc taaacgtaaa aagtcatacg
+     1201 ttgatcctgg acaaccggcc acatcgactg ctcgaccgaa tcgctttggc aagaagacga
+     1261 tgctctgtgt ttggtgggat cagagcggtg tcatttacta tgagctcttg aaacccggcg
+     1321 aaacggtgaa tacggcacgc taccaacaac aattgatcaa tttgaaccgt gcgcttcaga
+     1381 gaaaacgacc ggaatatcaa aaaagacaac acagggtcat ttttctccat gacaacgctc
+     1441 catcacatac ggcaagagcg gttcgcgaca cgttggaaac actcaattgg gaagtgcttc
+     1501 cgcatgcggc ttactcacca gacctggccc catccgatta ccacctattc gcttcgatgg
+     1561 gacacgcact cgctgagcag cgcttcgatt cttacgaaag tgtgaaaaaa tggctcgatg
+     1621 aatggttcgc cgcaaaagac gatgagttct actggcgtgg aatccacaaa ttgcccgaga
+     1681 gatgggaaaa atgtgtcgcg agcgacggca aatactttga atagtaccca gctttCTTGT
+     1741 ACAAAGTGGg ataaatgcaa aatcctttca agcattccct tcttctctat cactcttctt
+     1801 tctttttgtc aaaaaattct ctcgctaatt tatttgcttt tttaatgtta ttattttatg
+     1861 actttttata gtcactgaaa agtttgcatc tgagtgaagt gaatgctatc aaaatgtgat
+     1921 tctgtctgat gtactttcac aatctctctt caattccatt ttgaagtgct ttaaacccga
+     1981 aaggttgaga aaaatgcgag cgctcaaata tttgtattgt gttcgttgag tgacccaaca
+     2041 aaaagaggaa actttattgt gccgccaaga aaaaagtctc aCAACTTTat tatacatagt
+     2101 tgataattca ctggccgtcg ttttacaacg tcgtgactgg gaaaaccctg gcgttaccca
+     2161 acttaatcgc cttgcagcac atcccccttt cgccagctgg cgtaatagcg aagaggcccg
+     2221 caccgatcgc ccttcccaac agttgcgcag cctgaatggc gaatggcgcc tgatgcggta
+     2281 ttttctcctt acgcatctgt gcggtatttc acaccgcata tggtgcactc tcagtacaat
+     2341 ctgctctgat gccgcatagt taagccagcc ccgacacccg ccaacacccg ctgacgcgcc
+     2401 ctgacgggct tgtctgctcc cggcatccgc ttacagacaa gctgtgaccg tctccgggag
+     2461 ctgcatgtgt cagaggtttt caccgtcatc accgaaacgc gcgagacgaa agggcctcgt
+     2521 gatacgccta tttttatagg ttaatgtcat gataataatg gtttcttaga cgtcaggtgg
+     2581 cacttttcgg ggaaatgtgc gcggaacccc tatttgttta tttttctaaa tacattcaaa
+     2641 tatgtatccg ctcatgagac aataaccctg ataaatgctt caataatatt gaaaaaggaa
+     2701 gagtatgagt attcaacatt tccgtgtcgc ccttattccc ttttttgcgg cattttgcct
+     2761 tcctgttttt gctcacccag aaacgctggt gaaagtaaaa gatgctgaag atcagttggg
+     2821 tgcacgagtg ggttacatcg aactggatct caacagcggt aagatccttg agagttttcg
+     2881 ccccgaagaa cgttttccaa tgatgagcac ttttaaagtt ctgctatgtg gcgcggtatt
+     2941 atcccgtatt gacgccgggc aagagcaact cggtcgccgc atacactatt ctcagaatga
+     3001 cttggttgag tactcaccag tcacagaaaa gcatcttacg gatggcatga cagtaagaga
+     3061 attatgcagt gctgccataa ccatgagtga taacactgcg gccaacttac ttctgacaac
+     3121 gatcggagga ccgaaggagc taaccgcttt tttgcacaac atgggggatc atgtaactcg
+     3181 ccttgatcgt tgggaaccgg agctgaatga agccatacca aacgacgagc gtgacaccac
+     3241 gatgcctgta gcaatggcaa caacgttgcg caaactatta actggcgaac tacttactct
+     3301 agcttcccgg caacaattaa tagactggat ggaggcggat aaagttgcag gaccacttct
+     3361 gcgctcggcc cttccggctg gctggtttat tgctgataaa tctggagccg gtgagcgtgg
+     3421 gtctcgcggt atcattgcag cactggggcc agatggtaag ccctcccgta tcgtagttat
+     3481 ctacacgacg gggagtcagg caactatgga tgaacgaaat agacagatcg ctgagatagg
+     3541 tgcctcactg attaagcatt ggtaactgtc agaccaagtt tactcatata tactttagat
+     3601 tgatttaaaa cttcattttt aatttaaaag gatctaggtg aagatccttt ttgataatct
+     3661 catgaccaaa atcccttaac gtgagttttc gttccactga gcgtcagacc ccgtagaaaa
+     3721 gatcaaagga tcttcttgag atcctttttt tctgcgcgta atctgctgct tgcaaacaaa
+     3781 aaaaccaccg ctaccagcgg tggtttgttt gccggatcaa gagctaccaa ctctttttcc
+     3841 gaaggtaact ggcttcagca gagcgcagat accaaatact gtccttctag tgtagccgta
+     3901 gttaggccac cacttcaaga actctgtagc accgcctaca tacctcgctc tgctaatcct
+     3961 gttaccagtg gctgctgcca gtggcgataa gtcgtgtctt accgggttgg actcaagacg
+     4021 atagttaccg gataaggcgc agcggtcggg ctgaacgggg ggttcgtgca cacagcccag
+     4081 cttggagcga acgacctaca ccgaactgag atacctacag cgtgagctat gagaaagcgc
+     4141 cacgcttccc gaagggagaa aggcggacag gtatccggta agcggcaggg tcggaacagg
+     4201 agagcgcacg agggagcttc cagggggaaa cgcctggtat ctttatagtc ctgtcgggtt
+     4261 tcgccacctc tgacttgagc gtcgattttt gtgatgctcg tcaggggggc ggagcctatg
+     4321 gaaaaacgcc agcaacgcgg cctttttacg gttcctggtc ttttgctggc cttttgctca
+     4381 catgttcttt cctgcgttat cccctgattc tgtggataac cgtattaccg cctttgagtg
+     4441 agctgatacc agcggataac aatttcacac aggaaacagc tatgaccatg attacgccaa
+     4501 gctatcaact ttgtatagaa aagttg   
+//

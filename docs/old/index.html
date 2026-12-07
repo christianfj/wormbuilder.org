@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MosSCI legacy site – Wormbuilder</title><meta name="description" content="Tools for C. elegans genome engineering from the Laboratory of Synthetic Genome Biology at KAUST."><link rel="stylesheet" href="/style.css"><script>(function(){var m=location.search.match(/[?&]page_id=(\d+)/);var map={"1611": "/old/1611/", "1236": "/old/1236/", "921": "/old/921/", "834": "/old/834/", "749": "/old/", "706": "/old/706/", "599": "/old/599/", "586": "/old/586/", "553": "/old/553/", "550": "/old/550/", "531": "/old/531/", "529": "/old/529/", "527": "/old/527/", "525": "/old/525/", "523": "/old/523/", "431": "/old/431/", "405": "/old/405/", "401": "/old/401/", "397": "/old/397/", "394": "/old/394/", "315": "/old/315/", "260": "/old/260/", "256": "/old/256/", "221": "/old/221/", "182": "/old/182/", "72": "/old/72/", "66": "/old/66/", "52": "/old/52/", "49": "/old/49/", "44": "/old/44/", "39": "/old/39/", "37": "/old/37/", "36": "/old/36/", "26": "/old/26/", "23": "/old/23/", "20": "/old/20/", "15": "/old/15/"};if(m&&map[m[1]]&&location.pathname.replace(/\/$/,"")==="/old"){location.replace(map[m[1]]);}})();</script></head>
+<body><header class="site"><div class="in"><a class="brand" href="/">Wormbuilder</a><nav><a href="/">Home</a><a href="/transgenebuilder/">Transgene builder</a><a href="/piRNAi/">piRNAi</a><a href="/patc/">PATC</a><a href="/mosti/">MosTI</a><a href="/promoters/">Promoters</a><a href="/old/" aria-current="page">MosSCI legacy</a><a href="/about/">About</a></nav></div></header>
+<div class="banner"><div class="in">The live apps will be switched off on <strong>7 May 2027</strong>. All tools remain available as Docker images with permanent DOIs: see <a href="/about/#tools">About</a>. This website stays online.</div></div>
+<main><div class="oldwrap"><nav class="oldnav" aria-label="MosSCI legacy site"><p><strong><a href="/old/" aria-current="page">MosSCI legacy site</a></strong></p><ul><li><a href="/old/52/">About</a><ul><li><a href="/old/260/">About me</a></li><li><a href="/old/834/">Credits</a></li><li><a href="/old/66/">Publications</a></li><li><a href="/old/72/">Funding</a></li><li><a href="/old/553/">Links</a></li></ul></li><li><a href="/old/431/">Feedback</a></li><li><a href="/old/315/">LacO insertions</a></li><li><a href="/old/394/">miniMos</a><ul><li><a href="/old/529/">About miniMos</a></li><li><a href="/old/550/">Comments/FAQ</a></li><li><a href="/old/599/">Plasmids</a></li><li><a href="/old/586/">Protocol</a></li></ul></li><li><a href="/old/20/">MosDEL</a><ul><li><a href="/old/527/">About mosDEL</a></li><li><a href="/old/39/">Protocol</a></li><li><a href="/old/44/">Comments/FAQ</a></li><li><a href="/old/256/">Plasmids</a></li></ul></li><li><a href="/old/15/">MosSCI</a><ul><li><a href="/old/523/">About MosSCI</a></li><li><a href="/old/37/">Protocol</a></li><li><a href="/old/221/">Bright MosSCI inserts</a></li><li><a href="/old/49/">Comments/FAQ</a></li></ul></li><li><a href="/old/1611/">PATC</a></li><li><a href="/old/23/">Reagents</a><ul><li><a href="/old/531/">About reagents</a></li><li><a href="/old/921/">Antibiotic selection</a></li><li><a href="/old/1236/">Codon-optimized flourophores</a></li><li><a href="/old/36/">Insertion strains</a></li><li><a href="/old/26/">Plasmids</a></li><li><a href="/old/182/">Fluorescent marker strains</a></li></ul></li><li><a href="/old/397/">Universal MosSCI</a><ul><li><a href="/old/525/">About Universal MosSCI</a></li><li><a href="/old/706/">Universal insert verification</a></li><li><a href="/old/401/">Universal MosSCI insertion strains</a></li><li><a href="/old/405/">Comments/FAQ</a></li></ul></li></ul></nav><div><p class="small">Legacy site, kept as a reference for the Mos1-based methods (MosSCI, miniMos, MosDEL). It is not being updated. Newer: <a href="/mosti/">MosTI</a>.</p><h1>MosSCI legacy site</h1><h4 style="text-align: center;">Recent news</h4>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>Wormbook chapter on C. elegans transgenic methods is out in Genetics. </strong></p>
+<p><em>Aug 23, 2019</em></p>
+<p><a href="https://www.genetics.org/content/212/4/959"><img loading="lazy" decoding="async" class="alignleft size-medium wp-image-1560" src="/old/wp-content/uploads/2020/02/Genetics-230x300.png" alt="" width="230" height="300" /></a></p>
+<p>My review / Wormbook chapter with <a href="http://nancelab.med.nyu.edu/">Jeremy Nance (NYU)</a> is out now in Genetics (paper <a href="https://www.genetics.org/content/212/4/959">here</a>). Please email me if you don&#8217;t have access to Genetics and I will send you a pdf.</p>
+<p>We try to cover the rapidly expanding set of tools that have become developed for <em>C. elegans</em> with a focus on recent developments. However, we&#8217;ve also tried to summarize some of the accumulated &#8220;wisdom&#8221; from many different labs to improve the chance of generating a functional transgene.</p>
+<p>The different sections cover:</p>
+<ul>
+<li><strong><em>C. elegans</em> Genes and Transgene Structures</strong></li>
+<li><strong>Multicopy Transgenesis</strong></li>
+<li><strong>Integrating arrays</strong></li>
+<li><strong>Transposon-Mediated Genetic Engineering</strong></li>
+<li><strong>CRISPR/Cas9-Mediated Transgenesis</strong></li>
+<li><strong>Conditional Gene and Protein Inactivation</strong></li>
+<li><strong>Bipartite Systems for Temporal and Spatial Control of Expression</strong></li>
+</ul>
+<p>We hope the review will be a useful &#8220;entry point&#8221; for researchers that are new to <em>C. elegans</em> while also having information that for the seasoned <em>C. elegans</em> scientist.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>Paper on non-Mendelian inheritance now published at Developmental Cell.</strong></p>
+<p><em>Feb 25, 2019</em></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1373" src="/old/wp-content/uploads/2019/02/graphic-abstract.jpg" alt="" width="375" height="375" /></p>
+<p>Karen&#8217;s paper on non-Mendelian inheritance is now online and can be found <a href="https://www.cell.com/developmental-cell/fulltext/S1534-5807(19)30048-6">here</a>. Please send me a request if you have trouble accessing the paper. In the paper, we generate a set of strains (available at <a href="https://cgc.umn.edu/strain/search?st1=ccTi1594&amp;sf1=all&amp;xt1=&amp;xf1=all&amp;st2=&amp;sf2=strain&amp;xt2=&amp;xf2=strain&amp;st3=&amp;sf3=genotype&amp;xt3=&amp;xf3=genotype&amp;st4=&amp;sf4=species&amp;xt4=&amp;xf4=species">cgc</a>) that facilitate crosses where segregation follows a non-Mendelian pattern by overexpressing GPR-1, as shown by <a href="https://www.nature.com/articles/nbt.3643">Besseling and Bringmann</a> (2016).  We demonstrate that the strains can be used to &#8220;transplant&#8221; mitochondria between strains and show lineage-specific requirements for vulval induction.</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1376" src="/old/wp-content/uploads/2019/02/Red-green-pharynx-full.gif" alt="" width="595" height="510" /></p>
+<p>Other than making really cool pharyngeal expression patterns, the strains should be useful for determining maternal and paternal contributions to development and epigenetic, transgenerational inheritance.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>The lab is growing!</strong></p>
+<p><em>Feb 25, 201</em></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1368" src="/old/wp-content/uploads/2019/02/lab_outside_Feb_2019.gif" alt="" width="612" height="792" /></p>
+<p>After a bit more than a year at KAUST, the lab now has two postdocs (Sonia el Mouridi and Amhed Velazquez), two Ph.D. students (Monika Priyardishini and Mohammed Aljohani), and one visiting student (Alhanouf).</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>New position as Assistant Professor at KAUST</strong></p>
+<p><em>Jan 2, 2018</em></p>
+<p><a href="https://syngenbio.kaust.edu.sa/Pages/Home.aspx"><img loading="lazy" decoding="async" class="aligncenter wp-image-1281 size-full" src="/old/wp-content/uploads/2018/01/KAUST_wide_exterior_feature_small.png" alt="KAUST library at night" width="630" height="243" /></a></p>
+<p>I am excited to have recently started my own <a href="https://syngenbio.kaust.edu.sa/Pages/Home.aspx">research group</a> at <a href="https://en.wikipedia.org/wiki/King_Abdullah_University_of_Science_and_Technology">KAUST</a> (King Abdullah University of Science &amp; Technology) in Saudi Arabia. KAUST is a very modern, international university with over 100 nationalities represented on campus, approximately 40% female students, and a focus on Engineering &amp; Science. The university is near <a href="https://www.google.com.sa/maps/place/King+Abdullah+University+of+Science+and+Technology/@26.8142244,32.0042515,5.13z/data=!4m5!3m4!1s0x15c11c505768a2f1:0x36139c007214e6bc!8m2!3d22.309465!4d39.104697">Jeddah</a> on the coast of the Red Sea.</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1276" src="/old/wp-content/uploads/2018/01/beacon-sea.jpg" alt="The beacon is KAUST's symbol" width="976" height="395" /></p>
+<p>Although I realize Saudi Arabia is not the most obvious choice for establishing a laboratory, I was very attracted by the scientific community, the resources available for research, and about being part of &#8220;building&#8221; the academic environment at a young, ambitious university in a region, that is eager to educate their youth.</p>
+<p><strong>The laboratory is actively looking for postdocs</strong>, so if you are interested in developing large-scale genome engineering technologies with a focus on genome organization, then I encourage you to apply <a href="https://syngenbio.kaust.edu.sa/Pages/JoinUs.aspx">here</a>.</p>
+<p>The university has very attractive <a href="http://studentopportunities.kaust.edu.sa/">programs</a> with all expenses paid to encourage undergraduate visitors. There is a poster presentation at the annual Winter Enrichment Program (this year, <a href="https://enrichment.kaust.edu.sa/pages/home">Human Machine Future</a>). Also, there are month-long research projects with a stipend offered via the <a href="https://vsrp.kaust.edu.sa/Pages/Home.aspx">Visiting Student Research Program</a> where we have <a href="https://vsrp.kaust.edu.sa/Pages/Synthetic%20biology%20achieving%20high%20efficiency%20genome%20editing%20in%20a%20multicellular%20organism.aspx">a project</a> listed. I strongly encourage an application; it is a great scientific and cultural experience, with some fun extracurricular activities thrown in together with the cohort of students (snorkeling and diving are spectacular here). So far, one female undergraduate student from a <em>C. elegans</em> lab in the US was &#8220;brave&#8221; enough to apply; she&#8217;ll come for WEP this January.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>New Reagents Deposited with Addgene</strong></p>
+<p><em>Feb 8, 2017</em></p>
+<p>We have deposited several plasmids with C. elegans optimized fluorophores with and without PATC. In our hands, including PATCs significantly diminishes epigenetic silencing in the germline but has no obvious positive or negative effect on somatic expression. The plasmids are described <a href="/old/1236/">here</a> and can be accessed at Addgene <a href="https://www.addgene.org/browse/article/22567/">here</a>.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>Paper on Periodic An/Tn Clusters (PATCs) published</strong></p>
+<p><em>July 6, 2016</em></p>
+<p>Our paper on epigenetic silencing of transgenes in the <em>C. elegans</em> germline just came <a href="http://www.ncbi.nlm.nih.gov/pubmed/27374334">out</a>.</p>
+<p><a href="http://www.cell.com/cell/fulltext/S0092-8674(16)30676-6"><img loading="lazy" decoding="async" class="aligncenter wp-image-1206 size-full" src="/old/wp-content/uploads/2014/01/graphic_abstract_2.png" alt="An Abundant Class of Non-coding DNA Can Prevent Stochastic Gene Silencing in the C. elegans Germline." width="558" height="555" /></a></p>
+<ul>
+<li>Periodic, non-coding DNA can prevent transgenes from stochastic silencing in germline</li>
+<li>Non-coding content of genes is shaped by genomic context and heterochromatin domains</li>
+<li>Conditioning of active DNA may allow cells to distinguish foreign from host genes</li>
+</ul>
+<p>The worm genome contains a prevalent (~10% of the genomic sequence) non-coding DNA feature called PATCs, which is highly enriched &#8220;around&#8221; genes expressed in the germline. PATCs are highly enriched in genes that reside in repressive chromatin environments, suggesting that this non-coding protects endogenous genes from epigenetic silencing. We propose that PATCs may also play a role in a basic cellular immune system to detect foreign DNA. In this model, germ cells use this abundant non-coding DNA as a signature to identify endogenous genes and to silence foreign DNA (transposons, retroviruses, transgenes) that lack PATCs by default. In line with this, we find that transgenes with PATCs are much less frequently silenced in the germline from permissive and repressive chromatin domains.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>Fluorescent markers strains with GFP insertions. </strong></p>
+<p>In collaboration with Ann Rougvie at the CGC, we have generated a set of strains carrying GFP markers at defined genomic locations. The strains are available from the CGC and you can search for the strains based on chromosome, fluorescent marker, and the selection marker (see <a title="Fluorescent marker strains" href="/old/182/">Fluorescent marker strains</a>). The fluorescence is visible on a fluorescence dissection microscope and the strains can be used to build  double mutants in crosses or for outcrossing mutations isolated in genetic screens. The strains complement the previously published set of strains with insertions of tdTomato and brings the total to 294 strains.</p>
+<p>In addition, the CGC is generating fluorescently marked versions of some of the classic balancer strains by targeted integration using Cas9. We have generated a marked MT1000 strain (unc-5(e53)/nT1 IV; dpy-11(e224)/nT1 V) by inserting Peft-3:GFP into Chr. V at 2.8 MB. The strain can be used as a balancer even though the cytosolic GFP is somewhat dim. We have therefore switched to inserting a brighter Peft-3:tdTomato(NLS) marker.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>Move to Andrew Fire&#8217;s lab at Stanford</strong></p>
+<p><em>Sept 16, 2014</em></p>
+<p>I have just recently moved to <a href="http://firelab.stanford.edu/" target="_blank" rel="noopener">Andrew Fire</a>&#8216;s lab at Stanford! In addition to developing techniques to engineer <em>C. elegans</em>, I will also work on understanding how cells in the germline identify foreign and endogenous genes as a postdoc in Andy&#8217;s lab (technically, a &#8220;visiting instructor&#8221;).</p>
+<p>Thanks to <a href="http://biologylabs.utah.edu/jorgensen/Labsite/Individual%20Pages/IndividualsJorgensen.html" target="_blank" rel="noopener">Erik</a> and everyone in the lab for a fantastic time at University of Utah!</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>Antibiotic selection protocol</strong></p>
+<p><em>July 2, 2014</em></p>
+<p>I have added a <a title="Antibiotic selection" href="/old/921/">page</a> with the protocol we use in Erik&#8217;s lab for antibiotic selection.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<p><strong>Variable efficiency of <em>peel-1</em> negative selection</strong></p>
+<p><em>June 17, 2014</em></p>
+<p>For no obvious reason, I have recently observed large variability in the efficiency in using the <em>peel-1</em> negative selection to kill animals with extra-chromosomal arrays. When I initially characterized the negative selection (Frøkjær-Jensen <em>et al.</em>, 2010) it was very efficient at killing essentially all animals with extra-chromosomal arrays. For a long time, I and others in Erik&#8217;s lab picked animals with mosSCI or miniMos insertions based on surviving the heat-shock and found essentially no false positives (by a secondary screen for mCherry co-injection markers). However for the past two summers, the negative selection has become very inefficient even when using the same injection mixes that previously worked. It is very strange but it coincides closely with the installation of a new evaporative cooling system in the building and the summer months. I have performed a number of experiments to enhance the efficiency of negative selection:</p>
+<p>&#8211; Using the genomic <em>peel-1</em> fragment instead of cDNA.</p>
+<p>&#8211; Heat-shock in water bath instead of in an air incubator.</p>
+<p>&#8211; Higher temperature heat-shock (1 hour at 37°C instead of 34°C).</p>
+<p>&#8211; Doubling the concentration of the <em>peel-1</em> plasmid (pMA122)</p>
+<p><em>None of these changes improved the negative selection.</em></p>
+<p>I apologize if others are observing similar variability. This was <strong>not</strong> something I observed when originally characterizing the negative selection. And if anyone has figured out how to reduce the variability (other than wait for fall and winter) then please send me an email. Or write up a paper on how &#8220;A sperm-delivered toxin can determine the seasons in the short-lived model organism <em>C. elegans</em>&#8220;&#8230;</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"></div>
+<div class="su-spoiler su-spoiler-style-default su-spoiler-icon-plus su-spoiler-closed"><div class="su-spoiler-title" tabindex="0" role="button"><span class="su-spoiler-icon"></span>Old news...</div><div class="su-spoiler-content su-u-clearfix su-u-trim">
+<p><strong>Possible issues with the universal insertion site on LGI</strong></p>
+<p><em>March 18, 2014</em></p>
+<p>I have heard from a few people using the universal insertion site on LGI (<em>oxTi185</em><em>, <a href="http://www.cgc.cbs.umn.edu/strain.php?id=24777" target="_blank" rel="noopener">EG8078</a>) </em>that insertions may be more difficult into this locus &#8211; and that the PCR to verify the insertion site gives aberrant bands (mos1 band + wt band). I am trying to figure out if there is a problem with the deposited strain or if something else is wrong. For now, I would preferably use one of the other insertion sites. Sorry for the inconvenience.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<p><strong>miniMos and universal insertion site paper published</strong></p>
+<p><em>March 16, 2014</em></p>
+<p>The paper describing the miniMos transposon and the universal mosSCI insertion sites was just published and can be found <a href="http://www.nature.com/nmeth/journal/vaop/ncurrent/full/nmeth.2889.html" target="_blank" rel="noopener">here</a>.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<p><strong>miniMos vectors with hygromycin selection</strong></p>
+<p><em>March 2, 2014</em></p>
+<p>I have generated a set of miniMos vectors with the hygromycin selection cassette (recently developed by Jason Chin&#8217;s lab, <a href="http://www.ncbi.nlm.nih.gov/pubmed/24130756" target="_blank" rel="noopener">pubmed</a>). The antibiotic selections NeoR, PuroR and HygroR all work equally well in my hands and result in insertions at similar frequencies to using <em>unc-119</em> selection.</p>
+<p>The plasmids are available from Addgene and can be found <a title="miniMos reagents" href="/old/599/">here</a>.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<p style="text-align: left;"><strong>Fluorescent mapping strains</strong></p>
+<p><span style="color: #999999;"><em>Janu</em><em>ary</em><em> 31, 2014</em></span></p>
+<p style="padding-left: 30px;">A graduate student in Erik’s lab (Matt LaBella) has built two mapping strains based on fluorescent miniMos insertions. Each strain contains three distinct fluorescent markers on separate chromosomes in a <em>him</em> background. He and others in the lab has used them successfully to map new mutations to a chromosome before whole-genome sequencing. We’ve deposited the mapping strains <a title="EG8040" href="http://www.cgc.cbs.umn.edu/strain.php?id=25234" target="_blank" rel="noopener">EG8040</a> and <a title="EG8041" href="http://www.cgc.cbs.umn.edu/strain.php?id=25235" target="_blank" rel="noopener">EG8041</a> at the CGC if you want to give them a try.</p>
+<p style="padding-left: 30px;">See <a title="Fluorescent mapping strains" href="/old/182/">here</a> for more information about the markers.</p>
+<p style="padding-left: 30px;"><div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<div id="post-717">
+<p><strong>Verification of insertions into universal mosSCI sites</strong></p>
+<div><span style="color: #999999;"><em>October 18, 2013</em></span></div>
+<div>
+<p style="padding-left: 30px;">I’ve had a few people ask me for sequences surrounding the universal mosSCI sites and oligos that can be used to verify insertions and homozygosity of the inserts. I have posted ApE files with the local genomic environment and the oligos we use to verify the position and homozygosity of inserts <a title="Universal insert verification" href="/old/706/">here</a>.</p>
+<p style="padding-left: 30px;"><div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<p><strong>DNA quality and MosSCI insertion frequency</strong></p>
+</div>
+</div>
+<div id="post-694">
+<div><span style="color: #999999;"><em>September 12, 2013</em></span></div>
+<div>
+<p style="padding-left: 30px;">Morris Maduro has previously pointed out that the quality of the DNA preparation for injection made a large difference in the number of rescued F1 progeny (see <a title="Worm Breeders Gazette" href="http://www.wormbook.org/wbg/articles/volume-19-number-1/omission-of-rnase-and-addition-of-ethanol-precipitation-improve-transgenesis-using-spin-column-purified-dna/" target="_blank" rel="noopener">Worm Breeders Gazette</a>). Since we had started seeing some variability in the insertion frequency, I tested different mini and midiprep kits for toxicity and insertion frequency.</p>
+<p style="padding-left: 30px;">I tested three kits:</p>
+<ul>
+<li>Qiaprep Spin miniprep kit (cat. no. 27106) (with RNAse and no EtOh precipitation)</li>
+<li>Qiagen Plasmid Plus Midi kit (cat. no. 12943)</li>
+<li>Invitrogen PureLink HQ Mini Plasmid Purification Kit (cat. no. K2100-01) (Mihail Sarov had pointed out that this kit is very efficient in his hands)</li>
+</ul>
+<p>Experiment: I injected a 4.6 kb transgene (Peft-3:GFP:tbb-2 cb-unc-119) for insertion at the ttTi5605 site. I prepared all the DNA for the injection mix with each kit including the co-injection markers.  (pCFJ601, pMA122, pGH8, pCFJ90, pCFJ104). I did three sets of injections of 20 animals for each construct.</p>
+<p>Here are the results:</p>
+<p><img loading="lazy" decoding="async" src="/old/wp-content/uploads/2013/09/F1sData-3.png" alt="Number of F1s" width="284" height="314" /></p>
+<p><img loading="lazy" decoding="async" src="/old/wp-content/uploads/2013/09/MosSCI-insertion-frequency.png" alt="MosSCI insertion frequency" width="287" height="314" /></p>
+<p>Data shown is mean +- SEM.</p>
+<p>As you can see, the Invitrogen kit performed best in terms of F1 animals and insertion frequency. The midikit also did well, whereas the miniprep kit from Qiagen clearly gave reduced number of F1 progeny and lower insertion frequency.</p>
+<p>So, although the Invitrogen is a little spendy, it may be worth it for making plasmids for injection.</p>
+<p style="padding-left: 30px;"></div></div>
+<p style="padding-left: 30px;"><div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<div id="post-686">
+<p><strong>Problems with pCFJ1324 and pCFJ1319 LacO vectors from Addgene kit</strong></p>
+<div>
+<p><em>updated 10-12-2013</em></p>
+<p>I have re-transformed the plasmids into <a title="EPI400" href="http://www.epibio.com/applications/genomic-library-construction-kits-gene-pcr-cloning-kits/cloning-cdna/copycutter-epi400-electrocompetent-e-coli?details" target="_blank" rel="noopener">EPI400</a> cells and verified by digest that the LacO repeats are intact in the original version of the plasmids. The plasmid was resubmitted to Addgene 9-26-2013 and the fully intact plasmid should be available for distribution shortly.</p>
+<p><em>8-21-2013</em></p>
+<p>The vectors pCFJ1324 and pCFJ1319 in the miniMos kit contains a 256x LacO repeat. When we digested the vector it was the correct size but the repeats are prone to deletion when propagated in bacteria. Mike Nonet has digested several colonies from the kit distributed by Addgene and it appears that the bacterial clones being distributed have almost no LacO repeats.</p>
+<p>I will re-transform the vectors into EPI400 bacteria, that keep plasmids at low copy number until induced with arabinose. If that fixes the problem, I will deposit the bacterial strain again.</p>
+<p>Sorry for the inconvenience.</p>
+</div>
+</div>
+<div id="post-675">
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<p><strong>miniMos reagents available from Addgene</strong></p>
+<div><em>July 30, 2013</em></div>
+<div>
+<p>We have released the miniMos reagents prior to publication so that other researchers can use them without having to wait.</p>
+<p>The plasmids can be ordered either individually (see <a title="Plasmids" href="/old/599/">plasmids</a>) or as a kit (29 plasmids – 8 co-injection vectors, 16 cloning vectors, 3 positive controls and 2 LacO vectors) from Addgene. Please see <a title="this page" href="http://www.addgene.org/minimos/" target="_blank" rel="noopener">this page</a> for information about ordering the kit. If you plan to order more than 7 plasmids it is cheaper to order the full kit. Addgene is a non-profit plasmid repository and we do not receive any compensation or commission – it is just the easiest way to distribute plasmids and saves us a lot of time dealing with shipping and MTAs.</p>
+<p>Also, several people in the lab are in the process of developing a gene-trap system based on the miniMos transposon. Please don’t use the miniMos reagents prior to publication to compete with these efforts. We will release the gene-trap reagents as soon as possible.</p>
+<p>Please let me know if you have any problems with the reagents – or if you notice mistakes in the protocols or plasmid files – so I can fix them as soon as possible. Using the <a title="Feedback" href="/old/431/" target="_blank" rel="noopener">feedback</a> option is easiest.</p>
+<p>Please cite “C. Frøkjær-Jensen and E.M. Jorgensen, unpublished reagents” if you manage to use the reagents in a publication before we publish the method.</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+</div>
+</div>
+<div id="post-581">
+<p><strong>miniMos reagents</strong></p>
+<div><em>July 12, 2013</em></div>
+<div>
+<p>We are planning to release the miniMos reagents through Addgene. They’ve promised us that they should be ready for distrubtion by the end of July. I’ll post information here – as well as detailed protocols for insertion and for mapping insertions – as soon as the reagents are available from Addgene.</p>
+<p>&#8211; Christian</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+<p><strong>New site</strong></p>
+</div>
+</div>
+<div id="post-1">
+<div><em>June 21, 2013</em></div>
+<div>
+<p>Hello and welcome!</p>
+<p>I decided to update the old site describing mos1-mediated techniques to modify the <em>C.elegans</em> genome. I developed the techniques together with others in the <a href="http://biologylabs.utah.edu/jorgensen/" target="_blank" rel="noopener">Jorgensen laboratory</a> (mainly <a href="http://biologylabs.utah.edu/jorgensen/Labsite/Individual%20Pages/IndividualsDavis.html" target="_blank" rel="noopener">Wayne Davis</a>) and several collaborators outside the lab. I hope the protocols, links to reagents and strains will facilitate the use of the techniques for whatever you are interested in using them for. Please send me a note under the <a title="Feedback" href="/old/431/" target="_blank" rel="noopener">Feedback</a> link if you have specific questions that are not answered here – or notice any problems with reagents or strains.</p>
+<p>&#8211; Christian</p>
+<div class="su-divider su-divider-style-default" style="margin:15px 0;border-width:3px;border-color:#999999"><a href="#" style="color:#999999">Top</a></div>
+</div>
+</div>
+
+</div>
+</div>
+</div></div></main>
+<footer class="site">Wormbuilder, Laboratory of Synthetic Genome Biology, KAUST. Static archive, no cookies and no tracking.
+ <a href="https://github.com/christianfj/wormbuilder.org">Source</a>. Built 2026-12-07.</footer></body></html>
