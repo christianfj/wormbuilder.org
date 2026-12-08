@@ -113,6 +113,8 @@ open(os.path.join(OUT, "CNAME"), "w").write(os.environ.get("SITE_HOST", "preview
 pubs = clean(main[657]["content"]["rendered"], "publications")
 pubs = re.sub(r"(?is)<h3[^>]*>\s*Publications\s*</h3>", "", pubs)
 pubs = re.sub(r'(?is)<div class="wp-block-columns[^>]*>\s*<div class="wp-block-column[^>]*>\s*</div>\s*</div>', "", pubs)
+pubs = open(os.path.join(SRC, "publications_new.html"), encoding="utf-8").read() + pubs          # 2023-2026 (from the Google Scholar profile, 2026-12-08)
+pubs = re.sub(r'(<h3[^>]*>\s*2016\s*</h3>)', lambda m: m.group(1) + "\n" + open(os.path.join(SRC, "publications_2016_extra.html"), encoding="utf-8").read(), pubs, count=1)
 for name, path in HAND.items():
     body = open(os.path.join(SRC, "pages", name + ".html"), encoding="utf-8").read().replace("{{PUBLICATIONS}}", pubs)
     page(path, TITLES[name], body, narrow=(name not in ("home", "about")))
