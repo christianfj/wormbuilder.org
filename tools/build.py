@@ -97,7 +97,11 @@ def page(path, title, body, narrow=False, description="", extra_head=""):
 <footer class="site">Wormbuilder, Laboratory of Synthetic Genome Biology, KAUST. Static archive, no cookies and no tracking.
  <a href="https://github.com/christianfj/wormbuilder.org">Source</a>. Built {datetime.date.today().isoformat()}.</footer></body></html>'''
     write(path, s)
+WRITTEN = {}
 def write(path, content):
+    key = path.lower()
+    if key in WRITTEN: raise SystemExit(f"Two pages for the same path (case-insensitively): {path} and {WRITTEN[key]}")
+    WRITTEN[key] = path
     p = os.path.join(OUT, path.lstrip("/"));
     if path.endswith("/"): p = os.path.join(p, "index.html")
     os.makedirs(os.path.dirname(p), exist_ok=True); open(p, "w", encoding="utf-8").write(content)
@@ -135,7 +139,7 @@ page("/promoters/", "Cell-specific promoters",
 for s in RETIRED_TO_ABOUT: redirect(f"/{s}/", "/about/#publications" if s == "publications-2" else "/about/", "The people, research and contact pages are now part of the About page.")
 for s in RETIRED_TO_HOME: redirect(f"/{s}/", "/", "This page is no longer part of the site.")
 for s in RETIRED_TO_TGB: redirect(f"/{s}/", "/transgenebuilder/")
-redirect("/PATC/", "/patc/"); redirect("/pirnai/", "/piRNAi/")
+# (no forwarders from /PATC/ or /pirnai/: on a case-insensitive file system they would overwrite /patc/ and /piRNAi/)
 
 # ---------------------------------------------------------------- the MosSCI legacy site
 def children(pid): return sorted([i for i in OLD_PAGES if old[i]["parent"] == pid], key=lambda i: (old[i]["menu_order"], T(old[i]["title"]["rendered"]).lower()))
@@ -151,7 +155,10 @@ page_ids_js = json.dumps({str(i): oldurl(i) for i in old if i != 32})
 REDIR = ('<script>(function(){var m=location.search.match(/[?&]page_id=(\\d+)/);var map=' + page_ids_js +
          ';if(m&&map[m[1]]&&location.pathname.replace(/\\/$/,"")==="/old"){location.replace(map[m[1]]);}})();</script>')
 LEGACY_NOTE = '<p class="small">Legacy site, kept as a reference for the Mos1-based methods (MosSCI, miniMos, MosDEL). It is not being updated. Newer: <a href="/mosti/">MosTI</a>.</p>'
+OLD_REDIRECT = {1611: "/patc/"}          # the old PATC page only forwarded to wormbuilder.dev
 for i in OLD_PAGES + [OLD_HOME]:
+    if i in OLD_REDIRECT:
+        redirect(oldurl(i), OLD_REDIRECT[i], "The PATC app is now described on the PATC page."); redirect(f"/old/{slugpath(i)}/", OLD_REDIRECT[i]); continue
     p = old[i]; title = T(p["title"]["rendered"]) or "MosSCI legacy site"
     content = p["content"]["rendered"]
     if i == 431: content = content[:content.find("<div data-test='contact-form'")] + '<p>Write to <a href="mailto:christianfj@gmail.com">christianfj@gmail.com</a>.</p>'

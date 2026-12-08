@@ -8,6 +8,11 @@ for d, _, fs in os.walk(ROOT):
     for f in fs:
         if not f.endswith(".html"): continue
         pages += 1; src = os.path.join(d, f); h = open(src, encoding="utf-8").read()
+        m = re.search(r'http-equiv="refresh" content="0; url=([^"]+)"', h)          # a redirect stub must not point at itself or at another stub
+        if m:
+            tgt = os.path.join(ROOT, m.group(1).lstrip("/"), "index.html") if m.group(1).endswith("/") else os.path.join(ROOT, m.group(1).lstrip("/"))
+            if os.path.abspath(tgt) == os.path.abspath(src): bad.append((os.path.relpath(src, ROOT), "redirects to itself"))
+            elif os.path.exists(tgt) and 'http-equiv="refresh"' in open(tgt, encoding="utf-8").read(): bad.append((os.path.relpath(src, ROOT), "redirects to another redirect: " + m.group(1)))
         for u in re.findall(r"""(?:href|src)=["']([^"']+)["']""", h):
             u = html.unescape(u)
             if u.startswith(("#", "mailto:", "javascript:", "data:")): continue
