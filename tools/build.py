@@ -95,7 +95,7 @@ def page(path, title, body, narrow=False, description="", extra_head=""):
 <div class="banner"><div class="in">{BANNER}</div></div>
 <main{' class="narrow"' if narrow else ''}>{body}</main>
 <footer class="site">Wormbuilder, Laboratory of Synthetic Genome Biology, KAUST. Static archive, no cookies and no tracking.
- <a href="https://github.com/christianfj/wormbuilder.org">Source</a>. Built {datetime.date.today().isoformat()}.</footer></body></html>'''
+ <a href="https://github.com/christianfj/wormbuilder.org">Source</a>.</footer></body></html>'''
     write(path, s)
 WRITTEN = {}
 def write(path, content):
@@ -111,7 +111,7 @@ def redirect(path, to, why=""):
 
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
 shutil.copy(os.path.join(SRC, "style.css"), os.path.join(OUT, "style.css"))
-open(os.path.join(OUT, "CNAME"), "w").write(os.environ.get("SITE_HOST", "preview.wormbuilder.org") + "\n"); open(os.path.join(OUT, ".nojekyll"), "w").write("")
+open(os.path.join(OUT, "CNAME"), "w").write(os.environ.get("SITE_HOST", "www.wormbuilder.org") + "\n"); open(os.path.join(OUT, ".nojekyll"), "w").write("")
 
 # ---------------------------------------------------------------- hand-written pages
 pubs = clean(main[657]["content"]["rendered"], "publications")

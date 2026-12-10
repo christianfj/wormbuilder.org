@@ -10,6 +10,11 @@ the cell-specific promoters and the MosSCI legacy site. It replaces a WordPress 
   the publication list and the legacy site were made.
 * `tools/build.py` rebuilds `docs/` (`python3 tools/build.py`; it downloads missing images from the old site once, into `content/media/`, which is not kept in git).
   `tools/check_links.py` checks that every internal link and image points to a file.
-  `SITE_HOST=www.wormbuilder.org python3 tools/build.py` sets the custom domain written to `docs/CNAME`.
+  `SITE_HOST=...` sets the custom domain written to `docs/CNAME` (default `www.wormbuilder.org`).
 
 The live apps (`apps.wormbuilder.org`, until 7 May 2027) are not part of this repository; the tools are archived at Zenodo (see the About page).
+
+## Editing the text of a page
+Never edit `docs/` by hand: it is rebuilt from `src/`. To change the wording of a page, edit its file in `src/pages/` (`home.html`, `about.html`, `transgenebuilder.html`, `pirnai.html`, `patc.html`;
+plain HTML: paragraphs are `<p>...</p>`, italics `<em>...</em>`, bold `<strong>...</strong>`, links `<a href="...">text</a>`), then run `sh tools/update.sh` and follow what it prints
+(it rebuilds, checks all links, and shows the `git` commands that publish the change). The publication list is in `src/publications_new.html` (2023 to 2026) and, for older papers, in `content/wordpress/`.
